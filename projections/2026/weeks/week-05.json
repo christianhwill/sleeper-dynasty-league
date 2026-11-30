@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:00:32.923Z",
+  "generated_at": "2026-11-30T21:00:47.979Z",
   "season": "2026",
   "week": 5,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-11-27T21:00:31.795Z",
+      "fetched_at": "2026-11-30T21:00:47.345Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-11-27T21:00:27.332Z",
+      "fetched_at": "2026-11-30T21:00:42.264Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-11-27T21:00:25.718Z",
+      "fetched_at": "2026-11-30T21:00:40.576Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 354,
-    "rostered_player_count_with_projection": 161,
+    "rostered_player_count_with_projection": 160,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -2447,13 +2447,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-10-13T04:00:11.992Z",
-      "ownership": {
-        "roster_id": 4,
-        "owner_id": "1129897778072649728",
-        "team_name": "Raw Dawgs",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 45,
       "projection_sources": [
         "sleeper"
@@ -17216,14 +17211,6 @@
       ],
       "projected_bench": [
         {
-          "player_id": "13425",
-          "name": "Jalon Daniels",
-          "position": "QB",
-          "team": "TB",
-          "opponent": "DAL",
-          "projected_points": 15.26
-        },
-        {
           "player_id": "5870",
           "name": "Daniel Jones",
           "position": "QB",
@@ -17292,6 +17279,14 @@
           "name": "Chuba Hubbard",
           "position": "RB",
           "team": "CAR",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "12773",
+          "name": "DJ Uiagalelei",
+          "position": "QB",
+          "team": "LAC",
           "opponent": null,
           "projected_points": 0
         },
