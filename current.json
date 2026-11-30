@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:00:35.038Z",
+  "generated_at": "2026-11-30T00:00:34.705Z",
   "season": "2026",
   "league": {
     "league_id": "1327788752298336256",
@@ -1188,18 +1188,18 @@
           "years_exp": 1
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "first_name": "Brock",
-          "last_name": "Bowers",
-          "position": "TE",
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "first_name": "Adonai",
+          "last_name": "Mitchell",
+          "position": "WR",
           "fantasy_positions": [
-            "TE"
+            "WR"
           ],
-          "team": "LV",
+          "team": "NYJ",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 23,
+          "injury_status": null,
+          "age": 24,
           "years_exp": 2
         },
         {
@@ -1765,19 +1765,19 @@
           "years_exp": 1
         },
         {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "first_name": "Tre'",
-          "last_name": "Harris",
+          "player_id": "11631",
+          "name": "Brian Thomas Jr.",
+          "first_name": "Brian",
+          "last_name": "Thomas Jr.",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "LAC",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null,
           "age": 24,
-          "years_exp": 1
+          "years_exp": 2
         },
         {
           "player_id": "13298",
@@ -1795,19 +1795,19 @@
           "years_exp": null
         },
         {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "first_name": "Justin",
-          "last_name": "Herbert",
+          "player_id": "7527",
+          "name": "Mac Jones",
+          "first_name": "Mac",
+          "last_name": "Jones",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "LAC",
+          "team": "SF",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "age": 28,
-          "years_exp": 6
+          "years_exp": 5
         }
       ],
       "taxi": [
@@ -1995,6 +1995,21 @@
           "years_exp": 1
         },
         {
+          "player_id": "12773",
+          "name": "DJ Uiagalelei",
+          "first_name": "DJ",
+          "last_name": "Uiagalelei",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "LAC",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": 1
+        },
+        {
           "player_id": "13303",
           "name": "Cade Klubnik",
           "first_name": "Cade",
@@ -2023,21 +2038,6 @@
           "injury_status": "IR",
           "age": 33,
           "years_exp": 12
-        },
-        {
-          "player_id": "260",
-          "name": "Josh Johnson",
-          "first_name": "Josh",
-          "last_name": "Johnson",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "ARI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 40,
-          "years_exp": 18
         },
         {
           "player_id": "4037",
@@ -2237,19 +2237,19 @@
       ],
       "starters": [
         {
-          "player_id": "260",
-          "name": "Josh Johnson",
-          "first_name": "Josh",
-          "last_name": "Johnson",
+          "player_id": "12773",
+          "name": "DJ Uiagalelei",
+          "first_name": "DJ",
+          "last_name": "Uiagalelei",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "ARI",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null,
-          "age": 40,
-          "years_exp": 18
+          "age": 25,
+          "years_exp": 1
         },
         {
           "player_id": "6813",
@@ -7415,6 +7415,71 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1432806713433542656",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795970250045,
+      "created_iso": "2026-11-29T16:37:30.045Z",
+      "week": 12,
+      "leg": 12,
+      "creator": "1129897778072649728",
+      "roster_ids": [
+        4
+      ],
+      "teams": [
+        {
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12773",
+            "name": "DJ Uiagalelei",
+            "first_name": "DJ",
+            "last_name": "Uiagalelei",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": "LAC",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 1
+          },
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "260",
+            "name": "Josh Johnson",
+            "first_name": "Josh",
+            "last_name": "Johnson",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": "ARI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 40,
+            "years_exp": 18
+          },
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
+    },
     {
       "transaction_id": "1432179059986550784",
       "type": "free_agent",
@@ -13902,73 +13967,6 @@
       "waiver_bid": 0,
       "metadata": {
         "notes": "Unfortunately, your roster will have too many players after this transaction."
-      }
-    },
-    {
-      "transaction_id": "1413313137335128064",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1791322619331,
-      "created_iso": "2026-10-06T21:36:59.331Z",
-      "week": 4,
-      "leg": 4,
-      "creator": "1129877684336578560",
-      "roster_ids": [
-        2
-      ],
-      "teams": [
-        {
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "11610",
-            "name": "Malik Washington",
-            "first_name": "Malik",
-            "last_name": "Washington",
-            "position": "WR",
-            "fantasy_positions": [
-              "WR"
-            ],
-            "team": "MIA",
-            "status": "Active",
-            "injury_status": null,
-            "age": 25,
-            "years_exp": 2
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "2505",
-            "name": "Darren Waller",
-            "first_name": "Darren",
-            "last_name": "Waller",
-            "position": "TE",
-            "fantasy_positions": [
-              "TE"
-            ],
-            "team": "CAR",
-            "status": "Active",
-            "injury_status": null,
-            "age": 34,
-            "years_exp": 11
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": 0,
-      "metadata": {
-        "notes": "Your waiver claim was processed successfully!"
       }
     }
   ]
