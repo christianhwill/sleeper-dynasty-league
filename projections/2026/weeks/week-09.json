@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:00:37.684Z",
+  "generated_at": "2026-12-01T18:00:53.826Z",
   "season": "2026",
   "week": 9,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-11-28T18:00:37.172Z",
+      "fetched_at": "2026-12-01T18:00:53.250Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-11-28T18:00:28.236Z",
+      "fetched_at": "2026-12-01T18:00:42.678Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-11-28T18:00:26.657Z",
+      "fetched_at": "2026-12-01T18:00:41.175Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -17364,18 +17364,18 @@
           "projected_points": 0
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
-          "position": "WR",
-          "team": "DAL",
+          "player_id": "12773",
+          "name": "DJ Uiagalelei",
+          "position": "QB",
+          "team": "LAC",
           "opponent": null,
           "projected_points": 0
         },
         {
-          "player_id": "260",
-          "name": "Josh Johnson",
-          "position": "QB",
-          "team": "ARI",
+          "player_id": "8137",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL",
           "opponent": null,
           "projected_points": 0
         },
