@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:00:42.759Z",
+  "generated_at": "2026-12-04T21:00:49.971Z",
   "season": "2026",
   "week": 10,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-01T21:00:41.884Z",
+      "fetched_at": "2026-12-04T21:00:49.352Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-01T21:00:41.884Z",
+      "fetched_at": "2026-12-04T21:00:49.352Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-01T21:00:40.557Z",
+      "fetched_at": "2026-12-04T21:00:47.796Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 341,
-    "rostered_player_count_with_projection": 156,
+    "rostered_player_count_with_projection": 153,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -2395,13 +2395,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.344Z",
-      "ownership": {
-        "roster_id": 10,
-        "owner_id": "937819151345799168",
-        "team_name": "Sugerdaddy",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 44,
       "projection_sources": [
         "sleeper"
@@ -4687,8 +4682,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.456Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 4,
+        "owner_id": "1129897778072649728",
+        "team_name": "Raw Dawgs",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 89,
       "projection_sources": [
         "sleeper"
@@ -5180,8 +5180,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.594Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 99,
       "projection_sources": [
         "sleeper"
@@ -5623,13 +5628,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.685Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 108,
       "projection_sources": [
         "sleeper"
@@ -5763,9 +5763,9 @@
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.479Z",
       "ownership": {
-        "roster_id": 3,
-        "owner_id": "1129881968960901120",
-        "team_name": "Third Down Syndrome",
+        "roster_id": 10,
+        "owner_id": "937819151345799168",
+        "team_name": "Sugerdaddy",
         "roster_status": "active_roster"
       },
       "league_status": "rostered",
@@ -6142,13 +6142,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.627Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 119,
       "projection_sources": [
         "sleeper"
@@ -7965,7 +7960,7 @@
         "roster_id": 2,
         "owner_id": "1129877684336578560",
         "team_name": "Cam dog",
-        "roster_status": "taxi"
+        "roster_status": "active_roster"
       },
       "league_status": "rostered",
       "projection_rank": 157,
@@ -8371,13 +8366,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.456Z",
-      "ownership": {
-        "roster_id": 2,
-        "owner_id": "1129877684336578560",
-        "team_name": "Cam dog",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 166,
       "projection_sources": [
         "sleeper"
@@ -8564,13 +8554,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.801Z",
-      "ownership": {
-        "roster_id": 10,
-        "owner_id": "937819151345799168",
-        "team_name": "Sugerdaddy",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 170,
       "projection_sources": [
         "sleeper"
@@ -16018,14 +16003,6 @@
           "projected_points": 15.39
         },
         {
-          "player_id": "4017",
-          "name": "Deshaun Watson",
-          "position": "QB",
-          "team": "CLE",
-          "opponent": "HOU",
-          "projected_points": 15.31
-        },
-        {
           "player_id": "9753",
           "name": "Zach Charbonnet",
           "position": "RB",
@@ -16040,6 +16017,14 @@
           "team": "CLE",
           "opponent": "HOU",
           "projected_points": 10.86
+        },
+        {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS",
+          "opponent": "NYG",
+          "projected_points": 8.68
         },
         {
           "player_id": "10219",
@@ -16058,14 +16043,6 @@
           "projected_points": 7.42
         },
         {
-          "player_id": "13264",
-          "name": "Dohnte Meyers",
-          "position": "WR",
-          "team": "CIN",
-          "opponent": "PIT",
-          "projected_points": 6.04
-        },
-        {
           "player_id": "8151",
           "name": "Kenneth Walker III",
           "position": "RB",
@@ -16078,6 +16055,14 @@
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE",
           "opponent": null,
           "projected_points": 0
         },
@@ -16219,20 +16204,12 @@
           "projected_points": 10.08
         },
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
-          "position": "WR",
-          "team": "DAL",
-          "opponent": "SF",
-          "projected_points": 8.95
-        },
-        {
-          "player_id": "7002",
-          "name": "Juwan Johnson",
-          "position": "TE",
-          "team": "NO",
-          "opponent": "CAR",
-          "projected_points": 8.34
+          "player_id": "8408",
+          "name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN",
+          "opponent": "GB",
+          "projected_points": 9.56
         },
         {
           "player_id": "13424",
@@ -16255,6 +16232,14 @@
           "name": "Bo Nix",
           "position": "QB",
           "team": "DEN",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI",
           "opponent": null,
           "projected_points": 0
         },
@@ -16509,7 +16494,7 @@
             "player_id": "5870",
             "name": "Daniel Jones",
             "position": "QB",
-            "team": "IND",
+            "team": "ATL",
             "opponent": "MIA"
           },
           "projected_points": 13.28
@@ -16613,6 +16598,14 @@
           "projected_points": 11.25
         },
         {
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS",
+          "opponent": "NYG",
+          "projected_points": 10.24
+        },
+        {
           "player_id": "11610",
           "name": "Malik Washington",
           "position": "WR",
@@ -16669,14 +16662,6 @@
           "projected_points": 0
         },
         {
-          "player_id": "12773",
-          "name": "DJ Uiagalelei",
-          "position": "QB",
-          "team": "LAC",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
           "player_id": "8161",
           "name": "Malik Willis",
           "position": "QB",
@@ -16685,10 +16670,10 @@
           "projected_points": 0
         },
         {
-          "player_id": "11630",
-          "name": "Roman Wilson",
-          "position": "WR",
-          "team": "PIT",
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO",
           "opponent": null,
           "projected_points": 0
         }
@@ -16830,20 +16815,20 @@
           "projected_points": 7.66
         },
         {
+          "player_id": "13285",
+          "name": "Malachi Fields",
+          "position": "WR",
+          "team": "NYG",
+          "opponent": "WAS",
+          "projected_points": 6.5
+        },
+        {
           "player_id": "12496",
           "name": "Tai Felton",
           "position": "WR",
           "team": "MIN",
           "opponent": "GB",
           "projected_points": 6.48
-        },
-        {
-          "player_id": "10218",
-          "name": "Xavier Hutchinson",
-          "position": "WR",
-          "team": "HOU",
-          "opponent": "CLE",
-          "projected_points": 6.16
         },
         {
           "player_id": "6803",
@@ -17674,14 +17659,6 @@
           "projected_points": 0
         },
         {
-          "player_id": "7567",
-          "name": "Kenny Gainwell",
-          "position": "RB",
-          "team": "TB",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
           "player_id": "9494",
           "name": "Marvin Mims Jr.",
           "position": "WR",
@@ -17704,7 +17681,7 @@
       "roster_id": 3,
       "owner_id": "1129881968960901120",
       "team_name": "Third Down Syndrome",
-      "projected_points": 89.21,
+      "projected_points": 85.02,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -17745,6 +17722,17 @@
         {
           "slot": "WR",
           "player": {
+            "player_id": "11631",
+            "name": "Brian Thomas Jr.",
+            "position": "WR",
+            "team": "JAX",
+            "opponent": "TEN"
+          },
+          "projected_points": 4.49
+        },
+        {
+          "slot": "WR",
+          "player": {
             "player_id": "12509",
             "name": "Tre' Harris",
             "position": "WR",
@@ -17754,29 +17742,7 @@
           "projected_points": 7.61
         },
         {
-          "slot": "WR",
-          "player": {
-            "player_id": "13298",
-            "name": "KC Concepcion Jr.",
-            "position": "WR",
-            "team": "CLE",
-            "opponent": "HOU"
-          },
-          "projected_points": 10.48
-        },
-        {
           "slot": "TE",
-          "player": {
-            "player_id": "8210",
-            "name": "Chig Okonkwo",
-            "position": "TE",
-            "team": "WAS",
-            "opponent": "NYG"
-          },
-          "projected_points": 8.68
-        },
-        {
-          "slot": "FLEX",
           "player": {
             "player_id": "9480",
             "name": "Brenton Strange",
@@ -17785,6 +17751,17 @@
             "opponent": "TEN"
           },
           "projected_points": 9.93
+        },
+        {
+          "slot": "FLEX",
+          "player": {
+            "player_id": "13298",
+            "name": "KC Concepcion Jr.",
+            "position": "WR",
+            "team": "CLE",
+            "opponent": "HOU"
+          },
+          "projected_points": 10.48
         },
         {
           "slot": "FLEX",
@@ -17810,14 +17787,6 @@
         }
       ],
       "projected_bench": [
-        {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX",
-          "opponent": "TEN",
-          "projected_points": 4.49
-        },
         {
           "player_id": "12483",
           "name": "Jack Bech",
@@ -17894,6 +17863,14 @@
           "player_id": "11620",
           "name": "Rome Odunze",
           "position": "WR",
+          "team": "CHI",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "13322",
+          "name": "Sam Roush",
+          "position": "TE",
           "team": "CHI",
           "opponent": null,
           "projected_points": 0
@@ -17980,7 +17957,7 @@
         "roster_id": 3,
         "owner_id": "1129881968960901120",
         "team_name": "Third Down Syndrome",
-        "projected_points": 89.21,
+        "projected_points": 85.02,
         "lineup_projection_coverage": 1
       },
       "team_2": {
@@ -17992,7 +17969,7 @@
       },
       "projected_winner_roster_id": 10,
       "projected_winner_team": "Sugerdaddy",
-      "projected_margin": 84.12,
+      "projected_margin": 88.31,
       "projected_tie": false
     },
     {
