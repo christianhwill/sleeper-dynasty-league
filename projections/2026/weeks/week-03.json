@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:00:59.185Z",
+  "generated_at": "2026-12-06T18:00:39.144Z",
   "season": "2026",
   "week": 3,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-03T18:00:58.731Z",
+      "fetched_at": "2026-12-06T18:00:38.810Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-03T18:00:50.162Z",
+      "fetched_at": "2026-12-06T18:00:13.603Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-03T18:00:48.432Z",
+      "fetched_at": "2026-12-06T18:00:12.713Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 381,
-    "rostered_player_count_with_projection": 182,
+    "rostered_player_count_with_projection": 183,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -7401,8 +7401,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.696Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 3,
+        "owner_id": "1129881968960901120",
+        "team_name": "Third Down Syndrome",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 144,
       "projection_sources": [
         "sleeper"
@@ -7875,8 +7880,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.609Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 6,
+        "owner_id": "1008209629677158400",
+        "team_name": "McCaffrican Americans",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 154,
       "projection_sources": [
         "sleeper"
@@ -10980,7 +10990,7 @@
     },
     {
       "player_id": "6828",
-      "name": "AJ Dillon",
+      "name": "A.J. Dillon",
       "position": "RB",
       "fantasy_positions": [
         "RB"
@@ -12055,13 +12065,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.518Z",
-      "ownership": {
-        "roster_id": 10,
-        "owner_id": "937819151345799168",
-        "team_name": "Sugerdaddy",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 245,
       "projection_sources": [
         "sleeper"
@@ -17970,20 +17975,20 @@
           "projected_points": 4.76
         },
         {
-          "player_id": "13264",
-          "name": "Dohnte Meyers",
-          "position": "WR",
-          "team": "CIN",
-          "opponent": "PIT",
-          "projected_points": 2.82
-        },
-        {
           "player_id": "12718",
           "name": "Konata Mumpfield",
           "position": "WR",
           "team": "LAR",
           "opponent": "DEN",
           "projected_points": 2.01
+        },
+        {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS",
+          "opponent": null,
+          "projected_points": 0
         },
         {
           "player_id": "7569",
@@ -19345,6 +19350,14 @@
           "projected_points": 8.43
         },
         {
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF",
+          "opponent": "HOU",
+          "projected_points": 7.74
+        },
+        {
           "player_id": "12502",
           "name": "Gunnar Helm",
           "position": "TE",
@@ -19723,6 +19736,14 @@
       ],
       "projected_bench": [
         {
+          "player_id": "11603",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "opponent": "WAS",
+          "projected_points": 8.46
+        },
+        {
           "player_id": "12509",
           "name": "Tre' Harris",
           "position": "WR",
@@ -19775,14 +19796,6 @@
           "name": "Audric Estime",
           "position": "RB",
           "team": "NO",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI",
           "opponent": null,
           "projected_points": 0
         },
