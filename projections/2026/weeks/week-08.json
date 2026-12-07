@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:00:53.793Z",
+  "generated_at": "2026-12-07T18:00:17.455Z",
   "season": "2026",
   "week": 8,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-04T18:00:53.237Z",
+      "fetched_at": "2026-12-07T18:00:17.071Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-04T18:00:49.432Z",
+      "fetched_at": "2026-12-07T18:00:13.422Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-04T18:00:47.840Z",
+      "fetched_at": "2026-12-07T18:00:11.982Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 332,
-    "rostered_player_count_with_projection": 157,
+    "rostered_player_count_with_projection": 159,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -5588,8 +5588,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-03T05:00:54.041Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 6,
+        "owner_id": "1008209629677158400",
+        "team_name": "McCaffrican Americans",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 107,
       "projection_sources": [
         "sleeper"
@@ -6320,8 +6325,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-03T05:00:54.452Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 3,
+        "owner_id": "1129881968960901120",
+        "team_name": "Third Down Syndrome",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 122,
       "projection_sources": [
         "sleeper"
@@ -17250,6 +17260,14 @@
       ],
       "projected_bench": [
         {
+          "player_id": "11603",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "opponent": "CHI",
+          "projected_points": 8.39
+        },
+        {
           "player_id": "12509",
           "name": "Tre' Harris",
           "position": "WR",
@@ -17298,14 +17316,6 @@
           "projected_points": 0
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
           "player_id": "6904",
           "name": "Jalen Hurts",
           "position": "QB",
@@ -17344,7 +17354,7 @@
       "roster_id": 6,
       "owner_id": "1008209629677158400",
       "team_name": "McCaffrican Americans",
-      "projected_points": 92.46,
+      "projected_points": 92.96,
       "lineup_projection_coverage": 0.889,
       "projected_starter_count": 9,
       "projected_starters_with_points": 8,
@@ -17396,27 +17406,16 @@
         {
           "slot": "WR",
           "player": {
-            "player_id": "4983",
-            "name": "DJ Moore",
+            "player_id": "1479",
+            "name": "Keenan Allen",
             "position": "WR",
-            "team": "BUF",
-            "opponent": "BAL"
+            "team": "SF",
+            "opponent": "JAX"
           },
-          "projected_points": 14
+          "projected_points": 9.28
         },
         {
           "slot": "TE",
-          "player": {
-            "player_id": "5012",
-            "name": "Mark Andrews",
-            "position": "TE",
-            "team": "BAL",
-            "opponent": "BUF"
-          },
-          "projected_points": 8.78
-        },
-        {
-          "slot": "FLEX",
           "player": {
             "player_id": "5022",
             "name": "Dallas Goedert",
@@ -17425,6 +17424,17 @@
             "opponent": "WAS"
           },
           "projected_points": 10.27
+        },
+        {
+          "slot": "FLEX",
+          "player": {
+            "player_id": "4983",
+            "name": "DJ Moore",
+            "position": "WR",
+            "team": "BUF",
+            "opponent": "BAL"
+          },
+          "projected_points": 14
         },
         {
           "slot": "FLEX",
@@ -17457,6 +17467,14 @@
           "team": "TB",
           "opponent": "ATL",
           "projected_points": 15.28
+        },
+        {
+          "player_id": "5012",
+          "name": "Mark Andrews",
+          "position": "TE",
+          "team": "BAL",
+          "opponent": "BUF",
+          "projected_points": 8.78
         },
         {
           "player_id": "4039",
@@ -17619,12 +17637,12 @@
         "roster_id": 6,
         "owner_id": "1008209629677158400",
         "team_name": "McCaffrican Americans",
-        "projected_points": 92.46,
+        "projected_points": 92.96,
         "lineup_projection_coverage": 0.889
       },
       "projected_winner_roster_id": 1,
       "projected_winner_team": "Imperialist Junta",
-      "projected_margin": 17.26,
+      "projected_margin": 16.76,
       "projected_tie": false
     },
     {
