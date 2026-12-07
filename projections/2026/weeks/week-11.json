@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:00:54.316Z",
+  "generated_at": "2026-12-07T21:00:17.529Z",
   "season": "2026",
   "week": 11,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-04T21:00:53.816Z",
+      "fetched_at": "2026-12-07T21:00:17.090Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-04T21:00:49.352Z",
+      "fetched_at": "2026-12-07T21:00:12.788Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-04T21:00:47.796Z",
+      "fetched_at": "2026-12-07T21:00:11.981Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -7974,8 +7974,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-24T05:00:24.389Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 6,
+        "owner_id": "1008209629677158400",
+        "team_name": "McCaffrican Americans",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 158,
       "projection_sources": [
         "sleeper"
@@ -11469,13 +11474,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-24T05:00:24.147Z",
-      "ownership": {
-        "roster_id": 3,
-        "owner_id": "1129881968960901120",
-        "team_name": "Third Down Syndrome",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 237,
       "projection_sources": [
         "sleeper"
@@ -17077,6 +17077,14 @@
           "projected_points": 7.51
         },
         {
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF",
+          "opponent": "MIN",
+          "projected_points": 5.61
+        },
+        {
           "player_id": "9494",
           "name": "Marvin Mims Jr.",
           "position": "WR",
@@ -17262,12 +17270,12 @@
           "projected_points": 2.67
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI",
-          "opponent": "KC",
-          "projected_points": 1.55
+          "player_id": "11603",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "opponent": null,
+          "projected_points": 0
         },
         {
           "player_id": "8142",
