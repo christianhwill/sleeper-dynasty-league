@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:00:50.018Z",
+  "generated_at": "2026-12-07T18:00:13.826Z",
   "season": "2026",
   "week": 7,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-04T18:00:49.432Z",
+      "fetched_at": "2026-12-07T18:00:13.422Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-04T18:00:49.432Z",
+      "fetched_at": "2026-12-07T18:00:13.422Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-04T18:00:47.840Z",
+      "fetched_at": "2026-12-07T18:00:11.982Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 329,
-    "rostered_player_count_with_projection": 148,
+    "rostered_player_count_with_projection": 150,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -5653,8 +5653,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-10-27T04:00:31.190Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 6,
+        "owner_id": "1008209629677158400",
+        "team_name": "McCaffrican Americans",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 109,
       "projection_sources": [
         "sleeper"
@@ -6463,8 +6468,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-10-27T04:00:31.628Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 3,
+        "owner_id": "1129881968960901120",
+        "team_name": "Third Down Syndrome",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 126,
       "projection_sources": [
         "sleeper"
@@ -16923,7 +16933,7 @@
       "roster_id": 6,
       "owner_id": "1008209629677158400",
       "team_name": "McCaffrican Americans",
-      "projected_points": 78.81,
+      "projected_points": 81.15,
       "lineup_projection_coverage": 0.778,
       "projected_starter_count": 9,
       "projected_starters_with_points": 7,
@@ -16975,13 +16985,13 @@
         {
           "slot": "WR",
           "player": {
-            "player_id": "4039",
-            "name": "Cooper Kupp",
+            "player_id": "1479",
+            "name": "Keenan Allen",
             "position": "WR",
-            "team": "SEA",
-            "opponent": "KC"
+            "team": "SF",
+            "opponent": "MIN"
           },
-          "projected_points": 6.97
+          "projected_points": 9.31
         },
         {
           "slot": "TE",
@@ -17036,6 +17046,14 @@
           "team": "SEA",
           "opponent": "KC",
           "projected_points": 15.23
+        },
+        {
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "team": "SEA",
+          "opponent": "KC",
+          "projected_points": 6.97
         },
         {
           "player_id": "12502",
@@ -17116,10 +17134,10 @@
       "roster_id": 3,
       "owner_id": "1129881968960901120",
       "team_name": "Third Down Syndrome",
-      "projected_points": 47.17,
-      "lineup_projection_coverage": 0.667,
+      "projected_points": 55.02,
+      "lineup_projection_coverage": 0.778,
       "projected_starter_count": 9,
-      "projected_starters_with_points": 6,
+      "projected_starters_with_points": 7,
       "optimal_lineup": [
         {
           "slot": "QB",
@@ -17146,13 +17164,13 @@
         {
           "slot": "RB",
           "player": {
-            "player_id": "11583",
-            "name": "Jonathon Brooks",
+            "player_id": "13305",
+            "name": "Mike Washington Jr.",
             "position": "RB",
-            "team": "CAR",
-            "opponent": null
+            "team": "LV",
+            "opponent": "LAR"
           },
-          "projected_points": 0
+          "projected_points": 5.58
         },
         {
           "slot": "WR",
@@ -17179,6 +17197,17 @@
         {
           "slot": "TE",
           "player": {
+            "player_id": "11603",
+            "name": "AJ Barner",
+            "position": "TE",
+            "team": "SEA",
+            "opponent": "KC"
+          },
+          "projected_points": 7.85
+        },
+        {
+          "slot": "FLEX",
+          "player": {
             "player_id": "12517",
             "name": "Colston Loveland",
             "position": "TE",
@@ -17197,17 +17226,6 @@
             "opponent": "TEN"
           },
           "projected_points": 9.72
-        },
-        {
-          "slot": "FLEX",
-          "player": {
-            "player_id": "13305",
-            "name": "Mike Washington Jr.",
-            "position": "RB",
-            "team": "LV",
-            "opponent": "LAR"
-          },
-          "projected_points": 5.58
         },
         {
           "slot": "SUPER_FLEX",
@@ -17247,14 +17265,6 @@
           "projected_points": 0
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
           "player_id": "12483",
           "name": "Jack Bech",
           "position": "WR",
@@ -17275,6 +17285,14 @@
           "name": "Jeremiyah Love",
           "position": "RB",
           "team": "ARI",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "11583",
+          "name": "Jonathon Brooks",
+          "position": "RB",
+          "team": "CAR",
           "opponent": null,
           "projected_points": 0
         },
@@ -17369,7 +17387,7 @@
         "roster_id": 6,
         "owner_id": "1008209629677158400",
         "team_name": "McCaffrican Americans",
-        "projected_points": 78.81,
+        "projected_points": 81.15,
         "lineup_projection_coverage": 0.778
       },
       "team_2": {
@@ -17381,7 +17399,7 @@
       },
       "projected_winner_roster_id": 7,
       "projected_winner_team": "I Chase Brown People",
-      "projected_margin": 87.55,
+      "projected_margin": 85.21,
       "projected_tie": false
     },
     {
@@ -17392,8 +17410,8 @@
         "roster_id": 3,
         "owner_id": "1129881968960901120",
         "team_name": "Third Down Syndrome",
-        "projected_points": 47.17,
-        "lineup_projection_coverage": 0.667
+        "projected_points": 55.02,
+        "lineup_projection_coverage": 0.778
       },
       "team_2": {
         "roster_id": 9,
@@ -17404,7 +17422,7 @@
       },
       "projected_winner_roster_id": 9,
       "projected_winner_team": "The Crusty CreamPies",
-      "projected_margin": 109.74,
+      "projected_margin": 101.89,
       "projected_tie": false
     },
     {
