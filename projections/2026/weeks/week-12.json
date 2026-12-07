@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:00:59.054Z",
+  "generated_at": "2026-12-07T21:00:20.155Z",
   "season": "2026",
   "week": 12,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-04T21:00:58.468Z",
+      "fetched_at": "2026-12-07T21:00:19.753Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-04T21:00:49.352Z",
+      "fetched_at": "2026-12-07T21:00:12.788Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-04T21:00:47.796Z",
+      "fetched_at": "2026-12-07T21:00:11.981Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 397,
-    "rostered_player_count_with_projection": 172,
+    "rostered_player_count_with_projection": 173,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -7578,8 +7578,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-01T05:00:51.048Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 3,
+        "owner_id": "1129881968960901120",
+        "team_name": "Third Down Syndrome",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 148,
       "projection_sources": [
         "sleeper"
@@ -8508,8 +8513,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-01T05:00:51.126Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 6,
+        "owner_id": "1008209629677158400",
+        "team_name": "McCaffrican Americans",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 168,
       "projection_sources": [
         "sleeper"
@@ -13328,13 +13338,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-01T05:00:51.038Z",
-      "ownership": {
-        "roster_id": 3,
-        "owner_id": "1129881968960901120",
-        "team_name": "Third Down Syndrome",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 275,
       "projection_sources": [
         "sleeper"
@@ -20090,6 +20095,14 @@
           "projected_points": 8.04
         },
         {
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF",
+          "opponent": "SEA",
+          "projected_points": 6.41
+        },
+        {
           "player_id": "12504",
           "name": "Kaleb Johnson",
           "position": "RB",
@@ -20259,6 +20272,14 @@
       ],
       "projected_bench": [
         {
+          "player_id": "11603",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "opponent": "SF",
+          "projected_points": 7.3
+        },
+        {
           "player_id": "12509",
           "name": "Tre' Harris",
           "position": "WR",
@@ -20281,14 +20302,6 @@
           "team": "CHI",
           "opponent": "DET",
           "projected_points": 3.05
-        },
-        {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI",
-          "opponent": "WAS",
-          "projected_points": 2.03
         },
         {
           "player_id": "8142",
