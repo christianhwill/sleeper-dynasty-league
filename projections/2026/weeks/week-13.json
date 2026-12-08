@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:00:21.654Z",
+  "generated_at": "2026-12-08T18:00:13.548Z",
   "season": "2026",
   "week": 13,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-07T09:00:21.497Z",
+      "fetched_at": "2026-12-08T18:00:13.141Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-07T09:00:13.046Z",
+      "fetched_at": "2026-12-08T18:00:13.141Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-07T09:00:11.607Z",
+      "fetched_at": "2026-12-08T18:00:12.253Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -127,15 +127,15 @@
     "matchup_result": "The projected favorite is the team with the higher optimized lineup score. Win probability is intentionally withheld until historical projection errors have been backtested."
   },
   "data_quality": {
-    "player_count": 359,
+    "player_count": 349,
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
-    "players_with_one_source": 359,
+    "players_with_one_source": 349,
     "rostered_player_count_with_projection": 153,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
-  "player_count": 359,
+  "player_count": 349,
   "team_count": 10,
   "matchup_count": 5,
   "players": [
@@ -170,7 +170,7 @@
         "rush_yd": 104.32
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.700Z",
+      "source_last_modified": "2026-12-08T05:00:21.295Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -201,27 +201,27 @@
       "team": "SEA",
       "opponent": "DAL",
       "game_date": "2026-12-07",
-      "projected_points": 26.65,
+      "projected_points": 26.42,
       "provider_points": {
-        "ppr": 26.65,
-        "half_ppr": 23.01,
-        "standard": 19.36
+        "ppr": 26.46,
+        "half_ppr": 22.83,
+        "standard": 19.19
       },
       "projected_stats": {
         "fum": 0.08,
         "fum_lost": 0.03,
         "gp": 1,
-        "rec": 7.29,
+        "rec": 7.27,
         "rec_2pt": 0.05,
-        "rec_td": 1.13,
-        "rec_tgt": 10.17,
-        "rec_yd": 120.92,
+        "rec_td": 1.1,
+        "rec_tgt": 10.15,
+        "rec_yd": 120.63,
         "rush_att": 0.51,
         "rush_td": 0.02,
         "rush_yd": 3.25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.603Z",
+      "source_last_modified": "2026-12-08T05:00:21.750Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -274,7 +274,7 @@
         "rush_yd": 27.77
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.181Z",
+      "source_last_modified": "2026-12-08T05:00:21.518Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -325,7 +325,7 @@
         "rush_yd": 1.55
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.714Z",
+      "source_last_modified": "2026-12-08T05:00:21.300Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -377,7 +377,7 @@
         "rush_yd": 94.07
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.009Z",
+      "source_last_modified": "2026-12-08T05:00:21.439Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -429,7 +429,7 @@
         "rush_yd": 100.26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.545Z",
+      "source_last_modified": "2026-12-08T05:00:21.189Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -481,7 +481,7 @@
         "rush_yd": 79.72
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.001Z",
+      "source_last_modified": "2026-12-08T05:00:21.440Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -534,7 +534,7 @@
         "rush_yd": 14.3
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.844Z",
+      "source_last_modified": "2026-12-08T05:00:21.360Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -587,7 +587,7 @@
         "rush_yd": 23.9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.993Z",
+      "source_last_modified": "2026-12-08T05:00:21.437Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -639,7 +639,7 @@
         "rush_yd": 5.54
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.696Z",
+      "source_last_modified": "2026-12-08T05:00:21.272Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -692,7 +692,7 @@
         "rush_yd": 17.86
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.538Z",
+      "source_last_modified": "2026-12-08T05:00:21.186Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -745,7 +745,7 @@
         "rush_yd": 40.88
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.053Z",
+      "source_last_modified": "2026-12-08T05:00:21.440Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -776,29 +776,29 @@
       "team": "SEA",
       "opponent": "DAL",
       "game_date": "2026-12-07",
-      "projected_points": 19.08,
+      "projected_points": 18.84,
       "provider_points": {
-        "ppr": 19.03,
-        "half_ppr": 19.03,
-        "standard": 19.03
+        "ppr": 18.84,
+        "half_ppr": 18.84,
+        "standard": 18.84
       },
       "projected_stats": {
-        "fum": 0.44,
+        "fum": 0.43,
         "fum_lost": 0.19,
         "gp": 1,
         "pass_2pt": 0.09,
-        "pass_att": 30.28,
-        "pass_cmp": 20.07,
+        "pass_att": 30.21,
+        "pass_cmp": 20.02,
         "pass_int": 0.9,
-        "pass_td": 1.95,
-        "pass_yd": 243.6,
+        "pass_td": 1.91,
+        "pass_yd": 243.02,
         "rush_2pt": 0.01,
         "rush_att": 2.78,
-        "rush_td": 0.15,
-        "rush_yd": 17.13
+        "rush_td": 0.14,
+        "rush_yd": 17.16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.585Z",
+      "source_last_modified": "2026-12-08T05:00:21.740Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -849,7 +849,7 @@
         "rush_yd": 105.39
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.192Z",
+      "source_last_modified": "2026-12-08T05:00:21.522Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -899,7 +899,7 @@
         "rush_yd": 0.21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.557Z",
+      "source_last_modified": "2026-12-08T05:00:21.195Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -950,7 +950,7 @@
         "rush_yd": 1.35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.587Z",
+      "source_last_modified": "2026-12-08T05:00:21.218Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -1002,7 +1002,7 @@
         "rush_yd": 73.85
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.165Z",
+      "source_last_modified": "2026-12-08T05:00:21.514Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -1055,7 +1055,7 @@
         "rush_yd": 16.53
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.538Z",
+      "source_last_modified": "2026-12-08T05:00:21.185Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1064,56 +1064,6 @@
       },
       "league_status": "rostered",
       "projection_rank": 18,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "6786",
-      "name": "CeeDee Lamb",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "DAL",
-      "opponent": "SEA",
-      "game_date": "2026-12-07",
-      "projected_points": 17.57,
-      "provider_points": {
-        "ppr": 17.59,
-        "half_ppr": 14.32,
-        "standard": 11.04
-      },
-      "projected_stats": {
-        "fum": 0.07,
-        "fum_lost": 0.03,
-        "gp": 1,
-        "rec": 6.55,
-        "rec_2pt": 0.04,
-        "rec_td": 0.5,
-        "rec_tgt": 10.78,
-        "rec_yd": 79.34,
-        "rush_att": 0.17,
-        "rush_yd": 0.67
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.463Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
-      "projection_rank": 19,
       "projection_sources": [
         "sleeper"
       ],
@@ -1158,7 +1108,57 @@
         "rush_yd": 21.48
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.150Z",
+      "source_last_modified": "2026-12-08T05:00:21.511Z",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
+      "projection_rank": 19,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "6786",
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "DAL",
+      "opponent": "SEA",
+      "game_date": "2026-12-07",
+      "projected_points": 17.47,
+      "provider_points": {
+        "ppr": 17.49,
+        "half_ppr": 14.22,
+        "standard": 10.96
+      },
+      "projected_stats": {
+        "fum": 0.07,
+        "fum_lost": 0.03,
+        "gp": 1,
+        "rec": 6.53,
+        "rec_2pt": 0.04,
+        "rec_td": 0.49,
+        "rec_tgt": 10.76,
+        "rec_yd": 79.14,
+        "rush_att": 0.17,
+        "rush_yd": 0.67
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.677Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -1209,7 +1209,7 @@
         "rush_yd": 0.58
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.868Z",
+      "source_last_modified": "2026-12-08T05:00:21.378Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1262,7 +1262,7 @@
         "rush_yd": 26.94
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.537Z",
+      "source_last_modified": "2026-12-08T05:00:21.185Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -1313,7 +1313,7 @@
         "rush_yd": 1.01
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.875Z",
+      "source_last_modified": "2026-12-08T05:00:21.370Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1366,7 +1366,7 @@
         "rush_yd": 8.54
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.297Z",
+      "source_last_modified": "2026-12-08T05:00:21.590Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -1418,7 +1418,7 @@
         "rush_yd": 76.74
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.553Z",
+      "source_last_modified": "2026-12-08T05:00:21.192Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1466,7 +1466,7 @@
         "rec_yd": 87.89
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.020Z",
+      "source_last_modified": "2026-12-08T05:00:21.452Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -1519,7 +1519,7 @@
         "rush_yd": 12.7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.432Z",
+      "source_last_modified": "2026-12-08T05:00:21.663Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -1569,7 +1569,7 @@
         "rush_yd": 0.28
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.316Z",
+      "source_last_modified": "2026-12-08T05:00:21.607Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -1622,7 +1622,7 @@
         "rush_yd": 12.12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.541Z",
+      "source_last_modified": "2026-12-08T05:00:21.187Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -1675,7 +1675,7 @@
         "rush_yd": 18.69
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.697Z",
+      "source_last_modified": "2026-12-08T05:00:21.269Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -1706,29 +1706,29 @@
       "team": "DAL",
       "opponent": "SEA",
       "game_date": "2026-12-07",
-      "projected_points": 16.57,
+      "projected_points": 16.43,
       "provider_points": {
-        "ppr": 16.58,
-        "half_ppr": 16.58,
-        "standard": 16.58
+        "ppr": 16.43,
+        "half_ppr": 16.43,
+        "standard": 16.43
       },
       "projected_stats": {
         "fum": 0.48,
         "fum_lost": 0.21,
         "gp": 1,
         "pass_2pt": 0.12,
-        "pass_att": 36.81,
-        "pass_cmp": 23.21,
+        "pass_att": 36.71,
+        "pass_cmp": 23.15,
         "pass_int": 0.7,
-        "pass_td": 1.51,
-        "pass_yd": 237.64,
+        "pass_td": 1.48,
+        "pass_yd": 237.04,
         "rush_2pt": 0.01,
-        "rush_att": 3.4,
+        "rush_att": 3.42,
         "rush_td": 0.11,
-        "rush_yd": 12.21
+        "rush_yd": 12.28
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.438Z",
+      "source_last_modified": "2026-12-08T05:00:21.663Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -1759,28 +1759,28 @@
       "team": "SEA",
       "opponent": "DAL",
       "game_date": "2026-12-07",
-      "projected_points": 16.33,
+      "projected_points": 16.24,
       "provider_points": {
-        "ppr": 16.31,
-        "half_ppr": 15.32,
-        "standard": 14.33
+        "ppr": 16.25,
+        "half_ppr": 15.27,
+        "standard": 14.28
       },
       "projected_stats": {
         "fum": 0.19,
-        "fum_lost": 0.09,
+        "fum_lost": 0.08,
         "gp": 1,
-        "rec": 1.98,
+        "rec": 1.97,
         "rec_2pt": 0.01,
-        "rec_td": 0.12,
+        "rec_td": 0.11,
         "rec_tgt": 2.42,
-        "rec_yd": 13.86,
+        "rec_yd": 13.83,
         "rush_2pt": 0.02,
-        "rush_att": 17.94,
-        "rush_td": 0.5,
-        "rush_yd": 93.68
+        "rush_att": 17.97,
+        "rush_td": 0.49,
+        "rush_yd": 93.84
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.592Z",
+      "source_last_modified": "2026-12-08T05:00:21.742Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1833,7 +1833,7 @@
         "rush_yd": 24.41
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.004Z",
+      "source_last_modified": "2026-12-08T05:00:21.437Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -1883,7 +1883,7 @@
         "rush_yd": 0.53
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.202Z",
+      "source_last_modified": "2026-12-08T05:00:21.528Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -1936,7 +1936,7 @@
         "rush_yd": 13.6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.311Z",
+      "source_last_modified": "2026-12-08T05:00:21.576Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -1988,7 +1988,7 @@
         "rush_yd": 64.84
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.169Z",
+      "source_last_modified": "2026-12-08T05:00:21.519Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -2038,7 +2038,7 @@
         "rush_yd": 0.2
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.330Z",
+      "source_last_modified": "2026-12-08T05:00:21.587Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -2091,7 +2091,7 @@
         "rush_yd": 18.88
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.858Z",
+      "source_last_modified": "2026-12-08T05:00:21.361Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -2141,7 +2141,7 @@
         "rush_yd": 0.38
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.892Z",
+      "source_last_modified": "2026-12-08T05:00:21.379Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -2193,7 +2193,7 @@
         "rush_yd": 48.23
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.541Z",
+      "source_last_modified": "2026-12-08T05:00:21.187Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -2244,7 +2244,7 @@
         "rush_yd": 3.26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.580Z",
+      "source_last_modified": "2026-12-08T05:00:21.208Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -2294,7 +2294,7 @@
         "rush_yd": 0.17
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.052Z",
+      "source_last_modified": "2026-12-08T05:00:21.452Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -2347,7 +2347,7 @@
         "rush_yd": 15.36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.161Z",
+      "source_last_modified": "2026-12-08T05:00:21.513Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -2398,7 +2398,7 @@
         "rush_yd": 1.03
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.448Z",
+      "source_last_modified": "2026-12-08T05:00:21.671Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -2451,7 +2451,7 @@
         "rush_yd": 16.54
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.913Z",
+      "source_last_modified": "2026-12-08T05:00:21.370Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -2503,7 +2503,7 @@
         "rush_yd": 68.55
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.927Z",
+      "source_last_modified": "2026-12-08T05:00:21.372Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -2555,7 +2555,7 @@
         "rush_yd": 74.51
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.754Z",
+      "source_last_modified": "2026-12-08T05:00:21.295Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -2603,7 +2603,7 @@
         "rec_yd": 53.5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.896Z",
+      "source_last_modified": "2026-12-08T05:00:21.382Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -2634,28 +2634,28 @@
       "team": "DAL",
       "opponent": "SEA",
       "game_date": "2026-12-07",
-      "projected_points": 14.23,
+      "projected_points": 14.19,
       "provider_points": {
-        "ppr": 14.23,
-        "half_ppr": 13.02,
-        "standard": 11.8
+        "ppr": 14.18,
+        "half_ppr": 12.97,
+        "standard": 11.76
       },
       "projected_stats": {
         "fum": 0.17,
         "fum_lost": 0.08,
         "gp": 1,
-        "rec": 2.43,
+        "rec": 2.42,
         "rec_2pt": 0.01,
         "rec_td": 0.11,
         "rec_tgt": 2.94,
-        "rec_yd": 8.09,
+        "rec_yd": 8.07,
         "rush_2pt": 0.06,
-        "rush_att": 17.04,
-        "rush_td": 0.79,
-        "rush_yd": 56.11
+        "rush_att": 17.15,
+        "rush_td": 0.78,
+        "rush_yd": 56.47
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.449Z",
+      "source_last_modified": "2026-12-08T05:00:21.667Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -2703,7 +2703,7 @@
         "rec_yd": 60.8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.030Z",
+      "source_last_modified": "2026-12-08T05:00:21.460Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -2755,7 +2755,7 @@
         "rush_yd": 61.43
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.352Z",
+      "source_last_modified": "2026-12-08T05:00:21.603Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -2806,7 +2806,7 @@
         "rush_yd": 3.42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.744Z",
+      "source_last_modified": "2026-12-08T05:00:21.299Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -2859,7 +2859,7 @@
         "rush_yd": 20.84
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.866Z",
+      "source_last_modified": "2026-12-08T05:00:21.366Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -2910,7 +2910,7 @@
         "rush_yd": 1.22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.583Z",
+      "source_last_modified": "2026-12-08T05:00:21.212Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -2962,7 +2962,7 @@
         "rush_yd": 64.91
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.150Z",
+      "source_last_modified": "2026-12-08T05:00:21.507Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -3014,7 +3014,7 @@
         "rush_yd": 55.64
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.849Z",
+      "source_last_modified": "2026-12-08T05:00:21.365Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -3045,26 +3045,26 @@
       "team": "DAL",
       "opponent": "SEA",
       "game_date": "2026-12-07",
-      "projected_points": 13.46,
+      "projected_points": 13.43,
       "provider_points": {
-        "ppr": 13.48,
-        "half_ppr": 11.06,
-        "standard": 8.63
+        "ppr": 13.41,
+        "half_ppr": 10.99,
+        "standard": 8.57
       },
       "projected_stats": {
         "fum": 0.05,
         "fum_lost": 0.02,
         "gp": 1,
-        "rec": 4.84,
+        "rec": 4.83,
         "rec_2pt": 0.03,
         "rec_td": 0.33,
-        "rec_tgt": 8.47,
-        "rec_yd": 65.97,
+        "rec_tgt": 8.44,
+        "rec_yd": 65.81,
         "rush_att": 0.05,
         "rush_yd": 0.19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.452Z",
+      "source_last_modified": "2026-12-08T05:00:21.675Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -3114,7 +3114,7 @@
         "rush_yd": 0.3
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.186Z",
+      "source_last_modified": "2026-12-08T05:00:21.531Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -3164,7 +3164,7 @@
         "rush_yd": 0.1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.945Z",
+      "source_last_modified": "2026-12-08T05:00:21.390Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -3215,7 +3215,7 @@
         "rush_yd": 1.58
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.202Z",
+      "source_last_modified": "2026-12-08T05:00:21.531Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -3264,7 +3264,7 @@
         "rush_yd": 7.92
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.142Z",
+      "source_last_modified": "2026-12-08T05:00:21.505Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 61,
@@ -3311,7 +3311,7 @@
         "rush_yd": 3.9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.738Z",
+      "source_last_modified": "2026-12-08T05:00:21.271Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -3362,7 +3362,7 @@
         "rush_yd": 71.48
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.583Z",
+      "source_last_modified": "2026-12-08T05:00:21.743Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -3412,7 +3412,7 @@
         "rush_yd": 0.27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.755Z",
+      "source_last_modified": "2026-12-08T05:00:21.308Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -3464,7 +3464,7 @@
         "rush_yd": 56.98
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.878Z",
+      "source_last_modified": "2026-12-08T05:00:21.370Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -3517,7 +3517,7 @@
         "rush_yd": 17.36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.018Z",
+      "source_last_modified": "2026-12-08T05:00:21.440Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -3567,7 +3567,7 @@
         "rush_yd": 0.42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.073Z",
+      "source_last_modified": "2026-12-08T05:00:21.451Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -3618,7 +3618,7 @@
         "rush_yd": 61.98
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.712Z",
+      "source_last_modified": "2026-12-08T05:00:21.291Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -3670,7 +3670,7 @@
         "rush_yd": 13.8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.337Z",
+      "source_last_modified": "2026-12-08T05:00:21.597Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 69,
@@ -3717,7 +3717,7 @@
         "rush_yd": 43.07
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.743Z",
+      "source_last_modified": "2026-12-08T05:00:21.274Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -3767,7 +3767,7 @@
         "rush_yd": 0.05
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.554Z",
+      "source_last_modified": "2026-12-08T05:00:21.210Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -3819,7 +3819,7 @@
         "rush_yd": 60.96
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.548Z",
+      "source_last_modified": "2026-12-08T05:00:21.191Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -3871,7 +3871,7 @@
         "rush_yd": 13.33
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.684Z",
+      "source_last_modified": "2026-12-08T05:00:21.276Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -3921,7 +3921,7 @@
         "rush_yd": 0.4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.890Z",
+      "source_last_modified": "2026-12-08T05:00:21.381Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -3973,7 +3973,7 @@
         "rush_yd": 52.01
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.309Z",
+      "source_last_modified": "2026-12-08T05:00:21.596Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -4021,7 +4021,7 @@
         "rec_yd": 57.75
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.601Z",
+      "source_last_modified": "2026-12-08T05:00:21.227Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -4069,7 +4069,7 @@
         "rec_yd": 50.18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.894Z",
+      "source_last_modified": "2026-12-08T05:00:21.387Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -4120,7 +4120,7 @@
         "rush_yd": 1.74
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.186Z",
+      "source_last_modified": "2026-12-08T05:00:21.529Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -4170,7 +4170,7 @@
         "rush_yd": 0.25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.181Z",
+      "source_last_modified": "2026-12-08T05:00:21.526Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -4222,7 +4222,7 @@
         "rush_yd": 4.41
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.571Z",
+      "source_last_modified": "2026-12-08T05:00:21.733Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 80,
@@ -4268,7 +4268,7 @@
         "rush_yd": 63.41
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.305Z",
+      "source_last_modified": "2026-12-08T05:00:21.600Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -4320,7 +4320,7 @@
         "rush_yd": 49.86
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.036Z",
+      "source_last_modified": "2026-12-08T05:00:21.448Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -4371,7 +4371,7 @@
         "rush_yd": 51.13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.057Z",
+      "source_last_modified": "2026-12-08T05:00:21.445Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -4422,7 +4422,7 @@
         "rush_yd": 54.05
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.696Z",
+      "source_last_modified": "2026-12-08T05:00:21.299Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -4473,7 +4473,7 @@
         "rush_yd": 54.02
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.319Z",
+      "source_last_modified": "2026-12-08T05:00:21.584Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -4523,7 +4523,7 @@
         "rush_yd": 0.37
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.742Z",
+      "source_last_modified": "2026-12-08T05:00:21.299Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -4571,7 +4571,7 @@
         "rec_yd": 41.37
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.340Z",
+      "source_last_modified": "2026-12-08T05:00:21.617Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -4621,7 +4621,7 @@
         "rush_yd": 0.52
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.205Z",
+      "source_last_modified": "2026-12-08T05:00:21.533Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -4673,7 +4673,7 @@
         "rush_yd": 39.14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.861Z",
+      "source_last_modified": "2026-12-08T05:00:21.366Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 89,
@@ -4718,7 +4718,7 @@
         "rush_yd": 0.4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.747Z",
+      "source_last_modified": "2026-12-08T05:00:21.316Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -4766,7 +4766,7 @@
         "rec_yd": 42.86
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.092Z",
+      "source_last_modified": "2026-12-08T05:00:21.458Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -4817,7 +4817,7 @@
         "rush_yd": 1.16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.033Z",
+      "source_last_modified": "2026-12-08T05:00:21.455Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -4865,7 +4865,7 @@
         "rec_yd": 35.68
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.590Z",
+      "source_last_modified": "2026-12-08T05:00:21.224Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -4917,7 +4917,7 @@
         "rush_yd": 33.68
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.156Z",
+      "source_last_modified": "2026-12-08T05:00:21.517Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -4965,7 +4965,7 @@
         "rec_yd": 49.45
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.225Z",
+      "source_last_modified": "2026-12-08T05:00:21.540Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -5015,7 +5015,7 @@
         "rush_yd": 0.38
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.056Z",
+      "source_last_modified": "2026-12-08T05:00:21.454Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -5066,7 +5066,7 @@
         "rush_yd": 5.28
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.726Z",
+      "source_last_modified": "2026-12-08T05:00:21.309Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -5117,7 +5117,7 @@
         "rush_yd": 48.37
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.307Z",
+      "source_last_modified": "2026-12-08T05:00:21.596Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -5165,7 +5165,7 @@
         "rec_yd": 42.91
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.013Z",
+      "source_last_modified": "2026-12-08T05:00:21.449Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -5217,7 +5217,7 @@
         "rush_yd": 36.68
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.551Z",
+      "source_last_modified": "2026-12-08T05:00:21.193Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -5269,7 +5269,7 @@
         "rush_yd": 34.26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.435Z",
+      "source_last_modified": "2026-12-08T05:00:21.665Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -5320,7 +5320,7 @@
         "rush_yd": 41.25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.579Z",
+      "source_last_modified": "2026-12-08T05:00:21.736Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -5370,7 +5370,7 @@
         "rush_yd": 0.66
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.742Z",
+      "source_last_modified": "2026-12-08T05:00:21.306Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -5418,7 +5418,7 @@
         "rec_yd": 44.81
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.792Z",
+      "source_last_modified": "2026-12-08T05:00:21.299Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -5468,7 +5468,7 @@
         "rush_yd": 0.2
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.060Z",
+      "source_last_modified": "2026-12-08T05:00:21.455Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -5518,7 +5518,7 @@
         "rush_yd": 0.68
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.168Z",
+      "source_last_modified": "2026-12-08T05:00:21.520Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -5568,7 +5568,7 @@
         "rush_yd": 0.55
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.746Z",
+      "source_last_modified": "2026-12-08T05:00:21.303Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -5619,7 +5619,7 @@
         "rush_yd": 0.74
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.591Z",
+      "source_last_modified": "2026-12-08T05:00:21.747Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -5670,7 +5670,7 @@
         "rush_yd": 2.12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.328Z",
+      "source_last_modified": "2026-12-08T05:00:21.611Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -5701,26 +5701,26 @@
       "team": "DAL",
       "opponent": "SEA",
       "game_date": "2026-12-07",
-      "projected_points": 8.25,
+      "projected_points": 8.23,
       "provider_points": {
-        "ppr": 8.28,
-        "half_ppr": 6.62,
-        "standard": 4.96
+        "ppr": 8.23,
+        "half_ppr": 6.58,
+        "standard": 4.92
       },
       "projected_stats": {
         "fum": 0.03,
         "fum_lost": 0.02,
         "gp": 1,
-        "rec": 3.32,
+        "rec": 3.31,
         "rec_2pt": 0.02,
         "rec_td": 0.21,
-        "rec_tgt": 5.15,
-        "rec_yd": 36.48,
+        "rec_tgt": 5.14,
+        "rec_yd": 36.39,
         "rush_att": 0.05,
         "rush_yd": 0.18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.461Z",
+      "source_last_modified": "2026-12-08T05:00:21.671Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 110,
@@ -5765,7 +5765,7 @@
         "rush_yd": 0.15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.333Z",
+      "source_last_modified": "2026-12-08T05:00:21.608Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -5774,57 +5774,6 @@
       },
       "league_status": "rostered",
       "projection_rank": 111,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "11603",
-      "name": "AJ Barner",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "SEA",
-      "opponent": "DAL",
-      "game_date": "2026-12-07",
-      "projected_points": 8.18,
-      "provider_points": {
-        "ppr": 8.2,
-        "half_ppr": 6.67,
-        "standard": 5.14
-      },
-      "projected_stats": {
-        "fum": 0.03,
-        "fum_lost": 0.02,
-        "gp": 1,
-        "rec": 3.06,
-        "rec_2pt": 0.01,
-        "rec_td": 0.25,
-        "rec_tgt": 4.34,
-        "rec_yd": 30.02,
-        "rush_att": 0.68,
-        "rush_td": 0.06,
-        "rush_yd": 2.78
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.619Z",
-      "ownership": {
-        "roster_id": 3,
-        "owner_id": "1129881968960901120",
-        "team_name": "Third Down Syndrome",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
-      "projection_rank": 112,
       "projection_sources": [
         "sleeper"
       ],
@@ -5866,11 +5815,62 @@
         "rush_yd": 0.51
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.029Z",
+      "source_last_modified": "2026-12-08T05:00:21.453Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
         "team_name": "Raw Dawgs",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
+      "projection_rank": 112,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "11603",
+      "name": "AJ Barner",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "SEA",
+      "opponent": "DAL",
+      "game_date": "2026-12-07",
+      "projected_points": 8.1,
+      "provider_points": {
+        "ppr": 8.15,
+        "half_ppr": 6.62,
+        "standard": 5.1
+      },
+      "projected_stats": {
+        "fum": 0.03,
+        "fum_lost": 0.02,
+        "gp": 1,
+        "rec": 3.05,
+        "rec_2pt": 0.01,
+        "rec_td": 0.24,
+        "rec_tgt": 4.33,
+        "rec_yd": 29.95,
+        "rush_att": 0.68,
+        "rush_td": 0.06,
+        "rush_yd": 2.79
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.759Z",
+      "ownership": {
+        "roster_id": 3,
+        "owner_id": "1129881968960901120",
+        "team_name": "Third Down Syndrome",
         "roster_status": "active_roster"
       },
       "league_status": "rostered",
@@ -5899,9 +5899,9 @@
       "game_date": "2026-12-07",
       "projected_points": 8.04,
       "provider_points": {
-        "ppr": 8.08,
-        "half_ppr": 6.79,
-        "standard": 5.51
+        "ppr": 8.02,
+        "half_ppr": 6.74,
+        "standard": 5.46
       },
       "projected_stats": {
         "fum": 0.03,
@@ -5910,13 +5910,13 @@
         "rec": 2.57,
         "rec_2pt": 0.02,
         "rec_td": 0.32,
-        "rec_tgt": 3.88,
-        "rec_yd": 34.9,
+        "rec_tgt": 3.87,
+        "rec_yd": 34.82,
         "rush_att": 0.08,
         "rush_yd": 0.43
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.613Z",
+      "source_last_modified": "2026-12-08T05:00:21.757Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -5964,7 +5964,7 @@
         "rec_yd": 34.14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.374Z",
+      "source_last_modified": "2026-12-08T05:00:21.615Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -6012,7 +6012,7 @@
         "rec_yd": 40.49
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.562Z",
+      "source_last_modified": "2026-12-08T05:00:21.214Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -6062,7 +6062,7 @@
         "rush_yd": 0.37
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.346Z",
+      "source_last_modified": "2026-12-08T05:00:21.591Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -6112,7 +6112,7 @@
         "rush_yd": 0.37
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.883Z",
+      "source_last_modified": "2026-12-08T05:00:21.371Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -6160,7 +6160,7 @@
         "rec_yd": 28.69
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.068Z",
+      "source_last_modified": "2026-12-08T05:00:21.459Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 119,
@@ -6207,7 +6207,7 @@
         "rush_yd": 28.23
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.689Z",
+      "source_last_modified": "2026-12-08T05:00:21.278Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -6255,7 +6255,7 @@
         "rec_yd": 36.12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.475Z",
+      "source_last_modified": "2026-12-08T05:00:21.684Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -6306,7 +6306,7 @@
         "rush_yd": 0.76
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.362Z",
+      "source_last_modified": "2026-12-08T05:00:21.611Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 122,
@@ -6351,7 +6351,7 @@
         "rush_yd": 0.22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.452Z",
+      "source_last_modified": "2026-12-08T05:00:21.673Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -6403,7 +6403,7 @@
         "rush_yd": 29.34
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.325Z",
+      "source_last_modified": "2026-12-08T05:00:21.580Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 124,
@@ -6446,7 +6446,7 @@
         "rec_yd": 33.09
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.204Z",
+      "source_last_modified": "2026-12-08T05:00:21.537Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 125,
@@ -6493,7 +6493,7 @@
         "rush_yd": 24.34
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.550Z",
+      "source_last_modified": "2026-12-08T05:00:21.187Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -6542,7 +6542,7 @@
         "rush_yd": 6.12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.301Z",
+      "source_last_modified": "2026-12-08T05:00:21.594Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 127,
@@ -6585,7 +6585,7 @@
         "rec_yd": 35.31
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.359Z",
+      "source_last_modified": "2026-12-08T05:00:21.609Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -6634,7 +6634,7 @@
         "rush_yd": 0.5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.881Z",
+      "source_last_modified": "2026-12-08T05:00:21.373Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -6685,7 +6685,7 @@
         "rush_yd": 28.2
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.061Z",
+      "source_last_modified": "2026-12-08T05:00:21.443Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 130,
@@ -6730,7 +6730,7 @@
         "rush_yd": 0.1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.931Z",
+      "source_last_modified": "2026-12-08T05:00:21.380Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -6781,7 +6781,7 @@
         "rush_yd": 1.16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.081Z",
+      "source_last_modified": "2026-12-08T05:00:21.455Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 132,
@@ -6826,7 +6826,7 @@
         "rush_yd": 0.24
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.610Z",
+      "source_last_modified": "2026-12-08T05:00:21.752Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -6874,7 +6874,7 @@
         "rec_yd": 30.92
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.811Z",
+      "source_last_modified": "2026-12-08T05:00:21.312Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 134,
@@ -6917,7 +6917,7 @@
         "rec_yd": 27.98
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.598Z",
+      "source_last_modified": "2026-12-08T05:00:21.223Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -6965,7 +6965,7 @@
         "rec_yd": 25.66
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.620Z",
+      "source_last_modified": "2026-12-08T05:00:21.753Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -7016,7 +7016,7 @@
         "rush_yd": 33.92
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.442Z",
+      "source_last_modified": "2026-12-08T05:00:21.667Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -7064,7 +7064,7 @@
         "rec_yd": 32.18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.602Z",
+      "source_last_modified": "2026-12-08T05:00:21.220Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -7114,7 +7114,7 @@
         "rush_yd": 1.26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.560Z",
+      "source_last_modified": "2026-12-08T05:00:21.212Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 139,
@@ -7154,7 +7154,7 @@
         "rec_yd": 32.4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.186Z",
+      "source_last_modified": "2026-12-08T05:00:21.519Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 140,
@@ -7200,7 +7200,7 @@
         "rush_yd": 1.08
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.560Z",
+      "source_last_modified": "2026-12-08T05:00:21.197Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 141,
@@ -7246,7 +7246,7 @@
         "rush_yd": 29.9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.546Z",
+      "source_last_modified": "2026-12-08T05:00:21.189Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -7294,7 +7294,7 @@
         "rec_yd": 27.25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.953Z",
+      "source_last_modified": "2026-12-08T05:00:21.399Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -7342,56 +7342,10 @@
         "rec_yd": 30.74
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.761Z",
+      "source_last_modified": "2026-12-08T05:00:21.306Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 144,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "8676",
-      "name": "Rashid Shaheed",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "SEA",
-      "opponent": "DAL",
-      "game_date": "2026-12-07",
-      "projected_points": 6.59,
-      "provider_points": {
-        "ppr": 6.55,
-        "half_ppr": 5.54,
-        "standard": 4.54
-      },
-      "projected_stats": {
-        "fum": 0.03,
-        "fum_lost": 0.01,
-        "gp": 1,
-        "rec": 2.01,
-        "rec_2pt": 0.01,
-        "rec_td": 0.13,
-        "rec_tgt": 3.64,
-        "rec_yd": 28.76,
-        "rush_att": 0.75,
-        "rush_td": 0.06,
-        "rush_yd": 5.6
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.600Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 145,
       "projection_sources": [
         "sleeper"
       ],
@@ -7431,10 +7385,10 @@
         "rec_yd": 30.74
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.787Z",
+      "source_last_modified": "2026-12-08T05:00:21.297Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 146,
+      "projection_rank": 145,
       "projection_sources": [
         "sleeper"
       ],
@@ -7474,7 +7428,53 @@
         "rec_yd": 30.27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.056Z",
+      "source_last_modified": "2026-12-08T05:00:21.465Z",
+      "ownership": null,
+      "league_status": "free_agent",
+      "projection_rank": 146,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "8676",
+      "name": "Rashid Shaheed",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "SEA",
+      "opponent": "DAL",
+      "game_date": "2026-12-07",
+      "projected_points": 6.52,
+      "provider_points": {
+        "ppr": 6.51,
+        "half_ppr": 5.51,
+        "standard": 4.51
+      },
+      "projected_stats": {
+        "fum": 0.03,
+        "fum_lost": 0.01,
+        "gp": 1,
+        "rec": 2.01,
+        "rec_2pt": 0.01,
+        "rec_td": 0.13,
+        "rec_tgt": 3.63,
+        "rec_yd": 28.69,
+        "rush_att": 0.75,
+        "rush_td": 0.05,
+        "rush_yd": 5.61
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.749Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 147,
@@ -7517,7 +7517,7 @@
         "rec_yd": 27.79
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.194Z",
+      "source_last_modified": "2026-12-08T05:00:21.524Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 148,
@@ -7560,7 +7560,7 @@
         "rec_yd": 30.93
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.180Z",
+      "source_last_modified": "2026-12-08T05:00:21.527Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 149,
@@ -7605,7 +7605,7 @@
         "rush_yd": 0.56
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.885Z",
+      "source_last_modified": "2026-12-08T05:00:21.376Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 150,
@@ -7648,7 +7648,7 @@
         "rec_yd": 28.67
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.600Z",
+      "source_last_modified": "2026-12-08T05:00:21.750Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -7697,7 +7697,7 @@
         "rush_yd": 0.13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.701Z",
+      "source_last_modified": "2026-12-08T05:00:21.301Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 152,
@@ -7740,7 +7740,7 @@
         "rec_yd": 28.07
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.458Z",
+      "source_last_modified": "2026-12-08T05:00:21.676Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -7791,7 +7791,7 @@
         "rush_yd": 23.26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.870Z",
+      "source_last_modified": "2026-12-08T05:00:21.368Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -7842,7 +7842,7 @@
         "rush_yd": 29.87
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.704Z",
+      "source_last_modified": "2026-12-08T05:00:21.271Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 155,
@@ -7885,7 +7885,7 @@
         "rec_yd": 27.73
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.775Z",
+      "source_last_modified": "2026-12-08T05:00:21.306Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 156,
@@ -7928,7 +7928,7 @@
         "rec_yd": 26.51
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.195Z",
+      "source_last_modified": "2026-12-08T05:00:21.536Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 157,
@@ -7971,7 +7971,7 @@
         "rec_yd": 25.52
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.334Z",
+      "source_last_modified": "2026-12-08T05:00:21.594Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 158,
@@ -8016,7 +8016,7 @@
         "rush_yd": 0.15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.738Z",
+      "source_last_modified": "2026-12-08T05:00:21.294Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -8047,11 +8047,11 @@
       "team": "SEA",
       "opponent": "DAL",
       "game_date": "2026-12-07",
-      "projected_points": 5.78,
+      "projected_points": 5.73,
       "provider_points": {
-        "ppr": 5.78,
-        "half_ppr": 5.55,
-        "standard": 5.31
+        "ppr": 5.75,
+        "half_ppr": 5.52,
+        "standard": 5.28
       },
       "projected_stats": {
         "fum": 0.06,
@@ -8059,15 +8059,15 @@
         "gp": 1,
         "rec": 0.47,
         "rec_td": 0.05,
-        "rec_tgt": 0.61,
-        "rec_yd": 4.18,
+        "rec_tgt": 0.6,
+        "rec_yd": 4.17,
         "rush_2pt": 0.01,
-        "rush_att": 6.11,
-        "rush_td": 0.28,
-        "rush_yd": 29.55
+        "rush_att": 6.12,
+        "rush_td": 0.27,
+        "rush_yd": 29.6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.598Z",
+      "source_last_modified": "2026-12-08T05:00:21.747Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 160,
@@ -8112,7 +8112,7 @@
         "rush_yd": 0.11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.355Z",
+      "source_last_modified": "2026-12-08T05:00:21.605Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 161,
@@ -8157,7 +8157,7 @@
         "rush_yd": 0.11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.367Z",
+      "source_last_modified": "2026-12-08T05:00:21.613Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 162,
@@ -8202,7 +8202,7 @@
         "rush_yd": 0.43
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.039Z",
+      "source_last_modified": "2026-12-08T05:00:21.449Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -8253,7 +8253,7 @@
         "rush_yd": 6.94
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.198Z",
+      "source_last_modified": "2026-12-08T05:00:21.525Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 164,
@@ -8299,7 +8299,7 @@
         "rush_yd": 0.87
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.581Z",
+      "source_last_modified": "2026-12-08T05:00:21.217Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -8349,7 +8349,7 @@
         "rush_yd": 0.63
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.558Z",
+      "source_last_modified": "2026-12-08T05:00:21.195Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -8400,7 +8400,7 @@
         "rush_yd": 13.14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.064Z",
+      "source_last_modified": "2026-12-08T05:00:21.448Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -8451,7 +8451,7 @@
         "rush_yd": 24.93
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.012Z",
+      "source_last_modified": "2026-12-08T05:00:21.441Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 168,
@@ -8497,7 +8497,7 @@
         "rush_yd": 35.11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.010Z",
+      "source_last_modified": "2026-12-08T05:00:21.445Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -8547,7 +8547,7 @@
         "rush_yd": 0.02
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.938Z",
+      "source_last_modified": "2026-12-08T05:00:21.387Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 170,
@@ -8590,7 +8590,7 @@
         "rec_yd": 23.98
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.378Z",
+      "source_last_modified": "2026-12-08T05:00:21.623Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -8641,7 +8641,7 @@
         "rush_yd": 1.2
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.586Z",
+      "source_last_modified": "2026-12-08T05:00:21.220Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 172,
@@ -8681,7 +8681,7 @@
         "rec_yd": 24.47
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.166Z",
+      "source_last_modified": "2026-12-08T05:00:21.514Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 173,
@@ -8723,7 +8723,7 @@
         "rec_yd": 21.41
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.336Z",
+      "source_last_modified": "2026-12-08T05:00:21.615Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 174,
@@ -8766,7 +8766,7 @@
         "rush_yd": 28.49
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.344Z",
+      "source_last_modified": "2026-12-08T05:00:21.602Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -8814,7 +8814,7 @@
         "rec_yd": 21.33
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.355Z",
+      "source_last_modified": "2026-12-08T05:00:21.598Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 176,
@@ -8857,7 +8857,7 @@
         "rush_yd": 18.19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.156Z",
+      "source_last_modified": "2026-12-08T05:00:21.509Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 177,
@@ -8903,7 +8903,7 @@
         "rush_yd": 18.8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.177Z",
+      "source_last_modified": "2026-12-08T05:00:21.523Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -8953,7 +8953,7 @@
         "rush_yd": 0.02
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.781Z",
+      "source_last_modified": "2026-12-08T05:00:21.304Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 179,
@@ -8996,7 +8996,7 @@
         "rec_yd": 18.56
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.800Z",
+      "source_last_modified": "2026-12-08T05:00:21.309Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 180,
@@ -9041,7 +9041,7 @@
         "rush_yd": 0.32
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.461Z",
+      "source_last_modified": "2026-12-08T05:00:21.679Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 181,
@@ -9084,7 +9084,7 @@
         "rec_yd": 20.67
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.616Z",
+      "source_last_modified": "2026-12-08T05:00:21.758Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 182,
@@ -9127,53 +9127,10 @@
         "rec_yd": 19.08
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.913Z",
+      "source_last_modified": "2026-12-08T05:00:21.388Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 183,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "11593",
-      "name": "Brevyn Spann-Ford",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "DAL",
-      "opponent": "SEA",
-      "game_date": "2026-12-07",
-      "projected_points": 4.55,
-      "provider_points": {
-        "ppr": 4.55,
-        "half_ppr": 3.41,
-        "standard": 2.27
-      },
-      "projected_stats": {
-        "fum": 0.02,
-        "fum_lost": 0.01,
-        "gp": 1,
-        "rec": 2.28,
-        "rec_2pt": 0.01,
-        "rec_td": 0.09,
-        "rec_tgt": 3.34,
-        "rec_yd": 17.3
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.475Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 184,
       "projection_sources": [
         "sleeper"
       ],
@@ -9213,7 +9170,50 @@
         "rec_yd": 18.87
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.935Z",
+      "source_last_modified": "2026-12-08T05:00:21.384Z",
+      "ownership": null,
+      "league_status": "free_agent",
+      "projection_rank": 184,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "11593",
+      "name": "Brevyn Spann-Ford",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "DAL",
+      "opponent": "SEA",
+      "game_date": "2026-12-07",
+      "projected_points": 4.54,
+      "provider_points": {
+        "ppr": 4.53,
+        "half_ppr": 3.39,
+        "standard": 2.26
+      },
+      "projected_stats": {
+        "fum": 0.02,
+        "fum_lost": 0.01,
+        "gp": 1,
+        "rec": 2.27,
+        "rec_2pt": 0.01,
+        "rec_td": 0.09,
+        "rec_tgt": 3.33,
+        "rec_yd": 17.26
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.684Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 185,
@@ -9258,7 +9258,7 @@
         "rush_yd": 18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.710Z",
+      "source_last_modified": "2026-12-08T05:00:21.277Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 186,
@@ -9301,7 +9301,7 @@
         "rec_yd": 17.84
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.200Z",
+      "source_last_modified": "2026-12-08T05:00:21.535Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 187,
@@ -9346,7 +9346,7 @@
         "rush_yd": 0.16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.328Z",
+      "source_last_modified": "2026-12-08T05:00:21.606Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -9393,7 +9393,7 @@
         "rush_yd": 0.29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.555Z",
+      "source_last_modified": "2026-12-08T05:00:21.194Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 189,
@@ -9436,7 +9436,7 @@
         "rec_yd": 20.97
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.067Z",
+      "source_last_modified": "2026-12-08T05:00:21.457Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 190,
@@ -9482,7 +9482,7 @@
         "rush_yd": 2.92
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.872Z",
+      "source_last_modified": "2026-12-08T05:00:21.382Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 191,
@@ -9528,7 +9528,7 @@
         "rush_yd": 14.22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.875Z",
+      "source_last_modified": "2026-12-08T05:00:21.368Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 192,
@@ -9573,7 +9573,7 @@
         "rush_yd": 2.86
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.172Z",
+      "source_last_modified": "2026-12-08T05:00:21.524Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -9624,7 +9624,7 @@
         "rush_yd": 10.91
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.031Z",
+      "source_last_modified": "2026-12-08T05:00:21.446Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -9675,7 +9675,7 @@
         "rush_yd": 10.88
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.040Z",
+      "source_last_modified": "2026-12-08T05:00:21.442Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 195,
@@ -9721,7 +9721,7 @@
         "rush_yd": 0.61
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.750Z",
+      "source_last_modified": "2026-12-08T05:00:21.301Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -9769,7 +9769,7 @@
         "rec_yd": 17.11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.899Z",
+      "source_last_modified": "2026-12-08T05:00:21.385Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 197,
@@ -9814,53 +9814,10 @@
         "rush_yd": 12.6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.857Z",
+      "source_last_modified": "2026-12-08T05:00:21.362Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 198,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "10871",
-      "name": "Luke Schoonmaker",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "DAL",
-      "opponent": "SEA",
-      "game_date": "2026-12-07",
-      "projected_points": 3.8,
-      "provider_points": {
-        "ppr": 3.78,
-        "half_ppr": 2.84,
-        "standard": 1.9
-      },
-      "projected_stats": {
-        "fum": 0.02,
-        "fum_lost": 0.01,
-        "gp": 1,
-        "rec": 1.88,
-        "rec_2pt": 0.01,
-        "rec_td": 0.08,
-        "rec_tgt": 2.59,
-        "rec_yd": 14.45
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.471Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 199,
       "projection_sources": [
         "sleeper"
       ],
@@ -9902,10 +9859,10 @@
         "rush_yd": 9.36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.161Z",
+      "source_last_modified": "2026-12-08T05:00:21.518Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 200,
+      "projection_rank": 199,
       "projection_sources": [
         "sleeper"
       ],
@@ -9947,7 +9904,7 @@
         "rush_yd": 0.1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.362Z",
+      "source_last_modified": "2026-12-08T05:00:21.602Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -9955,7 +9912,7 @@
         "roster_status": "taxi"
       },
       "league_status": "rostered",
-      "projection_rank": 201,
+      "projection_rank": 200,
       "projection_sources": [
         "sleeper"
       ],
@@ -9995,10 +9952,10 @@
         "rec_yd": 12.49
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.062Z",
+      "source_last_modified": "2026-12-08T05:00:21.463Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 202,
+      "projection_rank": 201,
       "projection_sources": [
         "sleeper"
       ],
@@ -10038,10 +9995,10 @@
         "rec_yd": 12.42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.601Z",
+      "source_last_modified": "2026-12-08T05:00:21.227Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 203,
+      "projection_rank": 202,
       "projection_sources": [
         "sleeper"
       ],
@@ -10081,7 +10038,50 @@
         "rec_yd": 14.29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.583Z",
+      "source_last_modified": "2026-12-08T05:00:21.216Z",
+      "ownership": null,
+      "league_status": "free_agent",
+      "projection_rank": 203,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "10871",
+      "name": "Luke Schoonmaker",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "DAL",
+      "opponent": "SEA",
+      "game_date": "2026-12-07",
+      "projected_points": 3.74,
+      "provider_points": {
+        "ppr": 3.76,
+        "half_ppr": 2.83,
+        "standard": 1.89
+      },
+      "projected_stats": {
+        "fum": 0.02,
+        "fum_lost": 0.01,
+        "gp": 1,
+        "rec": 1.88,
+        "rec_2pt": 0.01,
+        "rec_td": 0.07,
+        "rec_tgt": 2.59,
+        "rec_yd": 14.42
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.682Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 204,
@@ -10124,7 +10124,7 @@
         "rec_yd": 15.12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.230Z",
+      "source_last_modified": "2026-12-08T05:00:21.542Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 205,
@@ -10167,7 +10167,7 @@
         "rec_yd": 16.19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.636Z",
+      "source_last_modified": "2026-12-08T05:00:21.225Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 206,
@@ -10209,7 +10209,7 @@
         "rec_yd": 15.14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.908Z",
+      "source_last_modified": "2026-12-08T05:00:21.386Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 207,
@@ -10252,7 +10252,7 @@
         "rec_yd": 15.32
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.322Z",
+      "source_last_modified": "2026-12-08T05:00:21.605Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -10299,7 +10299,7 @@
         "rec_yd": 16.66
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.208Z",
+      "source_last_modified": "2026-12-08T05:00:21.541Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 209,
@@ -10344,7 +10344,7 @@
         "rush_yd": 0.25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.717Z",
+      "source_last_modified": "2026-12-08T05:00:21.302Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 210,
@@ -10387,7 +10387,7 @@
         "rec_yd": 12.54
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.604Z",
+      "source_last_modified": "2026-12-08T05:00:21.226Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 211,
@@ -10430,7 +10430,7 @@
         "rec_yd": 12.09
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.319Z",
+      "source_last_modified": "2026-12-08T05:00:21.611Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 212,
@@ -10472,7 +10472,7 @@
         "rec_yd": 17.48
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.210Z",
+      "source_last_modified": "2026-12-08T05:00:21.536Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 213,
@@ -10516,7 +10516,7 @@
         "rush_yd": 0.05
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.888Z",
+      "source_last_modified": "2026-12-08T05:00:21.375Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 214,
@@ -10560,7 +10560,7 @@
         "rush_yd": 3.95
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.584Z",
+      "source_last_modified": "2026-12-08T05:00:21.215Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 215,
@@ -10601,7 +10601,7 @@
         "rec_yd": 13.48
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.190Z",
+      "source_last_modified": "2026-12-08T05:00:21.531Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 216,
@@ -10627,25 +10627,25 @@
       "team": "SEA",
       "opponent": "DAL",
       "game_date": "2026-12-07",
-      "projected_points": 2.85,
+      "projected_points": 2.79,
       "provider_points": {
-        "ppr": 2.83,
-        "half_ppr": 2.39,
-        "standard": 1.95
+        "ppr": 2.81,
+        "half_ppr": 2.37,
+        "standard": 1.93
       },
       "projected_stats": {
         "fum": 0.01,
         "gp": 1,
         "rec": 0.88,
         "rec_2pt": 0.01,
-        "rec_td": 0.13,
+        "rec_td": 0.12,
         "rec_tgt": 1.51,
-        "rec_yd": 11.35,
+        "rec_yd": 11.32,
         "rush_att": 0.07,
         "rush_yd": 0.35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.609Z",
+      "source_last_modified": "2026-12-08T05:00:21.753Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 217,
@@ -10686,7 +10686,7 @@
         "rec_yd": 11.89
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.755Z",
+      "source_last_modified": "2026-12-08T05:00:21.308Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 218,
@@ -10729,7 +10729,7 @@
         "rush_yd": 0.47
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.025Z",
+      "source_last_modified": "2026-12-08T05:00:21.447Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 219,
@@ -10771,7 +10771,7 @@
         "rec_yd": 13.66
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.077Z",
+      "source_last_modified": "2026-12-08T05:00:21.453Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 220,
@@ -10811,7 +10811,7 @@
         "rec_yd": 14.46
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.027Z",
+      "source_last_modified": "2026-12-08T05:00:21.456Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 221,
@@ -10851,7 +10851,7 @@
         "rec_yd": 12.15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.595Z",
+      "source_last_modified": "2026-12-08T05:00:21.222Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 222,
@@ -10894,7 +10894,7 @@
         "rush_yd": 0.05
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.588Z",
+      "source_last_modified": "2026-12-08T05:00:21.217Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -10903,51 +10903,6 @@
       },
       "league_status": "rostered",
       "projection_rank": 223,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "7607",
-      "name": "Michael Carter",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "TEN",
-      "opponent": "WAS",
-      "game_date": "2026-12-06",
-      "projected_points": 2.54,
-      "provider_points": {
-        "ppr": 2.53,
-        "half_ppr": 2.06,
-        "standard": 1.59
-      },
-      "projected_stats": {
-        "fum": 0.02,
-        "fum_lost": 0.01,
-        "gp": 1,
-        "rec": 0.95,
-        "rec_td": 0.05,
-        "rec_tgt": 1.19,
-        "rec_yd": 6.11,
-        "rush_att": 1.51,
-        "rush_td": 0.03,
-        "rush_yd": 5.18
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.916Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 224,
       "projection_sources": [
         "sleeper"
       ],
@@ -10990,10 +10945,10 @@
         "rush_yd": 11.04
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.550Z",
+      "source_last_modified": "2026-12-08T05:00:21.191Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 225,
+      "projection_rank": 224,
       "projection_sources": [
         "sleeper"
       ],
@@ -11031,56 +10986,10 @@
         "rec_yd": 10.99
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.888Z",
+      "source_last_modified": "2026-12-08T05:00:21.379Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 226,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "12738",
-      "name": "Phil Mafah",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "NYG",
-      "opponent": "SF",
-      "game_date": "2026-12-06",
-      "projected_points": 2.49,
-      "provider_points": {
-        "ppr": 2.5,
-        "half_ppr": 2.37,
-        "standard": 2.24
-      },
-      "projected_stats": {
-        "fum": 0.03,
-        "fum_lost": 0.01,
-        "gp": 1,
-        "rec": 0.25,
-        "rec_td": 0.01,
-        "rec_tgt": 0.32,
-        "rec_yd": 1.85,
-        "rush_2pt": 0.01,
-        "rush_att": 2.89,
-        "rush_td": 0.17,
-        "rush_yd": 9.72
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.870Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 227,
+      "projection_rank": 225,
       "projection_sources": [
         "sleeper"
       ],
@@ -11122,10 +11031,10 @@
         "rush_yd": 5.57
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.707Z",
+      "source_last_modified": "2026-12-08T05:00:21.273Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 228,
+      "projection_rank": 226,
       "projection_sources": [
         "sleeper"
       ],
@@ -11165,10 +11074,10 @@
         "rush_yd": 9.13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.551Z",
+      "source_last_modified": "2026-12-08T05:00:21.191Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 229,
+      "projection_rank": 227,
       "projection_sources": [
         "sleeper"
       ],
@@ -11206,10 +11115,10 @@
         "rec_yd": 11.12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.163Z",
+      "source_last_modified": "2026-12-08T05:00:21.512Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 230,
+      "projection_rank": 228,
       "projection_sources": [
         "sleeper"
       ],
@@ -11248,7 +11157,7 @@
         "rec_yd": 12.44
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.219Z",
+      "source_last_modified": "2026-12-08T05:00:21.529Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -11256,7 +11165,7 @@
         "roster_status": "taxi"
       },
       "league_status": "rostered",
-      "projection_rank": 231,
+      "projection_rank": 229,
       "projection_sources": [
         "sleeper"
       ],
@@ -11295,10 +11204,10 @@
         "rec_yd": 10.59
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.024Z",
+      "source_last_modified": "2026-12-08T05:00:21.454Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 232,
+      "projection_rank": 230,
       "projection_sources": [
         "sleeper"
       ],
@@ -11341,10 +11250,10 @@
         "rush_yd": 9.01
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.315Z",
+      "source_last_modified": "2026-12-08T05:00:21.600Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 233,
+      "projection_rank": 231,
       "projection_sources": [
         "sleeper"
       ],
@@ -11382,55 +11291,10 @@
         "rec_yd": 10.51
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.889Z",
+      "source_last_modified": "2026-12-08T05:00:21.390Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 234,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "8223",
-      "name": "Velus Jones Jr.",
-      "position": "WR",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "SEA",
-      "opponent": "DAL",
-      "game_date": "2026-12-07",
-      "projected_points": 2.16,
-      "provider_points": {
-        "ppr": 2.14,
-        "half_ppr": 2.03,
-        "standard": 1.91
-      },
-      "projected_stats": {
-        "fum": 0.02,
-        "fum_lost": 0.01,
-        "gp": 1,
-        "rec": 0.23,
-        "rec_td": 0.02,
-        "rec_tgt": 0.3,
-        "rec_yd": 2,
-        "rush_att": 1.67,
-        "rush_td": 0.09,
-        "rush_yd": 10.86
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.589Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 235,
+      "projection_rank": 232,
       "projection_sources": [
         "sleeper"
       ],
@@ -11469,10 +11333,55 @@
         "rec_yd": 7.75
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.470Z",
+      "source_last_modified": "2026-12-08T05:00:21.690Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 236,
+      "projection_rank": 233,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "8223",
+      "name": "Velus Jones Jr.",
+      "position": "WR",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "SEA",
+      "opponent": "DAL",
+      "game_date": "2026-12-07",
+      "projected_points": 2.15,
+      "provider_points": {
+        "ppr": 2.13,
+        "half_ppr": 2.02,
+        "standard": 1.9
+      },
+      "projected_stats": {
+        "fum": 0.02,
+        "fum_lost": 0.01,
+        "gp": 1,
+        "rec": 0.22,
+        "rec_td": 0.02,
+        "rec_tgt": 0.3,
+        "rec_yd": 1.99,
+        "rush_att": 1.67,
+        "rush_td": 0.09,
+        "rush_yd": 10.88
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.744Z",
+      "ownership": null,
+      "league_status": "free_agent",
+      "projection_rank": 234,
       "projection_sources": [
         "sleeper"
       ],
@@ -11510,10 +11419,56 @@
         "rec_yd": 8.81
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.084Z",
+      "source_last_modified": "2026-12-08T05:00:21.460Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 237,
+      "projection_rank": 235,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "9757",
+      "name": "Kendre Miller",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "DAL",
+      "opponent": "SEA",
+      "game_date": "2026-12-07",
+      "projected_points": 2.12,
+      "provider_points": {
+        "ppr": 2.09,
+        "half_ppr": 1.85,
+        "standard": 1.61
+      },
+      "projected_stats": {
+        "fum": 0.03,
+        "fum_lost": 0.01,
+        "gp": 1,
+        "rec": 0.49,
+        "rec_td": 0.02,
+        "rec_tgt": 0.66,
+        "rec_yd": 2.49,
+        "rush_2pt": 0.01,
+        "rush_att": 2.92,
+        "rush_td": 0.1,
+        "rush_yd": 6.56
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.665Z",
+      "ownership": null,
+      "league_status": "free_agent",
+      "projection_rank": 236,
       "projection_sources": [
         "sleeper"
       ],
@@ -11553,10 +11508,10 @@
         "rush_yd": 0.58
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.176Z",
+      "source_last_modified": "2026-12-08T05:00:21.522Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 238,
+      "projection_rank": 237,
       "projection_sources": [
         "sleeper"
       ],
@@ -11594,7 +11549,7 @@
         "rec_yd": 9.33
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.043Z",
+      "source_last_modified": "2026-12-08T05:00:21.451Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -11602,7 +11557,7 @@
         "roster_status": "reserve"
       },
       "league_status": "rostered",
-      "projection_rank": 239,
+      "projection_rank": 238,
       "projection_sources": [
         "sleeper"
       ],
@@ -11644,7 +11599,7 @@
         "rush_yd": 10.72
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.852Z",
+      "source_last_modified": "2026-12-08T05:00:21.368Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -11652,50 +11607,7 @@
         "roster_status": "active_roster"
       },
       "league_status": "rostered",
-      "projection_rank": 240,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "8194",
-      "name": "Jashaun Corbin",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "DAL",
-      "opponent": "SEA",
-      "game_date": "2026-12-07",
-      "projected_points": 1.93,
-      "provider_points": {
-        "ppr": 1.93,
-        "half_ppr": 1.8,
-        "standard": 1.67
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.27,
-        "rec_td": 0.01,
-        "rec_tgt": 0.37,
-        "rec_yd": 1.56,
-        "rush_att": 2.87,
-        "rush_td": 0.07,
-        "rush_yd": 10.22
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.445Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 241,
+      "projection_rank": 239,
       "projection_sources": [
         "sleeper"
       ],
@@ -11737,7 +11649,7 @@
         "rush_yd": 6.62
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.925Z",
+      "source_last_modified": "2026-12-08T05:00:21.375Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -11745,7 +11657,7 @@
         "roster_status": "taxi"
       },
       "league_status": "rostered",
-      "projection_rank": 242,
+      "projection_rank": 240,
       "projection_sources": [
         "sleeper"
       ],
@@ -11783,10 +11695,10 @@
         "rec_yd": 7.63
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.751Z",
+      "source_last_modified": "2026-12-08T05:00:21.314Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 243,
+      "projection_rank": 241,
       "projection_sources": [
         "sleeper"
       ],
@@ -11824,10 +11736,10 @@
         "rec_yd": 7.42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.746Z",
+      "source_last_modified": "2026-12-08T05:00:21.310Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 244,
+      "projection_rank": 242,
       "projection_sources": [
         "sleeper"
       ],
@@ -11867,50 +11779,10 @@
         "rush_yd": 0.02
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.190Z",
+      "source_last_modified": "2026-12-08T05:00:21.533Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 245,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "4080",
-      "name": "Zay Jones",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "ARI",
-      "opponent": "PHI",
-      "game_date": "2026-12-06",
-      "projected_points": 1.85,
-      "provider_points": {
-        "ppr": 1.87,
-        "half_ppr": 1.54,
-        "standard": 1.21
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.66,
-        "rec_td": 0.04,
-        "rec_tgt": 1.5,
-        "rec_yd": 9.49
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.159Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 246,
+      "projection_rank": 243,
       "projection_sources": [
         "sleeper"
       ],
@@ -11948,10 +11820,10 @@
         "rec_yd": 7.22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.332Z",
+      "source_last_modified": "2026-12-08T05:00:21.613Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 247,
+      "projection_rank": 244,
       "projection_sources": [
         "sleeper"
       ],
@@ -11991,10 +11863,10 @@
         "rush_yd": 0.47
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.125Z",
+      "source_last_modified": "2026-12-08T05:00:21.513Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 248,
+      "projection_rank": 245,
       "projection_sources": [
         "sleeper"
       ],
@@ -12032,10 +11904,10 @@
         "rec_yd": 7.89
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.325Z",
+      "source_last_modified": "2026-12-08T05:00:21.604Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 249,
+      "projection_rank": 246,
       "projection_sources": [
         "sleeper"
       ],
@@ -12073,10 +11945,10 @@
         "rec_yd": 6.65
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.948Z",
+      "source_last_modified": "2026-12-08T05:00:21.394Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 250,
+      "projection_rank": 247,
       "projection_sources": [
         "sleeper"
       ],
@@ -12114,51 +11986,10 @@
         "rec_yd": 7.01
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.034Z",
+      "source_last_modified": "2026-12-08T05:00:21.462Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 251,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "4189",
-      "name": "Eric Saubert",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "SEA",
-      "opponent": "DAL",
-      "game_date": "2026-12-07",
-      "projected_points": 1.67,
-      "provider_points": {
-        "ppr": 1.67,
-        "half_ppr": 1.37,
-        "standard": 1.07
-      },
-      "projected_stats": {
-        "fum": 0.01,
-        "gp": 1,
-        "rec": 0.6,
-        "rec_td": 0.08,
-        "rec_tgt": 0.91,
-        "rec_yd": 5.86
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.624Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 252,
+      "projection_rank": 248,
       "projection_sources": [
         "sleeper"
       ],
@@ -12196,7 +12027,7 @@
         "rec_yd": 5.92
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.064Z",
+      "source_last_modified": "2026-12-08T05:00:21.461Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -12204,7 +12035,48 @@
         "roster_status": "taxi"
       },
       "league_status": "rostered",
-      "projection_rank": 253,
+      "projection_rank": 249,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "4189",
+      "name": "Eric Saubert",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "SEA",
+      "opponent": "DAL",
+      "game_date": "2026-12-07",
+      "projected_points": 1.66,
+      "provider_points": {
+        "ppr": 1.66,
+        "half_ppr": 1.36,
+        "standard": 1.06
+      },
+      "projected_stats": {
+        "fum": 0.01,
+        "gp": 1,
+        "rec": 0.6,
+        "rec_td": 0.08,
+        "rec_tgt": 0.91,
+        "rec_yd": 5.84
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.764Z",
+      "ownership": null,
+      "league_status": "free_agent",
+      "projection_rank": 250,
       "projection_sources": [
         "sleeper"
       ],
@@ -12245,10 +12117,10 @@
         "rush_yd": 2.66
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.301Z",
+      "source_last_modified": "2026-12-08T05:00:21.592Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 254,
+      "projection_rank": 251,
       "projection_sources": [
         "sleeper"
       ],
@@ -12289,10 +12161,10 @@
         "rush_yd": 2.67
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.439Z",
+      "source_last_modified": "2026-12-08T05:00:21.669Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 255,
+      "projection_rank": 252,
       "projection_sources": [
         "sleeper"
       ],
@@ -12329,10 +12201,10 @@
         "rec_yd": 5.04
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.199Z",
+      "source_last_modified": "2026-12-08T05:00:21.540Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 256,
+      "projection_rank": 253,
       "projection_sources": [
         "sleeper"
       ],
@@ -12371,10 +12243,10 @@
         "rush_yd": 0.11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.605Z",
+      "source_last_modified": "2026-12-08T05:00:21.745Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 257,
+      "projection_rank": 254,
       "projection_sources": [
         "sleeper"
       ],
@@ -12412,10 +12284,10 @@
         "rec_yd": 5.09
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.592Z",
+      "source_last_modified": "2026-12-08T05:00:21.225Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 258,
+      "projection_rank": 255,
       "projection_sources": [
         "sleeper"
       ],
@@ -12454,10 +12326,10 @@
         "rush_yd": 0.25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.342Z",
+      "source_last_modified": "2026-12-08T05:00:21.588Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 259,
+      "projection_rank": 256,
       "projection_sources": [
         "sleeper"
       ],
@@ -12496,10 +12368,10 @@
         "rush_yd": 0.11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.584Z",
+      "source_last_modified": "2026-12-08T05:00:21.215Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 260,
+      "projection_rank": 257,
       "projection_sources": [
         "sleeper"
       ],
@@ -12538,10 +12410,10 @@
         "rush_yd": 0.24
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.863Z",
+      "source_last_modified": "2026-12-08T05:00:21.380Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 261,
+      "projection_rank": 258,
       "projection_sources": [
         "sleeper"
       ],
@@ -12578,10 +12450,10 @@
         "rec_yd": 4.87
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.088Z",
+      "source_last_modified": "2026-12-08T05:00:21.465Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 262,
+      "projection_rank": 259,
       "projection_sources": [
         "sleeper"
       ],
@@ -12618,10 +12490,10 @@
         "rec_yd": 5.18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.190Z",
+      "source_last_modified": "2026-12-08T05:00:21.531Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 263,
+      "projection_rank": 260,
       "projection_sources": [
         "sleeper"
       ],
@@ -12658,10 +12530,10 @@
         "rec_yd": 4.76
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.359Z",
+      "source_last_modified": "2026-12-08T05:00:21.604Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 264,
+      "projection_rank": 261,
       "projection_sources": [
         "sleeper"
       ],
@@ -12687,21 +12559,21 @@
       "projected_points": 1.11,
       "provider_points": {
         "ppr": 1.08,
-        "half_ppr": 0.83,
-        "standard": 0.57
+        "half_ppr": 0.82,
+        "standard": 0.56
       },
       "projected_stats": {
         "gp": 1,
         "rec": 0.52,
         "rec_td": 0.03,
-        "rec_tgt": 0.74,
-        "rec_yd": 4.09
+        "rec_tgt": 0.73,
+        "rec_yd": 4.08
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.468Z",
+      "source_last_modified": "2026-12-08T05:00:21.680Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 265,
+      "projection_rank": 262,
       "projection_sources": [
         "sleeper"
       ],
@@ -12738,53 +12610,10 @@
         "rec_yd": 4.59
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.239Z",
+      "source_last_modified": "2026-12-08T05:00:21.538Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 266,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "8143",
-      "name": "Jerome Ford",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "ARI",
-      "opponent": "PHI",
-      "game_date": "2026-12-06",
-      "projected_points": 1.06,
-      "provider_points": {
-        "ppr": 1.08,
-        "half_ppr": 0.96,
-        "standard": 0.84
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.24,
-        "rec_td": 0.01,
-        "rec_tgt": 0.31,
-        "rec_yd": 1.46,
-        "rush_att": 1.26,
-        "rush_td": 0.02,
-        "rush_yd": 4.96
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.146Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 267,
+      "projection_rank": 263,
       "projection_sources": [
         "sleeper"
       ],
@@ -12821,10 +12650,10 @@
         "rec_yd": 4.7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.235Z",
+      "source_last_modified": "2026-12-08T05:00:21.546Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 268,
+      "projection_rank": 264,
       "projection_sources": [
         "sleeper"
       ],
@@ -12864,10 +12693,10 @@
         "rush_yd": 5.59
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.552Z",
+      "source_last_modified": "2026-12-08T05:00:21.193Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 269,
+      "projection_rank": 265,
       "projection_sources": [
         "sleeper"
       ],
@@ -12909,10 +12738,10 @@
         "rush_yd": 5.38
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.185Z",
+      "source_last_modified": "2026-12-08T05:00:21.521Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 270,
+      "projection_rank": 266,
       "projection_sources": [
         "sleeper"
       ],
@@ -12952,10 +12781,10 @@
         "rush_yd": 2.91
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.292Z",
+      "source_last_modified": "2026-12-08T05:00:21.589Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 271,
+      "projection_rank": 267,
       "projection_sources": [
         "sleeper"
       ],
@@ -12992,10 +12821,10 @@
         "rec_yd": 4.75
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.733Z",
+      "source_last_modified": "2026-12-08T05:00:21.296Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 272,
+      "projection_rank": 268,
       "projection_sources": [
         "sleeper"
       ],
@@ -13032,10 +12861,10 @@
         "rec_yd": 4.24
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.763Z",
+      "source_last_modified": "2026-12-08T05:00:21.311Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 273,
+      "projection_rank": 269,
       "projection_sources": [
         "sleeper"
       ],
@@ -13075,10 +12904,10 @@
         "rush_yd": 0.84
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.737Z",
+      "source_last_modified": "2026-12-08T05:00:21.305Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 274,
+      "projection_rank": 270,
       "projection_sources": [
         "sleeper"
       ],
@@ -13115,10 +12944,10 @@
         "rec_yd": 3.86
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.349Z",
+      "source_last_modified": "2026-12-08T05:00:21.599Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 275,
+      "projection_rank": 271,
       "projection_sources": [
         "sleeper"
       ],
@@ -13155,10 +12984,10 @@
         "rec_yd": 3.83
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.904Z",
+      "source_last_modified": "2026-12-08T05:00:21.387Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 276,
+      "projection_rank": 272,
       "projection_sources": [
         "sleeper"
       ],
@@ -13195,10 +13024,10 @@
         "rec_yd": 3.15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.340Z",
+      "source_last_modified": "2026-12-08T05:00:21.614Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 277,
+      "projection_rank": 273,
       "projection_sources": [
         "sleeper"
       ],
@@ -13238,53 +13067,10 @@
         "rush_yd": 3.22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.021Z",
+      "source_last_modified": "2026-12-08T05:00:21.445Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 278,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "6828",
-      "name": "A.J. Dillon",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "PHI",
-      "opponent": "ARI",
-      "game_date": "2026-12-06",
-      "projected_points": 0.9,
-      "provider_points": {
-        "ppr": 0.84,
-        "half_ppr": 0.79,
-        "standard": 0.75
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.1,
-        "rec_td": 0.01,
-        "rec_tgt": 0.12,
-        "rec_yd": 0.77,
-        "rush_att": 1.39,
-        "rush_td": 0.03,
-        "rush_yd": 4.79
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.323Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 279,
+      "projection_rank": 274,
       "projection_sources": [
         "sleeper"
       ],
@@ -13321,10 +13107,10 @@
         "rec_yd": 3.79
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.464Z",
+      "source_last_modified": "2026-12-08T05:00:21.688Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 280,
+      "projection_rank": 275,
       "projection_sources": [
         "sleeper"
       ],
@@ -13361,10 +13147,10 @@
         "rec_yd": 3.54
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.562Z",
+      "source_last_modified": "2026-12-08T05:00:21.215Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 281,
+      "projection_rank": 276,
       "projection_sources": [
         "sleeper"
       ],
@@ -13405,10 +13191,10 @@
         "rush_yd": 3.42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.347Z",
+      "source_last_modified": "2026-12-08T05:00:21.600Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 282,
+      "projection_rank": 277,
       "projection_sources": [
         "sleeper"
       ],
@@ -13447,10 +13233,10 @@
         "rush_yd": 0.16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.428Z",
+      "source_last_modified": "2026-12-08T05:00:21.660Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 283,
+      "projection_rank": 278,
       "projection_sources": [
         "sleeper"
       ],
@@ -13487,50 +13273,10 @@
         "rec_yd": 3.35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.313Z",
+      "source_last_modified": "2026-12-08T05:00:21.603Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 284,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "2334",
-      "name": "Phillip Dorsett",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "ARI",
-      "opponent": "PHI",
-      "game_date": "2026-12-06",
-      "projected_points": 0.8,
-      "provider_points": {
-        "ppr": 0.83,
-        "half_ppr": 0.68,
-        "standard": 0.52
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.3,
-        "rec_td": 0.02,
-        "rec_tgt": 0.56,
-        "rec_yd": 3.78
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.178Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 285,
+      "projection_rank": 279,
       "projection_sources": [
         "sleeper"
       ],
@@ -13553,7 +13299,7 @@
       "team": "DAL",
       "opponent": "SEA",
       "game_date": "2026-12-07",
-      "projected_points": 0.79,
+      "projected_points": 0.78,
       "provider_points": {
         "ppr": 0.8,
         "half_ppr": 0.64,
@@ -13562,19 +13308,19 @@
       "projected_stats": {
         "fum": 0.01,
         "gp": 1,
-        "rec": 0.32,
+        "rec": 0.31,
         "rec_td": 0.01,
         "rec_tgt": 0.38,
         "rec_yd": 1.82,
         "rush_att": 0.48,
         "rush_td": 0.01,
-        "rush_yd": 1.69
+        "rush_yd": 1.7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.576Z",
+      "source_last_modified": "2026-12-08T05:00:21.737Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 286,
+      "projection_rank": 280,
       "projection_sources": [
         "sleeper"
       ],
@@ -13614,10 +13360,10 @@
         "rush_yd": 3.02
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.878Z",
+      "source_last_modified": "2026-12-08T05:00:21.373Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 287,
+      "projection_rank": 281,
       "projection_sources": [
         "sleeper"
       ],
@@ -13654,10 +13400,50 @@
         "rec_yd": 2.71
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.594Z",
+      "source_last_modified": "2026-12-08T05:00:21.222Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 288,
+      "projection_rank": 282,
+      "projection_sources": [
+        "sleeper"
+      ],
+      "projection_source_names": [
+        "Sleeper/RotoWire"
+      ],
+      "projection_source_count": 1,
+      "projection_source_spread_points": null,
+      "projection_source_spread_percent": null,
+      "confidence_score": 35,
+      "ensemble_method": "equal_weight_mean_of_available_sources"
+    },
+    {
+      "player_id": "5086",
+      "name": "Marquez Valdes-Scantling",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "DAL",
+      "opponent": "SEA",
+      "game_date": "2026-12-07",
+      "projected_points": 0.76,
+      "provider_points": {
+        "ppr": 0.76,
+        "half_ppr": 0.6,
+        "standard": 0.45
+      },
+      "projected_stats": {
+        "gp": 1,
+        "rec": 0.3,
+        "rec_td": 0.02,
+        "rec_tgt": 0.66,
+        "rec_yd": 3.39
+      },
+      "source_company": "multi-source ensemble",
+      "source_last_modified": "2026-12-08T05:00:21.674Z",
+      "ownership": null,
+      "league_status": "free_agent",
+      "projection_rank": 283,
       "projection_sources": [
         "sleeper"
       ],
@@ -13694,10 +13480,10 @@
         "rec_yd": 3.21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.598Z",
+      "source_last_modified": "2026-12-08T05:00:21.220Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 289,
+      "projection_rank": 284,
       "projection_sources": [
         "sleeper"
       ],
@@ -13734,10 +13520,10 @@
         "rec_yd": 3.22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.706Z",
+      "source_last_modified": "2026-12-08T05:00:21.312Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 290,
+      "projection_rank": 285,
       "projection_sources": [
         "sleeper"
       ],
@@ -13774,10 +13560,10 @@
         "rec_yd": 3.47
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.044Z",
+      "source_last_modified": "2026-12-08T05:00:21.458Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 291,
+      "projection_rank": 286,
       "projection_sources": [
         "sleeper"
       ],
@@ -13814,10 +13600,10 @@
         "rec_yd": 2.34
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.336Z",
+      "source_last_modified": "2026-12-08T05:00:21.616Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 292,
+      "projection_rank": 287,
       "projection_sources": [
         "sleeper"
       ],
@@ -13858,7 +13644,7 @@
         "rush_yd": 4.07
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.310Z",
+      "source_last_modified": "2026-12-08T05:00:21.598Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -13866,7 +13652,7 @@
         "roster_status": "taxi"
       },
       "league_status": "rostered",
-      "projection_rank": 293,
+      "projection_rank": 288,
       "projection_sources": [
         "sleeper"
       ],
@@ -13903,10 +13689,10 @@
         "rec_yd": 2.46
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.892Z",
+      "source_last_modified": "2026-12-08T05:00:21.384Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 294,
+      "projection_rank": 289,
       "projection_sources": [
         "sleeper"
       ],
@@ -13946,10 +13732,10 @@
         "rush_yd": 3.51
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.544Z",
+      "source_last_modified": "2026-12-08T05:00:21.189Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 295,
+      "projection_rank": 290,
       "projection_sources": [
         "sleeper"
       ],
@@ -13986,10 +13772,10 @@
         "rec_yd": 2.34
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.589Z",
+      "source_last_modified": "2026-12-08T05:00:21.217Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 296,
+      "projection_rank": 291,
       "projection_sources": [
         "sleeper"
       ],
@@ -14029,10 +13815,10 @@
         "rush_yd": 0.71
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.885Z",
+      "source_last_modified": "2026-12-08T05:00:21.376Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 297,
+      "projection_rank": 292,
       "projection_sources": [
         "sleeper"
       ],
@@ -14069,10 +13855,10 @@
         "rec_yd": 2.45
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.017Z",
+      "source_last_modified": "2026-12-08T05:00:21.448Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 298,
+      "projection_rank": 293,
       "projection_sources": [
         "sleeper"
       ],
@@ -14111,10 +13897,10 @@
         "rush_yd": 0.15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.195Z",
+      "source_last_modified": "2026-12-08T05:00:21.529Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 299,
+      "projection_rank": 294,
       "projection_sources": [
         "sleeper"
       ],
@@ -14151,10 +13937,10 @@
         "rec_yd": 2.18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.596Z",
+      "source_last_modified": "2026-12-08T05:00:21.221Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 300,
+      "projection_rank": 295,
       "projection_sources": [
         "sleeper"
       ],
@@ -14191,10 +13977,10 @@
         "rec_yd": 2.28
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.096Z",
+      "source_last_modified": "2026-12-08T05:00:21.463Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 301,
+      "projection_rank": 296,
       "projection_sources": [
         "sleeper"
       ],
@@ -14231,10 +14017,10 @@
         "rec_yd": 2.44
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.215Z",
+      "source_last_modified": "2026-12-08T05:00:21.527Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 302,
+      "projection_rank": 297,
       "projection_sources": [
         "sleeper"
       ],
@@ -14274,10 +14060,10 @@
         "rush_yd": 2.77
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.995Z",
+      "source_last_modified": "2026-12-08T05:00:21.442Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 303,
+      "projection_rank": 298,
       "projection_sources": [
         "sleeper"
       ],
@@ -14316,10 +14102,10 @@
         "rush_yd": 1.98
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.016Z",
+      "source_last_modified": "2026-12-08T05:00:21.443Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 304,
+      "projection_rank": 299,
       "projection_sources": [
         "sleeper"
       ],
@@ -14358,10 +14144,10 @@
         "rush_yd": 0.27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.021Z",
+      "source_last_modified": "2026-12-08T05:00:21.445Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 305,
+      "projection_rank": 300,
       "projection_sources": [
         "sleeper"
       ],
@@ -14401,10 +14187,10 @@
         "rush_yd": 1.57
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.174Z",
+      "source_last_modified": "2026-12-08T05:00:21.521Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 306,
+      "projection_rank": 301,
       "projection_sources": [
         "sleeper"
       ],
@@ -14441,10 +14227,10 @@
         "rec_yd": 1.64
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.760Z",
+      "source_last_modified": "2026-12-08T05:00:21.318Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 307,
+      "projection_rank": 302,
       "projection_sources": [
         "sleeper"
       ],
@@ -14481,10 +14267,10 @@
         "rec_yd": 1.49
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.371Z",
+      "source_last_modified": "2026-12-08T05:00:21.621Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 308,
+      "projection_rank": 303,
       "projection_sources": [
         "sleeper"
       ],
@@ -14521,10 +14307,10 @@
         "rec_yd": 1.43
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.325Z",
+      "source_last_modified": "2026-12-08T05:00:21.609Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 309,
+      "projection_rank": 304,
       "projection_sources": [
         "sleeper"
       ],
@@ -14563,10 +14349,10 @@
         "rush_yd": 1.65
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.748Z",
+      "source_last_modified": "2026-12-08T05:00:21.292Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 310,
+      "projection_rank": 305,
       "projection_sources": [
         "sleeper"
       ],
@@ -14605,10 +14391,10 @@
         "rush_yd": 0.1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.983Z",
+      "source_last_modified": "2026-12-08T05:00:21.433Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 311,
+      "projection_rank": 306,
       "projection_sources": [
         "sleeper"
       ],
@@ -14647,50 +14433,10 @@
         "rush_yd": 1.86
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.921Z",
+      "source_last_modified": "2026-12-08T05:00:21.378Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 312,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "13963",
-      "name": "Nick DeGennaro",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "WAS",
-      "opponent": "TEN",
-      "game_date": "2026-12-06",
-      "projected_points": 0.32,
-      "provider_points": {
-        "ppr": 0.31,
-        "half_ppr": 0.25,
-        "standard": 0.19
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.12,
-        "rec_td": 0.01,
-        "rec_tgt": 0.17,
-        "rec_yd": 1.45
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.070Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 313,
+      "projection_rank": 307,
       "projection_sources": [
         "sleeper"
       ],
@@ -14729,10 +14475,10 @@
         "rush_yd": 1.77
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.693Z",
+      "source_last_modified": "2026-12-08T05:00:21.281Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 314,
+      "projection_rank": 308,
       "projection_sources": [
         "sleeper"
       ],
@@ -14769,50 +14515,10 @@
         "rec_yd": 1.29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.560Z",
+      "source_last_modified": "2026-12-08T05:00:21.213Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 315,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "8799",
-      "name": "Zaire Mitchell-Paden",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "CLE",
-      "opponent": "CIN",
-      "game_date": "2026-12-06",
-      "projected_points": 0.3,
-      "provider_points": {
-        "ppr": 0.27,
-        "half_ppr": 0.22,
-        "standard": 0.16
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.12,
-        "rec_td": 0.01,
-        "rec_tgt": 0.17,
-        "rec_yd": 1.21
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.757Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 316,
+      "projection_rank": 309,
       "projection_sources": [
         "sleeper"
       ],
@@ -14849,10 +14555,10 @@
         "rec_yd": 1.3
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.593Z",
+      "source_last_modified": "2026-12-08T05:00:21.218Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 317,
+      "projection_rank": 310,
       "projection_sources": [
         "sleeper"
       ],
@@ -14891,10 +14597,10 @@
         "rush_yd": 0.29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.880Z",
+      "source_last_modified": "2026-12-08T05:00:21.372Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 318,
+      "projection_rank": 311,
       "projection_sources": [
         "sleeper"
       ],
@@ -14933,10 +14639,10 @@
         "rush_yd": 0.4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.740Z",
+      "source_last_modified": "2026-12-08T05:00:21.297Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 319,
+      "projection_rank": 312,
       "projection_sources": [
         "sleeper"
       ],
@@ -14975,10 +14681,10 @@
         "rush_yd": 1.26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.706Z",
+      "source_last_modified": "2026-12-08T05:00:21.274Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 320,
+      "projection_rank": 313,
       "projection_sources": [
         "sleeper"
       ],
@@ -15017,10 +14723,10 @@
         "rush_yd": 1.31
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.544Z",
+      "source_last_modified": "2026-12-08T05:00:21.190Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 321,
+      "projection_rank": 314,
       "projection_sources": [
         "sleeper"
       ],
@@ -15057,10 +14763,10 @@
         "rec_yd": 1.23
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.596Z",
+      "source_last_modified": "2026-12-08T05:00:21.749Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 322,
+      "projection_rank": 315,
       "projection_sources": [
         "sleeper"
       ],
@@ -15094,13 +14800,13 @@
         "rec": 0.1,
         "rec_td": 0.01,
         "rec_tgt": 0.15,
-        "rec_yd": 1.17
+        "rec_yd": 1.16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.616Z",
+      "source_last_modified": "2026-12-08T05:00:21.761Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 323,
+      "projection_rank": 316,
       "projection_sources": [
         "sleeper"
       ],
@@ -15137,10 +14843,10 @@
         "rec_yd": 1.27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.896Z",
+      "source_last_modified": "2026-12-08T05:00:21.383Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 324,
+      "projection_rank": 317,
       "projection_sources": [
         "sleeper"
       ],
@@ -15177,50 +14883,10 @@
         "rec_yd": 1.04
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.198Z",
+      "source_last_modified": "2026-12-08T05:00:21.523Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 325,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "7066",
-      "name": "K.J. Osborn",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "TEN",
-      "opponent": "WAS",
-      "game_date": "2026-12-06",
-      "projected_points": 0.25,
-      "provider_points": {
-        "ppr": 0.25,
-        "half_ppr": 0.2,
-        "standard": 0.15
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.09,
-        "rec_td": 0.01,
-        "rec_tgt": 0.15,
-        "rec_yd": 1.03
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.942Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 326,
+      "projection_rank": 318,
       "projection_sources": [
         "sleeper"
       ],
@@ -15257,50 +14923,10 @@
         "rec_yd": 0.87
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.467Z",
+      "source_last_modified": "2026-12-08T05:00:21.686Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 327,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "12848",
-      "name": "Josh Kelly",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "HOU",
-      "opponent": "PIT",
-      "game_date": "2026-12-06",
-      "projected_points": 0.24,
-      "provider_points": {
-        "ppr": 0.21,
-        "half_ppr": 0.17,
-        "standard": 0.13
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.08,
-        "rec_td": 0.01,
-        "rec_tgt": 0.12,
-        "rec_yd": 0.96
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.455Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 328,
+      "projection_rank": 319,
       "projection_sources": [
         "sleeper"
       ],
@@ -15337,10 +14963,10 @@
         "rec_yd": 0.9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.598Z",
+      "source_last_modified": "2026-12-08T05:00:21.228Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 329,
+      "projection_rank": 320,
       "projection_sources": [
         "sleeper"
       ],
@@ -15365,7 +14991,7 @@
       "game_date": "2026-12-07",
       "projected_points": 0.23,
       "provider_points": {
-        "ppr": 0.21,
+        "ppr": 0.2,
         "half_ppr": 0.16,
         "standard": 0.12
       },
@@ -15377,10 +15003,10 @@
         "rec_yd": 0.84
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.457Z",
+      "source_last_modified": "2026-12-08T05:00:21.669Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 330,
+      "projection_rank": 321,
       "projection_sources": [
         "sleeper"
       ],
@@ -15417,10 +15043,10 @@
         "rec_yd": 0.8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.060Z",
+      "source_last_modified": "2026-12-08T05:00:21.460Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 331,
+      "projection_rank": 322,
       "projection_sources": [
         "sleeper"
       ],
@@ -15457,10 +15083,10 @@
         "rec_yd": 0.87
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.737Z",
+      "source_last_modified": "2026-12-08T05:00:21.305Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 332,
+      "projection_rank": 323,
       "projection_sources": [
         "sleeper"
       ],
@@ -15497,10 +15123,10 @@
         "rec_yd": 0.67
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.710Z",
+      "source_last_modified": "2026-12-08T05:00:21.812Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 333,
+      "projection_rank": 324,
       "projection_sources": [
         "sleeper"
       ],
@@ -15537,10 +15163,10 @@
         "rec_yd": 0.58
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.049Z",
+      "source_last_modified": "2026-12-08T05:00:21.450Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 334,
+      "projection_rank": 325,
       "projection_sources": [
         "sleeper"
       ],
@@ -15578,10 +15204,10 @@
         "rush_yd": 0.6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.164Z",
+      "source_last_modified": "2026-12-08T05:00:21.515Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 335,
+      "projection_rank": 326,
       "projection_sources": [
         "sleeper"
       ],
@@ -15619,10 +15245,10 @@
         "rush_yd": 0.04
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.321Z",
+      "source_last_modified": "2026-12-08T05:00:21.602Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 336,
+      "projection_rank": 327,
       "projection_sources": [
         "sleeper"
       ],
@@ -15660,10 +15286,10 @@
         "rush_yd": 0.37
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.480Z",
+      "source_last_modified": "2026-12-08T05:00:21.682Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 337,
+      "projection_rank": 328,
       "projection_sources": [
         "sleeper"
       ],
@@ -15699,10 +15325,10 @@
         "rec_yd": 0.63
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.951Z",
+      "source_last_modified": "2026-12-08T05:00:21.397Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 338,
+      "projection_rank": 329,
       "projection_sources": [
         "sleeper"
       ],
@@ -15741,10 +15367,10 @@
         "rush_yd": 0.45
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.582Z",
+      "source_last_modified": "2026-12-08T05:00:21.741Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 339,
+      "projection_rank": 330,
       "projection_sources": [
         "sleeper"
       ],
@@ -15780,10 +15406,10 @@
         "rec_yd": 0.63
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.336Z",
+      "source_last_modified": "2026-12-08T05:00:21.596Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 340,
+      "projection_rank": 331,
       "projection_sources": [
         "sleeper"
       ],
@@ -15819,49 +15445,10 @@
         "rec_yd": 0.55
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.751Z",
+      "source_last_modified": "2026-12-08T05:00:21.306Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 341,
-      "projection_sources": [
-        "sleeper"
-      ],
-      "projection_source_names": [
-        "Sleeper/RotoWire"
-      ],
-      "projection_source_count": 1,
-      "projection_source_spread_points": null,
-      "projection_source_spread_percent": null,
-      "confidence_score": 35,
-      "ensemble_method": "equal_weight_mean_of_available_sources"
-    },
-    {
-      "player_id": "12267",
-      "name": "Qadir Ismail",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "CHI",
-      "opponent": "JAX",
-      "game_date": "2026-12-06",
-      "projected_points": 0.1,
-      "provider_points": {
-        "ppr": 0.11,
-        "half_ppr": 0.09,
-        "standard": 0.06
-      },
-      "projected_stats": {
-        "gp": 1,
-        "rec": 0.05,
-        "rec_tgt": 0.06,
-        "rec_yd": 0.48
-      },
-      "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.599Z",
-      "ownership": null,
-      "league_status": "free_agent",
-      "projection_rank": 342,
+      "projection_rank": 332,
       "projection_sources": [
         "sleeper"
       ],
@@ -15897,10 +15484,10 @@
         "rec_yd": 0.46
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.065Z",
+      "source_last_modified": "2026-12-08T05:00:21.466Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 343,
+      "projection_rank": 333,
       "projection_sources": [
         "sleeper"
       ],
@@ -15936,10 +15523,10 @@
         "rec_yd": 0.45
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.797Z",
+      "source_last_modified": "2026-12-08T05:00:21.301Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 344,
+      "projection_rank": 334,
       "projection_sources": [
         "sleeper"
       ],
@@ -15975,10 +15562,10 @@
         "rec_yd": 0.49
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.606Z",
+      "source_last_modified": "2026-12-08T05:00:21.755Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 345,
+      "projection_rank": 335,
       "projection_sources": [
         "sleeper"
       ],
@@ -16014,10 +15601,10 @@
         "rec_yd": 0.44
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.038Z",
+      "source_last_modified": "2026-12-08T05:00:21.464Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 346,
+      "projection_rank": 336,
       "projection_sources": [
         "sleeper"
       ],
@@ -16053,10 +15640,10 @@
         "rec_yd": 0.42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.898Z",
+      "source_last_modified": "2026-12-08T05:00:21.384Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 347,
+      "projection_rank": 337,
       "projection_sources": [
         "sleeper"
       ],
@@ -16092,10 +15679,10 @@
         "rec_yd": 0.38
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.961Z",
+      "source_last_modified": "2026-12-08T05:00:21.392Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 348,
+      "projection_rank": 338,
       "projection_sources": [
         "sleeper"
       ],
@@ -16131,10 +15718,10 @@
         "rec_yd": 0.39
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.806Z",
+      "source_last_modified": "2026-12-08T05:00:21.310Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 349,
+      "projection_rank": 339,
       "projection_sources": [
         "sleeper"
       ],
@@ -16172,10 +15759,10 @@
         "rush_yd": 0.05
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.424Z",
+      "source_last_modified": "2026-12-08T05:00:21.659Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 350,
+      "projection_rank": 340,
       "projection_sources": [
         "sleeper"
       ],
@@ -16211,7 +15798,7 @@
         "rec_yd": 0.44
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.814Z",
+      "source_last_modified": "2026-12-08T05:00:21.314Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -16219,7 +15806,7 @@
         "roster_status": "taxi"
       },
       "league_status": "rostered",
-      "projection_rank": 351,
+      "projection_rank": 341,
       "projection_sources": [
         "sleeper"
       ],
@@ -16257,10 +15844,10 @@
         "rush_yd": 0.06
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.709Z",
+      "source_last_modified": "2026-12-08T05:00:21.801Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 352,
+      "projection_rank": 342,
       "projection_sources": [
         "sleeper"
       ],
@@ -16298,10 +15885,10 @@
         "rush_yd": 0.16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.213Z",
+      "source_last_modified": "2026-12-08T05:00:21.543Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 353,
+      "projection_rank": 343,
       "projection_sources": [
         "sleeper"
       ],
@@ -16337,10 +15924,10 @@
         "rec_yd": 0.29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.612Z",
+      "source_last_modified": "2026-12-08T05:00:21.755Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 354,
+      "projection_rank": 344,
       "projection_sources": [
         "sleeper"
       ],
@@ -16376,10 +15963,10 @@
         "rec_yd": 0.25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.342Z",
+      "source_last_modified": "2026-12-08T05:00:21.617Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 355,
+      "projection_rank": 345,
       "projection_sources": [
         "sleeper"
       ],
@@ -16415,10 +16002,10 @@
         "rec_yd": 0.21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.732Z",
+      "source_last_modified": "2026-12-08T05:00:21.303Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 356,
+      "projection_rank": 346,
       "projection_sources": [
         "sleeper"
       ],
@@ -16454,10 +16041,10 @@
         "rec_yd": 0.25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:50.633Z",
+      "source_last_modified": "2026-12-08T05:00:21.222Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 357,
+      "projection_rank": 347,
       "projection_sources": [
         "sleeper"
       ],
@@ -16493,10 +16080,10 @@
         "rec_yd": 0.18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.050Z",
+      "source_last_modified": "2026-12-08T05:00:21.463Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 358,
+      "projection_rank": 348,
       "projection_sources": [
         "sleeper"
       ],
@@ -16534,10 +16121,10 @@
         "rush_yd": 0.1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-07T08:50:51.587Z",
+      "source_last_modified": "2026-12-08T05:00:21.738Z",
       "ownership": null,
       "league_status": "free_agent",
-      "projection_rank": 359,
+      "projection_rank": 349,
       "projection_sources": [
         "sleeper"
       ],
@@ -16676,7 +16263,7 @@
           "position": "RB",
           "team": "SEA",
           "opponent": "DAL",
-          "projected_points": 16.33
+          "projected_points": 16.24
         },
         {
           "player_id": "8144",
@@ -16757,7 +16344,7 @@
       "roster_id": 7,
       "owner_id": "1131294900231815168",
       "team_name": "I Chase Brown People",
-      "projected_points": 150.18,
+      "projected_points": 149.85,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -16815,7 +16402,7 @@
             "team": "DAL",
             "opponent": "SEA"
           },
-          "projected_points": 17.57
+          "projected_points": 17.47
         },
         {
           "slot": "TE",
@@ -16848,7 +16435,7 @@
             "team": "SEA",
             "opponent": "DAL"
           },
-          "projected_points": 26.65
+          "projected_points": 26.42
         },
         {
           "slot": "SUPER_FLEX",
@@ -16958,7 +16545,7 @@
       "roster_id": 4,
       "owner_id": "1129897778072649728",
       "team_name": "Raw Dawgs",
-      "projected_points": 148.75,
+      "projected_points": 148.72,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -17038,7 +16625,7 @@
             "team": "DAL",
             "opponent": "SEA"
           },
-          "projected_points": 13.46
+          "projected_points": 13.43
         },
         {
           "slot": "FLEX",
@@ -17159,7 +16746,7 @@
       "roster_id": 9,
       "owner_id": "859906411432366080",
       "team_name": "The Crusty CreamPies",
-      "projected_points": 144.3,
+      "projected_points": 144.12,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -17184,7 +16771,7 @@
             "team": "DAL",
             "opponent": "SEA"
           },
-          "projected_points": 14.23
+          "projected_points": 14.19
         },
         {
           "slot": "RB",
@@ -17261,7 +16848,7 @@
             "team": "DAL",
             "opponent": "SEA"
           },
-          "projected_points": 16.57
+          "projected_points": 16.43
         }
       ],
       "projected_bench": [
@@ -18164,7 +17751,7 @@
       "roster_id": 6,
       "owner_id": "1008209629677158400",
       "team_name": "McCaffrican Americans",
-      "projected_points": 103.44,
+      "projected_points": 103.2,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -18266,7 +17853,7 @@
             "team": "SEA",
             "opponent": "DAL"
           },
-          "projected_points": 19.08
+          "projected_points": 18.84
         }
       ],
       "projected_bench": [
@@ -18365,7 +17952,7 @@
       "roster_id": 3,
       "owner_id": "1129881968960901120",
       "team_name": "Third Down Syndrome",
-      "projected_points": 89.58,
+      "projected_points": 89.5,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -18434,7 +18021,7 @@
             "team": "SEA",
             "opponent": "DAL"
           },
-          "projected_points": 8.18
+          "projected_points": 8.1
         },
         {
           "slot": "FLEX",
@@ -18572,7 +18159,7 @@
         "roster_id": 3,
         "owner_id": "1129881968960901120",
         "team_name": "Third Down Syndrome",
-        "projected_points": 89.58,
+        "projected_points": 89.5,
         "lineup_projection_coverage": 1
       },
       "team_2": {
@@ -18584,7 +18171,7 @@
       },
       "projected_winner_roster_id": 5,
       "projected_winner_team": "BING BONG",
-      "projected_margin": 27.21,
+      "projected_margin": 27.29,
       "projected_tie": false
     },
     {
@@ -18595,19 +18182,19 @@
         "roster_id": 4,
         "owner_id": "1129897778072649728",
         "team_name": "Raw Dawgs",
-        "projected_points": 148.75,
+        "projected_points": 148.72,
         "lineup_projection_coverage": 1
       },
       "team_2": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
         "team_name": "McCaffrican Americans",
-        "projected_points": 103.44,
+        "projected_points": 103.2,
         "lineup_projection_coverage": 1
       },
       "projected_winner_roster_id": 4,
       "projected_winner_team": "Raw Dawgs",
-      "projected_margin": 45.31,
+      "projected_margin": 45.52,
       "projected_tie": false
     },
     {
@@ -18641,7 +18228,7 @@
         "roster_id": 9,
         "owner_id": "859906411432366080",
         "team_name": "The Crusty CreamPies",
-        "projected_points": 144.3,
+        "projected_points": 144.12,
         "lineup_projection_coverage": 1
       },
       "team_2": {
@@ -18653,7 +18240,7 @@
       },
       "projected_winner_roster_id": 10,
       "projected_winner_team": "Sugerdaddy",
-      "projected_margin": 34.16,
+      "projected_margin": 34.34,
       "projected_tie": false
     },
     {
@@ -18671,12 +18258,12 @@
         "roster_id": 7,
         "owner_id": "1131294900231815168",
         "team_name": "I Chase Brown People",
-        "projected_points": 150.18,
+        "projected_points": 149.85,
         "lineup_projection_coverage": 1
       },
       "projected_winner_roster_id": 7,
       "projected_winner_team": "I Chase Brown People",
-      "projected_margin": 42.74,
+      "projected_margin": 42.41,
       "projected_tie": false
     }
   ]
