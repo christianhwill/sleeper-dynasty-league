@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:00:14.258Z",
+  "generated_at": "2026-12-09T18:00:06.750Z",
   "season": "2026",
   "week": 1,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-06T18:00:13.603Z",
+      "fetched_at": "2026-12-09T18:00:06.316Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-06T18:00:13.603Z",
+      "fetched_at": "2026-12-09T18:00:06.316Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-06T18:00:12.713Z",
+      "fetched_at": "2026-12-09T18:00:04.868Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 380,
-    "rostered_player_count_with_projection": 198,
+    "rostered_player_count_with_projection": 197,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -1271,13 +1271,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-15T04:00:13.452Z",
-      "ownership": {
-        "roster_id": 10,
-        "owner_id": "937819151345799168",
-        "team_name": "Sugerdaddy",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 22,
       "projection_sources": [
         "sleeper"
@@ -13057,13 +13052,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-15T04:00:13.121Z",
-      "ownership": {
-        "roster_id": 1,
-        "owner_id": "1129875387229560832",
-        "team_name": "Imperialist Junta",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 265,
       "projection_sources": [
         "sleeper"
@@ -16369,8 +16359,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-15T04:00:13.270Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 10,
+        "owner_id": "937819151345799168",
+        "team_name": "Sugerdaddy",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 343,
       "projection_sources": [
         "sleeper"
@@ -18095,7 +18090,7 @@
       "roster_id": 10,
       "owner_id": "937819151345799168",
       "team_name": "Sugerdaddy",
-      "projected_points": 156.06,
+      "projected_points": 153.77,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -18191,24 +18186,16 @@
         {
           "slot": "SUPER_FLEX",
           "player": {
-            "player_id": "5849",
-            "name": "Kyler Murray",
+            "player_id": "6804",
+            "name": "Jordan Love",
             "position": "QB",
-            "team": "MIN",
-            "opponent": "GB"
+            "team": "GB",
+            "opponent": "MIN"
           },
-          "projected_points": 18.04
+          "projected_points": 15.75
         }
       ],
       "projected_bench": [
-        {
-          "player_id": "6804",
-          "name": "Jordan Love",
-          "position": "QB",
-          "team": "GB",
-          "opponent": "MIN",
-          "projected_points": 15.75
-        },
         {
           "player_id": "4046",
           "name": "Patrick Mahomes",
@@ -18272,6 +18259,14 @@
           "team": "LAR",
           "opponent": "SF",
           "projected_points": 1.79
+        },
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "opponent": "NO",
+          "projected_points": 0.42
         },
         {
           "player_id": "12524",
@@ -19247,14 +19242,6 @@
           "projected_points": 2.89
         },
         {
-          "player_id": "12491",
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE",
-          "opponent": "SEA",
-          "projected_points": 2.54
-        },
-        {
           "player_id": "13320",
           "name": "Zachariah Branch",
           "position": "WR",
@@ -19271,18 +19258,26 @@
           "projected_points": 0.44
         },
         {
-          "player_id": "13272",
-          "name": "Carson Beck",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
+          "team": "LV",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
           "team": "ARI",
           "opponent": null,
           "projected_points": 0
         },
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
+          "player_id": "11648",
+          "name": "Kedon Slovis",
           "position": "QB",
-          "team": "LV",
+          "team": "ARI",
           "opponent": null,
           "projected_points": 0
         },
@@ -19986,12 +19981,12 @@
         "roster_id": 10,
         "owner_id": "937819151345799168",
         "team_name": "Sugerdaddy",
-        "projected_points": 156.06,
+        "projected_points": 153.77,
         "lineup_projection_coverage": 1
       },
       "projected_winner_roster_id": 10,
       "projected_winner_team": "Sugerdaddy",
-      "projected_margin": 42,
+      "projected_margin": 39.71,
       "projected_tie": false
     },
     {
