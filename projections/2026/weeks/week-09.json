@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:00:20.998Z",
+  "generated_at": "2026-12-10T18:00:14.843Z",
   "season": "2026",
   "week": 9,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-07T18:00:20.584Z",
+      "fetched_at": "2026-12-10T18:00:14.458Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-07T18:00:13.422Z",
+      "fetched_at": "2026-12-10T18:00:05.622Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-07T18:00:11.982Z",
+      "fetched_at": "2026-12-10T18:00:04.979Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -8296,13 +8296,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-10T05:00:49.220Z",
-      "ownership": {
-        "roster_id": 1,
-        "owner_id": "1129875387229560832",
-        "team_name": "Imperialist Junta",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 164,
       "projection_sources": [
         "sleeper"
@@ -9841,8 +9836,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-10T05:00:49.005Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 10,
+        "owner_id": "937819151345799168",
+        "team_name": "Sugerdaddy",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 197,
       "projection_sources": [
         "sleeper"
@@ -16808,12 +16808,12 @@
           "projected_points": 4.7
         },
         {
-          "player_id": "5849",
-          "name": "Kyler Murray",
-          "position": "QB",
-          "team": "MIN",
-          "opponent": null,
-          "projected_points": 0
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "opponent": "MIA",
+          "projected_points": 4.61
         }
       ],
       "weekly_projection_rank": 1
@@ -17765,14 +17765,6 @@
           "projected_points": 7.24
         },
         {
-          "player_id": "12491",
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE",
-          "opponent": "GB",
-          "projected_points": 6.61
-        },
-        {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
@@ -17789,14 +17781,6 @@
           "projected_points": 3.63
         },
         {
-          "player_id": "13272",
-          "name": "Carson Beck",
-          "position": "QB",
-          "team": "ARI",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
           "player_id": "12499",
           "name": "Elic Ayomanor",
           "position": "WR",
@@ -17809,6 +17793,22 @@
           "name": "Fernando Mendoza",
           "position": "QB",
           "team": "LV",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI",
           "opponent": null,
           "projected_points": 0
         },
