@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:00:09.806Z",
+  "generated_at": "2026-12-10T09:00:09.783Z",
   "season": "2026",
   "projection_scope": "full_regular_season",
   "league": {
@@ -93,7 +93,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-09T09:00:09.507Z",
+      "fetched_at": "2026-12-10T09:00:09.486Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -102,7 +102,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-09T09:00:05.485Z",
+      "fetched_at": "2026-12-10T09:00:05.565Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -111,7 +111,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-09T09:00:04.566Z",
+      "fetched_at": "2026-12-10T09:00:04.732Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -130,7 +130,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 565,
-    "rostered_player_count_with_projection": 227,
+    "rostered_player_count_with_projection": 226,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -168,7 +168,7 @@
         "rush_yd": 535
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.157Z",
+      "source_last_modified": "2026-12-09T09:20:57.058Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -217,7 +217,7 @@
         "rush_yd": 1251
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.157Z",
+      "source_last_modified": "2026-12-09T09:20:44.672Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -268,7 +268,7 @@
         "rush_yd": 668
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.254Z",
+      "source_last_modified": "2026-12-09T09:20:51.274Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -317,7 +317,7 @@
         "rush_yd": 1372
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.039Z",
+      "source_last_modified": "2026-12-09T09:20:51.872Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -368,7 +368,7 @@
         "rush_yd": 416
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.181Z",
+      "source_last_modified": "2026-12-09T09:20:49.027Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -416,7 +416,7 @@
         "rush_yd": 55
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.141Z",
+      "source_last_modified": "2026-12-09T09:20:47.521Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -464,7 +464,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.761Z",
+      "source_last_modified": "2026-12-09T09:20:50.192Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -515,7 +515,7 @@
         "rush_yd": 515
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.528Z",
+      "source_last_modified": "2026-12-09T09:20:54.402Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -566,7 +566,7 @@
         "rush_yd": 686
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.216Z",
+      "source_last_modified": "2026-12-09T09:20:56.377Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -617,7 +617,7 @@
         "rush_yd": 138
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.566Z",
+      "source_last_modified": "2026-12-09T09:20:48.576Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -668,7 +668,7 @@
         "rush_yd": 152
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.087Z",
+      "source_last_modified": "2026-12-09T09:20:43.901Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -719,7 +719,7 @@
         "rush_yd": 339
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.731Z",
+      "source_last_modified": "2026-12-09T09:20:53.119Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -770,7 +770,7 @@
         "rush_yd": 242
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.002Z",
+      "source_last_modified": "2026-12-09T09:20:47.421Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -821,7 +821,7 @@
         "rush_yd": 373
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.139Z",
+      "source_last_modified": "2026-12-09T09:20:53.430Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -872,7 +872,7 @@
         "rush_yd": 539
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.546Z",
+      "source_last_modified": "2026-12-09T09:20:44.953Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -923,7 +923,7 @@
         "rush_yd": 330
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.179Z",
+      "source_last_modified": "2026-12-09T09:20:49.025Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -974,7 +974,7 @@
         "rush_yd": 338
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.506Z",
+      "source_last_modified": "2026-12-09T09:20:54.384Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -1022,7 +1022,7 @@
         "rush_yd": 984
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.029Z",
+      "source_last_modified": "2026-12-09T09:20:52.586Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1073,7 +1073,7 @@
         "rush_yd": 202
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.017Z",
+      "source_last_modified": "2026-12-09T09:20:56.956Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1121,7 +1121,7 @@
         "rush_yd": 33
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.933Z",
+      "source_last_modified": "2026-12-09T09:20:57.634Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -1172,7 +1172,7 @@
         "rush_yd": 53
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.999Z",
+      "source_last_modified": "2026-12-09T09:20:48.126Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -1223,14 +1223,9 @@
         "rush_yd": 503
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.356Z",
-      "ownership": {
-        "roster_id": 10,
-        "owner_id": "937819151345799168",
-        "team_name": "Sugerdaddy",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "source_last_modified": "2026-12-09T09:20:55.743Z",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 22,
       "projection_sources": [
         "sleeper"
@@ -1271,7 +1266,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.869Z",
+      "source_last_modified": "2026-12-09T09:20:44.472Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1321,7 +1316,7 @@
         "rush_yd": 19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.064Z",
+      "source_last_modified": "2026-12-09T09:20:52.613Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -1372,7 +1367,7 @@
         "rush_yd": 202
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.580Z",
+      "source_last_modified": "2026-12-09T09:20:50.053Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1423,7 +1418,7 @@
         "rush_yd": 306
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.317Z",
+      "source_last_modified": "2026-12-09T09:20:45.476Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -1472,7 +1467,7 @@
         "rush_yd": 1385
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.685Z",
+      "source_last_modified": "2026-12-09T09:20:45.749Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -1523,7 +1518,7 @@
         "rush_yd": 343
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.356Z",
+      "source_last_modified": "2026-12-09T09:20:53.571Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -1571,7 +1566,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.571Z",
+      "source_last_modified": "2026-12-09T09:20:48.580Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -1621,7 +1616,7 @@
         "rush_yd": 712
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.005Z",
+      "source_last_modified": "2026-12-09T09:20:44.571Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -1672,7 +1667,7 @@
         "rush_yd": 157
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.173Z",
+      "source_last_modified": "2026-12-09T09:20:55.612Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -1719,7 +1714,7 @@
         "rush_yd": 18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.683Z",
+      "source_last_modified": "2026-12-09T09:20:54.512Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -1768,7 +1763,7 @@
         "rush_yd": 1270
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.827Z",
+      "source_last_modified": "2026-12-09T09:20:56.102Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -1816,7 +1811,7 @@
         "rush_yd": 1168
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.969Z",
+      "source_last_modified": "2026-12-09T09:20:54.730Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -1864,7 +1859,7 @@
         "rush_yd": 945
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.159Z",
+      "source_last_modified": "2026-12-09T09:20:44.674Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -1912,7 +1907,7 @@
         "rush_yd": 1118
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.539Z",
+      "source_last_modified": "2026-12-09T09:20:47.798Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -1958,7 +1953,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.576Z",
+      "source_last_modified": "2026-12-09T09:20:52.992Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -2005,7 +2000,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.815Z",
+      "source_last_modified": "2026-12-09T09:20:48.763Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -2056,7 +2051,7 @@
         "rush_yd": 201
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.948Z",
+      "source_last_modified": "2026-12-09T09:20:57.643Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -2105,7 +2100,7 @@
         "rush_yd": 1406
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.092Z",
+      "source_last_modified": "2026-12-09T09:20:46.760Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -2154,7 +2149,7 @@
         "rush_yd": 1220
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.252Z",
+      "source_last_modified": "2026-12-09T09:20:51.273Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -2201,7 +2196,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.997Z",
+      "source_last_modified": "2026-12-09T09:20:44.565Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -2249,7 +2244,7 @@
         "rush_yd": 1158
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.870Z",
+      "source_last_modified": "2026-12-09T09:20:51.744Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -2297,7 +2292,7 @@
         "rush_yd": 1025
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.378Z",
+      "source_last_modified": "2026-12-09T09:20:52.132Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -2344,7 +2339,7 @@
         "rush_yd": 17
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.228Z",
+      "source_last_modified": "2026-12-09T09:20:56.386Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -2391,7 +2386,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.829Z",
+      "source_last_modified": "2026-12-09T09:20:56.103Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -2442,7 +2437,7 @@
         "rush_yd": 245
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.049Z",
+      "source_last_modified": "2026-12-09T09:20:50.408Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -2488,7 +2483,7 @@
         "rec_yd": 969
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.864Z",
+      "source_last_modified": "2026-12-09T09:20:51.738Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -2536,7 +2531,7 @@
         "rush_yd": 29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.244Z",
+      "source_last_modified": "2026-12-09T09:20:43.294Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -2582,7 +2577,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.750Z",
+      "source_last_modified": "2026-12-09T09:20:50.183Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -2628,7 +2623,7 @@
         "rush_yd": 12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.161Z",
+      "source_last_modified": "2026-12-09T09:20:53.442Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -2675,7 +2670,7 @@
         "rush_yd": 29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.017Z",
+      "source_last_modified": "2026-12-09T09:20:56.231Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -2726,7 +2721,7 @@
         "rush_yd": 182
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.442Z",
+      "source_last_modified": "2026-12-09T09:20:56.538Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -2774,7 +2769,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.162Z",
+      "source_last_modified": "2026-12-09T09:20:54.869Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -2820,7 +2815,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.995Z",
+      "source_last_modified": "2026-12-09T09:20:47.416Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -2867,7 +2862,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.733Z",
+      "source_last_modified": "2026-12-09T09:20:44.372Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -2913,7 +2908,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.406Z",
+      "source_last_modified": "2026-12-09T09:20:50.679Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -2964,7 +2959,7 @@
         "rush_yd": 191
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.370Z",
+      "source_last_modified": "2026-12-09T09:20:49.876Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -3011,7 +3006,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.548Z",
+      "source_last_modified": "2026-12-09T09:20:44.954Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -3061,7 +3056,7 @@
         "rush_yd": 156
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.810Z",
+      "source_last_modified": "2026-12-09T09:20:45.116Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -3106,7 +3101,7 @@
         "rec_yd": 1022
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.835Z",
+      "source_last_modified": "2026-12-09T09:20:50.981Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -3152,7 +3147,7 @@
         "rush_yd": 18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.733Z",
+      "source_last_modified": "2026-12-09T09:20:53.121Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -3198,7 +3193,7 @@
         "rush_yd": 4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.346Z",
+      "source_last_modified": "2026-12-09T09:20:53.564Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -3244,7 +3239,7 @@
         "rush_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.430Z",
+      "source_last_modified": "2026-12-09T09:20:51.405Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -3291,7 +3286,7 @@
         "rush_yd": 58
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.011Z",
+      "source_last_modified": "2026-12-09T09:20:56.227Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -3342,7 +3337,7 @@
         "rush_yd": 234
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.537Z",
+      "source_last_modified": "2026-12-09T09:20:52.249Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -3390,7 +3385,7 @@
         "rush_yd": 1034
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.878Z",
+      "source_last_modified": "2026-12-09T09:20:44.479Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -3438,7 +3433,7 @@
         "rush_yd": 897
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.600Z",
+      "source_last_modified": "2026-12-09T09:20:56.650Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -3486,7 +3481,7 @@
         "rush_yd": 986
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.846Z",
+      "source_last_modified": "2026-12-09T09:20:53.205Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -3532,7 +3527,7 @@
         "rush_yd": 61
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.350Z",
+      "source_last_modified": "2026-12-09T09:20:53.567Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -3580,7 +3575,7 @@
         "rush_yd": 978
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.572Z",
+      "source_last_modified": "2026-12-09T09:20:52.989Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -3628,7 +3623,7 @@
         "rush_yd": 981
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.831Z",
+      "source_last_modified": "2026-12-09T09:20:48.773Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -3674,7 +3669,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.241Z",
+      "source_last_modified": "2026-12-09T09:20:50.548Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -3723,7 +3718,7 @@
         "rush_yd": 950
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.859Z",
+      "source_last_modified": "2026-12-09T09:20:45.878Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -3769,7 +3764,7 @@
         "rush_yd": 14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.874Z",
+      "source_last_modified": "2026-12-09T09:20:51.747Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -3815,7 +3810,7 @@
         "rush_yd": 44
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.832Z",
+      "source_last_modified": "2026-12-09T09:20:56.105Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -3863,7 +3858,7 @@
         "rush_yd": 986
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.418Z",
+      "source_last_modified": "2026-12-09T09:20:48.467Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -3911,7 +3906,7 @@
         "rush_yd": 891
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.336Z",
+      "source_last_modified": "2026-12-09T09:20:53.559Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -3957,7 +3952,7 @@
         "rush_yd": 19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.348Z",
+      "source_last_modified": "2026-12-09T09:20:53.565Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -4004,7 +3999,7 @@
         "rush_yd": 83
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.017Z",
+      "source_last_modified": "2026-12-09T09:20:48.903Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -4052,7 +4047,7 @@
         "rush_yd": 902
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.331Z",
+      "source_last_modified": "2026-12-09T09:20:47.646Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -4098,7 +4093,7 @@
         "rush_yd": 3
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.210Z",
+      "source_last_modified": "2026-12-09T09:20:46.129Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -4146,7 +4141,7 @@
         "rush_yd": 1012
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.341Z",
+      "source_last_modified": "2026-12-09T09:20:53.561Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -4192,7 +4187,7 @@
         "rush_yd": 17
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.204Z",
+      "source_last_modified": "2026-12-09T09:20:49.048Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -4237,7 +4232,7 @@
         "rec_yd": 795
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.880Z",
+      "source_last_modified": "2026-12-09T09:20:49.515Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -4281,7 +4276,7 @@
         "rec_yd": 882
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.370Z",
+      "source_last_modified": "2026-12-09T09:20:44.820Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -4327,7 +4322,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.319Z",
+      "source_last_modified": "2026-12-09T09:20:54.241Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -4373,7 +4368,7 @@
         "rush_yd": 25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.543Z",
+      "source_last_modified": "2026-12-09T09:20:44.951Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -4420,7 +4415,7 @@
         "rush_yd": 29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.271Z",
+      "source_last_modified": "2026-12-09T09:20:51.285Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -4466,7 +4461,7 @@
         "rush_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.001Z",
+      "source_last_modified": "2026-12-09T09:20:44.568Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -4512,7 +4507,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.601Z",
+      "source_last_modified": "2026-12-09T09:20:50.817Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -4562,7 +4557,7 @@
         "rush_yd": 60
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.980Z",
+      "source_last_modified": "2026-12-09T09:20:54.738Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -4610,7 +4605,7 @@
         "rush_yd": 794
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.425Z",
+      "source_last_modified": "2026-12-09T09:20:49.203Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -4654,7 +4649,7 @@
         "rec_yd": 774
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.053Z",
+      "source_last_modified": "2026-12-09T09:20:50.411Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -4698,7 +4693,7 @@
         "rec_yd": 793
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.177Z",
+      "source_last_modified": "2026-12-09T09:20:54.142Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 95,
@@ -4739,7 +4734,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.010Z",
+      "source_last_modified": "2026-12-09T09:20:55.495Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -4785,7 +4780,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.186Z",
+      "source_last_modified": "2026-12-09T09:20:46.111Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -4831,7 +4826,7 @@
         "rush_yd": 22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.066Z",
+      "source_last_modified": "2026-12-09T09:20:50.421Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -4875,7 +4870,7 @@
         "rec_yd": 756
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.759Z",
+      "source_last_modified": "2026-12-09T09:20:50.190Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -4919,7 +4914,7 @@
         "rec_yd": 714
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.941Z",
+      "source_last_modified": "2026-12-09T09:20:46.650Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -4967,7 +4962,7 @@
         "rush_yd": 760
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.550Z",
+      "source_last_modified": "2026-12-09T09:20:44.956Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -5013,7 +5008,7 @@
         "rush_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.690Z",
+      "source_last_modified": "2026-12-09T09:20:45.752Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -5059,7 +5054,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.829Z",
+      "source_last_modified": "2026-12-09T09:20:48.771Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -5105,7 +5100,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.763Z",
+      "source_last_modified": "2026-12-09T09:20:57.506Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -5153,7 +5148,7 @@
         "rush_yd": 759
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.012Z",
+      "source_last_modified": "2026-12-09T09:20:45.991Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -5201,7 +5196,7 @@
         "rush_yd": 912
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.598Z",
+      "source_last_modified": "2026-12-09T09:20:56.648Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -5247,7 +5242,7 @@
         "rush_yd": 51
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.436Z",
+      "source_last_modified": "2026-12-09T09:20:56.534Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -5291,7 +5286,7 @@
         "rec_yd": 713
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.066Z",
+      "source_last_modified": "2026-12-09T09:20:52.615Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -5337,7 +5332,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.381Z",
+      "source_last_modified": "2026-12-09T09:20:55.761Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -5385,7 +5380,7 @@
         "rush_yd": 786
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.711Z",
+      "source_last_modified": "2026-12-09T09:20:56.012Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -5431,7 +5426,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.607Z",
+      "source_last_modified": "2026-12-09T09:20:50.822Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -5478,7 +5473,7 @@
         "rush_yd": 5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.417Z",
+      "source_last_modified": "2026-12-09T09:20:51.394Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -5524,7 +5519,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.055Z",
+      "source_last_modified": "2026-12-09T09:20:51.886Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -5570,7 +5565,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.170Z",
+      "source_last_modified": "2026-12-09T09:20:54.873Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -5616,7 +5611,7 @@
         "rush_yd": 11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.049Z",
+      "source_last_modified": "2026-12-09T09:20:51.880Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 115,
@@ -5655,7 +5650,7 @@
         "rec_yd": 736
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.023Z",
+      "source_last_modified": "2026-12-09T09:20:48.908Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -5701,7 +5696,7 @@
         "rush_yd": 12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.366Z",
+      "source_last_modified": "2026-12-09T09:20:44.097Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -5749,7 +5744,7 @@
         "rush_yd": 90
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.212Z",
+      "source_last_modified": "2026-12-09T09:20:52.007Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -5793,7 +5788,7 @@
         "rec_yd": 742
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.991Z",
+      "source_last_modified": "2026-12-09T09:20:47.413Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -5841,7 +5836,7 @@
         "rush_yd": 678
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.595Z",
+      "source_last_modified": "2026-12-09T09:20:55.923Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -5885,7 +5880,7 @@
         "rec_yd": 680
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.986Z",
+      "source_last_modified": "2026-12-09T09:20:53.313Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -5932,7 +5927,7 @@
         "rush_yd": 732
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.595Z",
+      "source_last_modified": "2026-12-09T09:20:51.534Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 122,
@@ -5975,7 +5970,7 @@
         "rush_yd": 794
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.565Z",
+      "source_last_modified": "2026-12-09T09:20:44.239Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -6025,7 +6020,7 @@
         "rush_yd": 110
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.879Z",
+      "source_last_modified": "2026-12-09T09:20:53.938Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -6070,7 +6065,7 @@
         "rec_yd": 618
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.889Z",
+      "source_last_modified": "2026-12-09T09:20:50.292Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -6114,7 +6109,7 @@
         "rec_yd": 653
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.866Z",
+      "source_last_modified": "2026-12-09T09:20:51.740Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -6160,7 +6155,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.912Z",
+      "source_last_modified": "2026-12-09T09:20:49.538Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -6207,7 +6202,7 @@
         "rush_yd": 54
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.609Z",
+      "source_last_modified": "2026-12-09T09:20:50.823Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -6255,7 +6250,7 @@
         "rush_yd": 89
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.387Z",
+      "source_last_modified": "2026-12-09T09:20:52.850Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -6299,7 +6294,7 @@
         "rec_yd": 650
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.345Z",
+      "source_last_modified": "2026-12-09T09:20:57.201Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -6347,7 +6342,7 @@
         "rush_yd": 684
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.156Z",
+      "source_last_modified": "2026-12-09T09:20:54.864Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -6395,7 +6390,7 @@
         "rush_yd": 751
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.347Z",
+      "source_last_modified": "2026-12-09T09:20:55.015Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -6443,7 +6438,7 @@
         "rush_yd": 797
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.060Z",
+      "source_last_modified": "2026-12-09T09:20:44.610Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -6487,7 +6482,7 @@
         "rec_yd": 655
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.930Z",
+      "source_last_modified": "2026-12-09T09:20:56.880Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -6535,7 +6530,7 @@
         "rush_yd": 418
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.702Z",
+      "source_last_modified": "2026-12-09T09:20:56.005Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -6579,7 +6574,7 @@
         "rec_yd": 629
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.203Z",
+      "source_last_modified": "2026-12-09T09:20:52.717Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -6627,7 +6622,7 @@
         "rush_yd": 753
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.194Z",
+      "source_last_modified": "2026-12-09T09:20:49.041Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -6675,7 +6670,7 @@
         "rush_yd": 766
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.707Z",
+      "source_last_modified": "2026-12-09T09:20:56.009Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -6719,7 +6714,7 @@
         "rec_yd": 591
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.809Z",
+      "source_last_modified": "2026-12-09T09:20:54.609Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -6767,7 +6762,7 @@
         "rush_yd": 515
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.340Z",
+      "source_last_modified": "2026-12-09T09:20:55.011Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -6818,7 +6813,7 @@
         "rush_yd": 94
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.206Z",
+      "source_last_modified": "2026-12-09T09:20:52.002Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -6865,7 +6860,7 @@
         "rush_yd": 14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.403Z",
+      "source_last_modified": "2026-12-09T09:20:43.420Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -6909,7 +6904,7 @@
         "rec_yd": 618
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.343Z",
+      "source_last_modified": "2026-12-09T09:20:55.012Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 143,
@@ -6948,7 +6943,7 @@
         "rec_yd": 609
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.609Z",
+      "source_last_modified": "2026-12-09T09:20:53.018Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 144,
@@ -6992,7 +6987,7 @@
         "rush_yd": 637
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.385Z",
+      "source_last_modified": "2026-12-09T09:20:52.848Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -7039,7 +7034,7 @@
         "rush_yd": 46
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.086Z",
+      "source_last_modified": "2026-12-09T09:20:47.481Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 146,
@@ -7082,7 +7077,7 @@
         "rush_yd": 563
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.219Z",
+      "source_last_modified": "2026-12-09T09:20:46.856Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -7126,7 +7121,7 @@
         "rec_yd": 590
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.285Z",
+      "source_last_modified": "2026-12-09T09:20:51.296Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -7173,7 +7168,7 @@
         "rush_yd": 757
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.208Z",
+      "source_last_modified": "2026-12-09T09:20:52.004Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -7219,7 +7214,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.526Z",
+      "source_last_modified": "2026-12-09T09:20:55.154Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -7266,7 +7261,7 @@
         "rush_yd": 728
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.175Z",
+      "source_last_modified": "2026-12-09T09:20:44.684Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -7313,7 +7308,7 @@
         "rush_yd": 121
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.153Z",
+      "source_last_modified": "2026-12-09T09:20:53.440Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -7359,7 +7354,7 @@
         "rush_yd": 19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.897Z",
+      "source_last_modified": "2026-12-09T09:20:50.299Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 153,
@@ -7398,7 +7393,7 @@
         "rec_yd": 553
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.438Z",
+      "source_last_modified": "2026-12-09T09:20:56.535Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -7442,7 +7437,7 @@
         "rec_yd": 584
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.723Z",
+      "source_last_modified": "2026-12-09T09:20:47.923Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -7486,7 +7481,7 @@
         "rec_yd": 534
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.771Z",
+      "source_last_modified": "2026-12-09T09:20:50.200Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -7534,7 +7529,7 @@
         "rush_yd": 468
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.825Z",
+      "source_last_modified": "2026-12-09T09:20:56.100Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -7582,7 +7577,7 @@
         "rush_yd": 614
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.384Z",
+      "source_last_modified": "2026-12-09T09:20:52.136Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -7628,7 +7623,7 @@
         "rush_yd": 33
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.358Z",
+      "source_last_modified": "2026-12-09T09:20:46.235Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -7674,7 +7669,7 @@
         "rush_yd": 14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.733Z",
+      "source_last_modified": "2026-12-09T09:20:43.665Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -7720,7 +7715,7 @@
         "rush_yd": 37
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.199Z",
+      "source_last_modified": "2026-12-09T09:20:46.121Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -7764,7 +7759,7 @@
         "rec_yd": 602
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.939Z",
+      "source_last_modified": "2026-12-09T09:20:57.638Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 162,
@@ -7803,7 +7798,7 @@
         "rec_yd": 516
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.024Z",
+      "source_last_modified": "2026-12-09T09:20:46.711Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 163,
@@ -7842,7 +7837,7 @@
         "rec_yd": 513
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.862Z",
+      "source_last_modified": "2026-12-09T09:20:51.736Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 164,
@@ -7883,7 +7878,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.240Z",
+      "source_last_modified": "2026-12-09T09:20:49.075Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 165,
@@ -7924,7 +7919,7 @@
         "rush_yd": 5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.560Z",
+      "source_last_modified": "2026-12-09T09:20:55.896Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 166,
@@ -7967,7 +7962,7 @@
         "rush_yd": 388
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.064Z",
+      "source_last_modified": "2026-12-09T09:20:50.419Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 167,
@@ -8008,7 +8003,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.537Z",
+      "source_last_modified": "2026-12-09T09:20:47.796Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -8056,7 +8051,7 @@
         "rush_yd": 528
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.174Z",
+      "source_last_modified": "2026-12-09T09:20:54.876Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 169,
@@ -8097,7 +8092,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.505Z",
+      "source_last_modified": "2026-12-09T09:20:55.124Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -8141,7 +8136,7 @@
         "rec_yd": 459
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.837Z",
+      "source_last_modified": "2026-12-09T09:20:56.108Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 171,
@@ -8182,7 +8177,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.404Z",
+      "source_last_modified": "2026-12-09T09:20:44.844Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -8226,7 +8221,7 @@
         "rec_yd": 448
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.703Z",
+      "source_last_modified": "2026-12-09T09:20:55.281Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -8270,7 +8265,7 @@
         "rec_yd": 487
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.576Z",
+      "source_last_modified": "2026-12-09T09:20:57.373Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 174,
@@ -8311,7 +8306,7 @@
         "rush_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.540Z",
+      "source_last_modified": "2026-12-09T09:20:52.252Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -8357,7 +8352,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.754Z",
+      "source_last_modified": "2026-12-09T09:20:46.522Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -8401,7 +8396,7 @@
         "rec_yd": 449
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.165Z",
+      "source_last_modified": "2026-12-09T09:20:54.135Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -8445,7 +8440,7 @@
         "rec_yd": 483
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.744Z",
+      "source_last_modified": "2026-12-09T09:20:51.647Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -8495,7 +8490,7 @@
         "rush_yd": 131
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.022Z",
+      "source_last_modified": "2026-12-09T09:20:52.582Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 179,
@@ -8534,7 +8529,7 @@
         "rec_yd": 413
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.564Z",
+      "source_last_modified": "2026-12-09T09:20:46.388Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -8580,7 +8575,7 @@
         "rush_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.515Z",
+      "source_last_modified": "2026-12-09T09:20:55.131Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -8626,7 +8621,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.593Z",
+      "source_last_modified": "2026-12-09T09:20:56.645Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -8672,7 +8667,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.216Z",
+      "source_last_modified": "2026-12-09T09:20:52.008Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -8718,7 +8713,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.550Z",
+      "source_last_modified": "2026-12-09T09:20:52.259Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -8765,7 +8760,7 @@
         "rush_yd": 458
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.756Z",
+      "source_last_modified": "2026-12-09T09:20:46.524Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -8815,7 +8810,7 @@
         "rush_yd": 88
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.567Z",
+      "source_last_modified": "2026-12-09T09:20:46.391Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -8863,7 +8858,7 @@
         "rush_yd": 435
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.942Z",
+      "source_last_modified": "2026-12-09T09:20:57.640Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -8910,7 +8905,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.352Z",
+      "source_last_modified": "2026-12-09T09:20:53.568Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -8954,7 +8949,7 @@
         "rec_yd": 384
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.402Z",
+      "source_last_modified": "2026-12-09T09:20:50.676Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 189,
@@ -8995,7 +8990,7 @@
         "rush_yd": 9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.557Z",
+      "source_last_modified": "2026-12-09T09:20:43.541Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -9039,7 +9034,7 @@
         "rec_yd": 428
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.543Z",
+      "source_last_modified": "2026-12-09T09:20:52.254Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -9083,7 +9078,7 @@
         "rec_yd": 425
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.732Z",
+      "source_last_modified": "2026-12-09T09:20:45.070Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -9129,7 +9124,7 @@
         "rush_yd": 5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.949Z",
+      "source_last_modified": "2026-12-09T09:20:52.533Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 193,
@@ -9174,7 +9169,7 @@
         "rush_yd": 30
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.500Z",
+      "source_last_modified": "2026-12-09T09:20:54.380Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 194,
@@ -9215,7 +9210,7 @@
         "rush_yd": 9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.400Z",
+      "source_last_modified": "2026-12-09T09:20:50.674Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 195,
@@ -9256,7 +9251,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.242Z",
+      "source_last_modified": "2026-12-09T09:20:43.292Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 196,
@@ -9298,7 +9293,7 @@
         "rush_yd": 30
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.386Z",
+      "source_last_modified": "2026-12-09T09:20:52.139Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -9346,7 +9341,7 @@
         "rush_yd": 321
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.332Z",
+      "source_last_modified": "2026-12-09T09:20:55.003Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -9392,7 +9387,7 @@
         "rush_yd": 9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.350Z",
+      "source_last_modified": "2026-12-09T09:20:55.017Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 199,
@@ -9431,7 +9426,7 @@
         "rec_yd": 364
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.015Z",
+      "source_last_modified": "2026-12-09T09:20:55.498Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -9477,7 +9472,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.230Z",
+      "source_last_modified": "2026-12-09T09:20:56.388Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -9523,7 +9518,7 @@
         "rush_yd": 38
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.570Z",
+      "source_last_modified": "2026-12-09T09:20:46.393Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 202,
@@ -9562,7 +9557,7 @@
         "rec_yd": 341
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.036Z",
+      "source_last_modified": "2026-12-09T09:20:51.871Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 203,
@@ -9605,7 +9600,7 @@
         "rush_yd": 351
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.335Z",
+      "source_last_modified": "2026-12-09T09:20:55.006Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -9651,7 +9646,7 @@
         "rush_yd": 5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.693Z",
+      "source_last_modified": "2026-12-09T09:20:47.903Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -9695,7 +9690,7 @@
         "rec_yd": 348
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.989Z",
+      "source_last_modified": "2026-12-09T09:20:53.315Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 206,
@@ -9736,7 +9731,7 @@
         "rush_yd": 34
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.189Z",
+      "source_last_modified": "2026-12-09T09:20:46.113Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 207,
@@ -9775,7 +9770,7 @@
         "rec_yd": 337
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.577Z",
+      "source_last_modified": "2026-12-09T09:20:48.585Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 208,
@@ -9814,7 +9809,7 @@
         "rec_yd": 365
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.538Z",
+      "source_last_modified": "2026-12-09T09:20:53.695Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -9860,7 +9855,7 @@
         "rush_yd": 9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.430Z",
+      "source_last_modified": "2026-12-09T09:20:56.530Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -9904,7 +9899,7 @@
         "rec_yd": 344
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.280Z",
+      "source_last_modified": "2026-12-09T09:20:44.034Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 211,
@@ -9945,7 +9940,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.220Z",
+      "source_last_modified": "2026-12-09T09:20:49.769Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 212,
@@ -9987,7 +9982,7 @@
         "rush_yd": 460
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.824Z",
+      "source_last_modified": "2026-12-09T09:20:48.770Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -10031,7 +10026,7 @@
         "rec_yd": 340
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.160Z",
+      "source_last_modified": "2026-12-09T09:20:54.867Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 214,
@@ -10070,7 +10065,7 @@
         "rec_yd": 304
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.334Z",
+      "source_last_modified": "2026-12-09T09:20:54.251Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 215,
@@ -10109,7 +10104,7 @@
         "rec_yd": 293
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.703Z",
+      "source_last_modified": "2026-12-09T09:20:45.765Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 216,
@@ -10148,7 +10143,7 @@
         "rec_yd": 383
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.553Z",
+      "source_last_modified": "2026-12-09T09:20:45.652Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 217,
@@ -10189,7 +10184,7 @@
         "rush_yd": 12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.461Z",
+      "source_last_modified": "2026-12-09T09:20:52.908Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 218,
@@ -10230,7 +10225,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.699Z",
+      "source_last_modified": "2026-12-09T09:20:45.052Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -10276,7 +10271,7 @@
         "rush_yd": 3
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.587Z",
+      "source_last_modified": "2026-12-09T09:20:54.444Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 220,
@@ -10315,7 +10310,7 @@
         "rec_yd": 344
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.944Z",
+      "source_last_modified": "2026-12-09T09:20:52.530Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 221,
@@ -10356,7 +10351,7 @@
         "rush_yd": 360
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.720Z",
+      "source_last_modified": "2026-12-09T09:20:47.922Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -10400,7 +10395,7 @@
         "rec_yd": 312
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.566Z",
+      "source_last_modified": "2026-12-09T09:20:43.548Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 223,
@@ -10443,7 +10438,7 @@
         "rush_yd": 77
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.998Z",
+      "source_last_modified": "2026-12-09T09:20:56.218Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 224,
@@ -10484,7 +10479,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.988Z",
+      "source_last_modified": "2026-12-09T09:20:45.972Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 225,
@@ -10523,7 +10518,7 @@
         "rec_yd": 288
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.007Z",
+      "source_last_modified": "2026-12-09T09:20:50.378Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 226,
@@ -10562,7 +10557,7 @@
         "rec_yd": 277
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.033Z",
+      "source_last_modified": "2026-12-09T09:20:52.589Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 227,
@@ -10603,7 +10598,7 @@
         "rush_yd": 8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.162Z",
+      "source_last_modified": "2026-12-09T09:20:44.676Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 228,
@@ -10644,7 +10639,7 @@
         "rush_yd": 358
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.998Z",
+      "source_last_modified": "2026-12-09T09:20:45.980Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -10691,7 +10686,7 @@
         "rush_yd": 36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.938Z",
+      "source_last_modified": "2026-12-09T09:20:57.637Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -10738,7 +10733,7 @@
         "rush_yd": 275
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.205Z",
+      "source_last_modified": "2026-12-09T09:20:46.846Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -10785,7 +10780,7 @@
         "rush_yd": 141
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.370Z",
+      "source_last_modified": "2026-12-09T09:20:57.221Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -10829,7 +10824,7 @@
         "rec_yd": 305
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.400Z",
+      "source_last_modified": "2026-12-09T09:20:48.454Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 233,
@@ -10870,7 +10865,7 @@
         "rush_yd": 3
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.758Z",
+      "source_last_modified": "2026-12-09T09:20:46.525Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -10918,7 +10913,7 @@
         "rush_yd": 264
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.982Z",
+      "source_last_modified": "2026-12-09T09:20:54.740Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -10964,7 +10959,7 @@
         "rush_yd": 14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.408Z",
+      "source_last_modified": "2026-12-09T09:20:43.423Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 236,
@@ -11005,7 +11000,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.336Z",
+      "source_last_modified": "2026-12-09T09:20:47.650Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 237,
@@ -11048,7 +11043,7 @@
         "rush_yd": 286
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.557Z",
+      "source_last_modified": "2026-12-09T09:20:52.263Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -11095,7 +11090,7 @@
         "rush_yd": 353
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.966Z",
+      "source_last_modified": "2026-12-09T09:20:54.729Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -11141,7 +11136,7 @@
         "rush_yd": 313
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.188Z",
+      "source_last_modified": "2026-12-09T09:20:49.031Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 240,
@@ -11184,7 +11179,7 @@
         "rush_yd": 304
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.640Z",
+      "source_last_modified": "2026-12-09T09:20:49.354Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -11232,7 +11227,7 @@
         "rush_yd": 270
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.507Z",
+      "source_last_modified": "2026-12-09T09:20:55.125Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -11278,7 +11273,7 @@
         "rush_yd": 5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.634Z",
+      "source_last_modified": "2026-12-09T09:20:50.843Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -11326,7 +11321,7 @@
         "rush_yd": 185
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.080Z",
+      "source_last_modified": "2026-12-09T09:20:51.148Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 244,
@@ -11365,7 +11360,7 @@
         "rec_yd": 290
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.677Z",
+      "source_last_modified": "2026-12-09T09:20:49.379Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 245,
@@ -11406,7 +11401,7 @@
         "rush_yd": 19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.534Z",
+      "source_last_modified": "2026-12-09T09:20:47.795Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 246,
@@ -11445,7 +11440,7 @@
         "rec_yd": 306
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.852Z",
+      "source_last_modified": "2026-12-09T09:20:53.213Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 247,
@@ -11484,7 +11479,7 @@
         "rec_yd": 246
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.659Z",
+      "source_last_modified": "2026-12-09T09:20:49.368Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 248,
@@ -11525,7 +11520,7 @@
         "rush_yd": 4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.625Z",
+      "source_last_modified": "2026-12-09T09:20:49.342Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -11569,7 +11564,7 @@
         "rec_yd": 276
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.687Z",
+      "source_last_modified": "2026-12-09T09:20:47.899Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 250,
@@ -11610,7 +11605,7 @@
         "rush_yd": 261
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.183Z",
+      "source_last_modified": "2026-12-09T09:20:49.028Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 251,
@@ -11651,7 +11646,7 @@
         "rush_yd": 243
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.224Z",
+      "source_last_modified": "2026-12-09T09:20:52.013Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 252,
@@ -11692,7 +11687,7 @@
         "rush_yd": 22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.567Z",
+      "source_last_modified": "2026-12-09T09:20:52.271Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -11736,7 +11731,7 @@
         "rec_yd": 231
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.759Z",
+      "source_last_modified": "2026-12-09T09:20:48.723Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 254,
@@ -11775,7 +11770,7 @@
         "rec_yd": 230
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.026Z",
+      "source_last_modified": "2026-12-09T09:20:52.585Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 255,
@@ -11817,7 +11812,7 @@
         "rush_yd": 171
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.231Z",
+      "source_last_modified": "2026-12-09T09:20:47.584Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 256,
@@ -11856,7 +11851,7 @@
         "rec_yd": 230
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.717Z",
+      "source_last_modified": "2026-12-09T09:20:47.918Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -11900,7 +11895,7 @@
         "rec_yd": 228
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.623Z",
+      "source_last_modified": "2026-12-09T09:20:56.667Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 258,
@@ -11941,7 +11936,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.060Z",
+      "source_last_modified": "2026-12-09T09:20:52.610Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 259,
@@ -11984,7 +11979,7 @@
         "rush_yd": 220
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.032Z",
+      "source_last_modified": "2026-12-09T09:20:56.970Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 260,
@@ -12023,7 +12018,7 @@
         "rec_yd": 252
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.553Z",
+      "source_last_modified": "2026-12-09T09:20:53.707Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 261,
@@ -12062,7 +12057,7 @@
         "rec_yd": 247
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.434Z",
+      "source_last_modified": "2026-12-09T09:20:56.533Z",
       "ownership": {
         "roster_id": 1,
         "owner_id": "1129875387229560832",
@@ -12090,7 +12085,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "PHI",
+      "team": null,
       "opponent": null,
       "game_date": null,
       "projected_points": 56.6,
@@ -12108,7 +12103,7 @@
         "rush_yd": 289
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.329Z",
+      "source_last_modified": "2026-12-09T09:20:55.002Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 263,
@@ -12149,7 +12144,7 @@
         "rush_yd": 249
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.283Z",
+      "source_last_modified": "2026-12-09T09:20:47.621Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 264,
@@ -12190,7 +12185,7 @@
         "rush_yd": 203
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.146Z",
+      "source_last_modified": "2026-12-09T09:20:51.956Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 265,
@@ -12232,7 +12227,7 @@
         "rush_yd": 135
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.389Z",
+      "source_last_modified": "2026-12-09T09:20:52.140Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 266,
@@ -12271,7 +12266,7 @@
         "rec_yd": 221
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.735Z",
+      "source_last_modified": "2026-12-09T09:20:43.666Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -12318,7 +12313,7 @@
         "rush_yd": 137
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.531Z",
+      "source_last_modified": "2026-12-09T09:20:45.637Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 268,
@@ -12363,14 +12358,9 @@
         "rush_yd": 38
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.538Z",
-      "ownership": {
-        "roster_id": 1,
-        "owner_id": "1129875387229560832",
-        "team_name": "Imperialist Junta",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "source_last_modified": "2026-12-09T09:20:52.250Z",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 269,
       "projection_sources": [
         "sleeper"
@@ -12410,7 +12400,7 @@
         "rush_yd": 263
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.008Z",
+      "source_last_modified": "2026-12-09T09:20:45.987Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -12454,7 +12444,7 @@
         "rec_yd": 203
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.694Z",
+      "source_last_modified": "2026-12-09T09:20:45.049Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 271,
@@ -12496,7 +12486,7 @@
         "rush_yd": 288
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.995Z",
+      "source_last_modified": "2026-12-09T09:20:53.319Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 272,
@@ -12537,7 +12527,7 @@
         "rush_yd": 233
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.154Z",
+      "source_last_modified": "2026-12-09T09:20:54.862Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -12583,7 +12573,7 @@
         "rush_yd": 11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.059Z",
+      "source_last_modified": "2026-12-09T09:20:50.415Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -12628,7 +12618,7 @@
         "rush_yd": 3
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.683Z",
+      "source_last_modified": "2026-12-09T09:20:45.747Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -12674,7 +12664,7 @@
         "rush_yd": 8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.797Z",
+      "source_last_modified": "2026-12-09T09:20:54.601Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 276,
@@ -12716,7 +12706,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.349Z",
+      "source_last_modified": "2026-12-09T09:20:54.263Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 277,
@@ -12757,7 +12747,7 @@
         "rush_yd": 9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.213Z",
+      "source_last_modified": "2026-12-09T09:20:49.762Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 278,
@@ -12799,7 +12789,7 @@
         "rush_yd": 220
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.541Z",
+      "source_last_modified": "2026-12-09T09:20:55.166Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -12845,7 +12835,7 @@
         "rush_yd": 223
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.372Z",
+      "source_last_modified": "2026-12-09T09:20:44.821Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 280,
@@ -12884,7 +12874,7 @@
         "rec_yd": 179
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.147Z",
+      "source_last_modified": "2026-12-09T09:20:47.525Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 281,
@@ -12923,7 +12913,7 @@
         "rec_yd": 197
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.479Z",
+      "source_last_modified": "2026-12-09T09:20:56.563Z",
       "ownership": {
         "roster_id": 10,
         "owner_id": "937819151345799168",
@@ -12968,7 +12958,7 @@
         "rec_yd": 114
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.545Z",
+      "source_last_modified": "2026-12-09T09:20:53.702Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 283,
@@ -13007,7 +12997,7 @@
         "rec_yd": 171
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.818Z",
+      "source_last_modified": "2026-12-09T09:20:54.617Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 284,
@@ -13046,7 +13036,7 @@
         "rec_yd": 164
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.553Z",
+      "source_last_modified": "2026-12-09T09:20:52.260Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -13092,7 +13082,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.730Z",
+      "source_last_modified": "2026-12-09T09:20:43.663Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 286,
@@ -13136,7 +13126,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.367Z",
+      "source_last_modified": "2026-12-09T09:20:46.242Z",
       "ownership": {
         "roster_id": 5,
         "owner_id": "1129909167751426048",
@@ -13180,7 +13170,7 @@
         "rec_yd": 190
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.779Z",
+      "source_last_modified": "2026-12-09T09:20:46.537Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 288,
@@ -13219,7 +13209,7 @@
         "rec_yd": 177
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.577Z",
+      "source_last_modified": "2026-12-09T09:20:52.279Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 289,
@@ -13260,7 +13250,7 @@
         "rush_yd": 120
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.142Z",
+      "source_last_modified": "2026-12-09T09:20:53.433Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 290,
@@ -13301,7 +13291,7 @@
         "rush_yd": 2
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.993Z",
+      "source_last_modified": "2026-12-09T09:20:47.415Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 291,
@@ -13342,7 +13332,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.375Z",
+      "source_last_modified": "2026-12-09T09:20:52.130Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 292,
@@ -13383,7 +13373,7 @@
         "rush_yd": 14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.458Z",
+      "source_last_modified": "2026-12-09T09:20:50.713Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 293,
@@ -13422,7 +13412,7 @@
         "rec_yd": 167
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.173Z",
+      "source_last_modified": "2026-12-09T09:20:44.683Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 294,
@@ -13461,7 +13451,7 @@
         "rec_yd": 147
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.565Z",
+      "source_last_modified": "2026-12-09T09:20:52.269Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 295,
@@ -13500,7 +13490,7 @@
         "rec_yd": 156
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.322Z",
+      "source_last_modified": "2026-12-09T09:20:54.243Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 296,
@@ -13541,7 +13531,7 @@
         "rush_yd": 184
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.799Z",
+      "source_last_modified": "2026-12-09T09:20:46.556Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -13587,7 +13577,7 @@
         "rush_yd": 164
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.542Z",
+      "source_last_modified": "2026-12-09T09:20:47.800Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 298,
@@ -13625,7 +13615,7 @@
         "rec_yd": 190
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.596Z",
+      "source_last_modified": "2026-12-09T09:20:50.813Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 299,
@@ -13666,7 +13656,7 @@
         "rush_yd": 10
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.004Z",
+      "source_last_modified": "2026-12-09T09:20:54.024Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 300,
@@ -13707,7 +13697,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.590Z",
+      "source_last_modified": "2026-12-09T09:20:43.568Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 301,
@@ -13748,7 +13738,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.994Z",
+      "source_last_modified": "2026-12-09T09:20:44.564Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 302,
@@ -13793,7 +13783,7 @@
         "rush_yd": 102
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.701Z",
+      "source_last_modified": "2026-12-09T09:20:48.679Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -13836,7 +13826,7 @@
         "rec_yd": 182
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.512Z",
+      "source_last_modified": "2026-12-09T09:20:49.263Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 304,
@@ -13875,7 +13865,7 @@
         "rec_yd": 152
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.894Z",
+      "source_last_modified": "2026-12-09T09:20:50.297Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 305,
@@ -13916,7 +13906,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.564Z",
+      "source_last_modified": "2026-12-09T09:20:43.546Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 306,
@@ -13955,7 +13945,7 @@
         "rec_yd": 138
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.571Z",
+      "source_last_modified": "2026-12-09T09:20:52.275Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 307,
@@ -13996,7 +13986,7 @@
         "rush_yd": 105
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.190Z",
+      "source_last_modified": "2026-12-09T09:20:49.033Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 308,
@@ -14035,7 +14025,7 @@
         "rec_yd": 135
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.611Z",
+      "source_last_modified": "2026-12-09T09:20:56.658Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -14081,7 +14071,7 @@
         "rush_yd": 124
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.007Z",
+      "source_last_modified": "2026-12-09T09:20:56.225Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 310,
@@ -14120,7 +14110,7 @@
         "rec_yd": 132
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.889Z",
+      "source_last_modified": "2026-12-09T09:20:55.413Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 311,
@@ -14161,7 +14151,7 @@
         "rush_yd": 2
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.149Z",
+      "source_last_modified": "2026-12-09T09:20:53.437Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 312,
@@ -14200,7 +14190,7 @@
         "rec_yd": 130
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.555Z",
+      "source_last_modified": "2026-12-09T09:20:53.709Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -14244,7 +14234,7 @@
         "rec_yd": 129
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.079Z",
+      "source_last_modified": "2026-12-09T09:20:43.895Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 314,
@@ -14283,7 +14273,7 @@
         "rec_yd": 128
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.719Z",
+      "source_last_modified": "2026-12-09T09:20:47.920Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 315,
@@ -14322,7 +14312,7 @@
         "rec_yd": 146
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.895Z",
+      "source_last_modified": "2026-12-09T09:20:44.493Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 316,
@@ -14361,7 +14351,7 @@
         "rec_yd": 144
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.760Z",
+      "source_last_modified": "2026-12-09T09:20:46.527Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 317,
@@ -14402,7 +14392,7 @@
         "rush_yd": 174
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.561Z",
+      "source_last_modified": "2026-12-09T09:20:43.544Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -14448,7 +14438,7 @@
         "rush_yd": 42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.398Z",
+      "source_last_modified": "2026-12-09T09:20:50.673Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 319,
@@ -14490,7 +14480,7 @@
         "rush_yd": 160
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.337Z",
+      "source_last_modified": "2026-12-09T09:20:55.007Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 320,
@@ -14529,7 +14519,7 @@
         "rec_yd": 129
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.391Z",
+      "source_last_modified": "2026-12-09T09:20:53.594Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 321,
@@ -14568,7 +14558,7 @@
         "rec_yd": 128
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.810Z",
+      "source_last_modified": "2026-12-09T09:20:50.232Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 322,
@@ -14607,7 +14597,7 @@
         "rec_yd": 128
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.513Z",
+      "source_last_modified": "2026-12-09T09:20:55.130Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -14651,7 +14641,7 @@
         "rec_yd": 128
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.711Z",
+      "source_last_modified": "2026-12-09T09:20:54.530Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 324,
@@ -14690,7 +14680,7 @@
         "rec_yd": 126
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.374Z",
+      "source_last_modified": "2026-12-09T09:20:57.225Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 325,
@@ -14729,7 +14719,7 @@
         "rec_yd": 126
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.795Z",
+      "source_last_modified": "2026-12-09T09:20:46.553Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 326,
@@ -14768,7 +14758,7 @@
         "rec_yd": 126
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.647Z",
+      "source_last_modified": "2026-12-09T09:20:49.359Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 327,
@@ -14807,7 +14797,7 @@
         "rec_yd": 126
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.749Z",
+      "source_last_modified": "2026-12-09T09:20:43.677Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 328,
@@ -14846,7 +14836,7 @@
         "rec_yd": 124
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.394Z",
+      "source_last_modified": "2026-12-09T09:20:49.899Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 329,
@@ -14885,7 +14875,7 @@
         "rec_yd": 124
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.004Z",
+      "source_last_modified": "2026-12-09T09:20:54.754Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 330,
@@ -14927,7 +14917,7 @@
         "rush_yd": 18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.356Z",
+      "source_last_modified": "2026-12-09T09:20:46.234Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 331,
@@ -14968,7 +14958,7 @@
         "rush_yd": 4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.390Z",
+      "source_last_modified": "2026-12-09T09:20:52.142Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 332,
@@ -15007,7 +14997,7 @@
         "rec_yd": 140
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.666Z",
+      "source_last_modified": "2026-12-09T09:20:49.374Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 333,
@@ -15048,7 +15038,7 @@
         "rush_yd": 160
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.620Z",
+      "source_last_modified": "2026-12-09T09:20:50.832Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 334,
@@ -15089,7 +15079,7 @@
         "rush_yd": 82
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.402Z",
+      "source_last_modified": "2026-12-09T09:20:57.245Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 335,
@@ -15130,7 +15120,7 @@
         "rush_yd": 144
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.335Z",
+      "source_last_modified": "2026-12-09T09:20:53.557Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 336,
@@ -15175,7 +15165,7 @@
         "rush_yd": 69
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.678Z",
+      "source_last_modified": "2026-12-09T09:20:47.892Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 337,
@@ -15214,7 +15204,7 @@
         "rec_yd": 132
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.547Z",
+      "source_last_modified": "2026-12-09T09:20:52.257Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 338,
@@ -15255,7 +15245,7 @@
         "rush_yd": 18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.382Z",
+      "source_last_modified": "2026-12-09T09:20:52.135Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 339,
@@ -15296,7 +15286,7 @@
         "rush_yd": 103
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.509Z",
+      "source_last_modified": "2026-12-09T09:20:55.127Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 340,
@@ -15335,7 +15325,7 @@
         "rec_yd": 131
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.528Z",
+      "source_last_modified": "2026-12-09T09:20:55.155Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 341,
@@ -15376,7 +15366,7 @@
         "rush_yd": 137
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.389Z",
+      "source_last_modified": "2026-12-09T09:20:50.666Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 342,
@@ -15417,7 +15407,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.226Z",
+      "source_last_modified": "2026-12-09T09:20:56.385Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 343,
@@ -15456,7 +15446,7 @@
         "rec_yd": 115
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.633Z",
+      "source_last_modified": "2026-12-09T09:20:49.349Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 344,
@@ -15495,7 +15485,7 @@
         "rec_yd": 135
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.690Z",
+      "source_last_modified": "2026-12-09T09:20:48.670Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 345,
@@ -15534,7 +15524,7 @@
         "rec_yd": 114
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.147Z",
+      "source_last_modified": "2026-12-09T09:20:53.436Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 346,
@@ -15573,7 +15563,7 @@
         "rec_yd": 124
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.609Z",
+      "source_last_modified": "2026-12-09T09:20:56.656Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 347,
@@ -15614,7 +15604,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.539Z",
+      "source_last_modified": "2026-12-09T09:20:44.949Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -15658,7 +15648,7 @@
         "rec_yd": 128
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.826Z",
+      "source_last_modified": "2026-12-09T09:20:56.813Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 349,
@@ -15701,7 +15691,7 @@
         "rush_yd": 8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.848Z",
+      "source_last_modified": "2026-12-09T09:20:49.494Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 350,
@@ -15740,7 +15730,7 @@
         "rec_yd": 113
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.846Z",
+      "source_last_modified": "2026-12-09T09:20:56.827Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 351,
@@ -15779,7 +15769,7 @@
         "rec_yd": 120
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.813Z",
+      "source_last_modified": "2026-12-09T09:20:52.434Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 352,
@@ -15822,7 +15812,7 @@
         "rush_yd": 22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.408Z",
+      "source_last_modified": "2026-12-09T09:20:52.866Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 353,
@@ -15861,7 +15851,7 @@
         "rec_yd": 108
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.745Z",
+      "source_last_modified": "2026-12-09T09:20:44.381Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 354,
@@ -15900,7 +15890,7 @@
         "rec_yd": 108
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.627Z",
+      "source_last_modified": "2026-12-09T09:20:49.344Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 355,
@@ -15941,7 +15931,7 @@
         "rush_yd": 11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.152Z",
+      "source_last_modified": "2026-12-09T09:20:43.943Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 356,
@@ -15980,7 +15970,7 @@
         "rec_yd": 105
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.210Z",
+      "source_last_modified": "2026-12-09T09:20:52.005Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 357,
@@ -16019,7 +16009,7 @@
         "rec_yd": 104
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.612Z",
+      "source_last_modified": "2026-12-09T09:20:50.825Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 358,
@@ -16058,7 +16048,7 @@
         "rec_yd": 103
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.770Z",
+      "source_last_modified": "2026-12-09T09:20:48.730Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 359,
@@ -16102,7 +16092,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.804Z",
+      "source_last_modified": "2026-12-09T09:20:50.958Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 360,
@@ -16143,7 +16133,7 @@
         "rush_yd": 127
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.234Z",
+      "source_last_modified": "2026-12-09T09:20:50.543Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 361,
@@ -16182,7 +16172,7 @@
         "rec_yd": 100
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.257Z",
+      "source_last_modified": "2026-12-09T09:20:48.325Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 362,
@@ -16223,7 +16213,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.467Z",
+      "source_last_modified": "2026-12-09T09:20:51.434Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 363,
@@ -16264,7 +16254,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.368Z",
+      "source_last_modified": "2026-12-09T09:20:45.513Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 364,
@@ -16303,7 +16293,7 @@
         "rec_yd": 118
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.220Z",
+      "source_last_modified": "2026-12-09T09:20:52.010Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 365,
@@ -16347,7 +16337,7 @@
         "rush_yd": 18
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.753Z",
+      "source_last_modified": "2026-12-09T09:20:50.185Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -16393,7 +16383,7 @@
         "rush_yd": 97
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.426Z",
+      "source_last_modified": "2026-12-09T09:20:56.527Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 367,
@@ -16434,7 +16424,7 @@
         "rush_yd": 117
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.853Z",
+      "source_last_modified": "2026-12-09T09:20:45.871Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 368,
@@ -16473,7 +16463,7 @@
         "rec_yd": 111
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.631Z",
+      "source_last_modified": "2026-12-09T09:20:49.347Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 369,
@@ -16514,7 +16504,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.245Z",
+      "source_last_modified": "2026-12-09T09:20:50.552Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 370,
@@ -16553,7 +16543,7 @@
         "rec_yd": 109
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.556Z",
+      "source_last_modified": "2026-12-09T09:20:49.294Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 371,
@@ -16592,7 +16582,7 @@
         "rec_yd": 96
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.876Z",
+      "source_last_modified": "2026-12-09T09:20:51.748Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 372,
@@ -16631,7 +16621,7 @@
         "rec_yd": 116
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.526Z",
+      "source_last_modified": "2026-12-09T09:20:47.082Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 373,
@@ -16672,7 +16662,7 @@
         "rush_yd": 125
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.276Z",
+      "source_last_modified": "2026-12-09T09:20:46.177Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 374,
@@ -16713,7 +16703,7 @@
         "rush_yd": 122
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.542Z",
+      "source_last_modified": "2026-12-09T09:20:53.699Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 375,
@@ -16754,7 +16744,7 @@
         "rush_yd": 123
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.432Z",
+      "source_last_modified": "2026-12-09T09:20:47.725Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 376,
@@ -16793,7 +16783,7 @@
         "rec_yd": 89
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.334Z",
+      "source_last_modified": "2026-12-09T09:20:47.648Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 377,
@@ -16835,7 +16825,7 @@
         "rush_yd": 138
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.642Z",
+      "source_last_modified": "2026-12-09T09:20:49.356Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 378,
@@ -16876,7 +16866,7 @@
         "rush_yd": 132
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.410Z",
+      "source_last_modified": "2026-12-09T09:20:50.682Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 379,
@@ -16917,7 +16907,7 @@
         "rush_yd": 130
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.096Z",
+      "source_last_modified": "2026-12-09T09:20:49.672Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 380,
@@ -16958,7 +16948,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.121Z",
+      "source_last_modified": "2026-12-09T09:20:51.939Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 381,
@@ -17001,7 +16991,7 @@
         "rush_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.545Z",
+      "source_last_modified": "2026-12-09T09:20:52.256Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -17045,7 +17035,7 @@
         "rec_yd": 100
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.387Z",
+      "source_last_modified": "2026-12-09T09:20:49.892Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 383,
@@ -17085,7 +17075,7 @@
         "rush_yd": 2
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.739Z",
+      "source_last_modified": "2026-12-09T09:20:43.670Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 384,
@@ -17126,7 +17116,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.367Z",
+      "source_last_modified": "2026-12-09T09:20:44.817Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 385,
@@ -17167,7 +17157,7 @@
         "rush_yd": 120
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.559Z",
+      "source_last_modified": "2026-12-09T09:20:43.543Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -17213,7 +17203,7 @@
         "rush_yd": 119
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.329Z",
+      "source_last_modified": "2026-12-09T09:20:47.645Z",
       "ownership": {
         "roster_id": 3,
         "owner_id": "1129881968960901120",
@@ -17262,7 +17252,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.380Z",
+      "source_last_modified": "2026-12-09T09:20:52.133Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 388,
@@ -17306,7 +17296,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.672Z",
+      "source_last_modified": "2026-12-09T09:20:47.889Z",
       "ownership": {
         "roster_id": 8,
         "owner_id": "1131304330881077248",
@@ -17355,7 +17345,7 @@
         "rush_yd": 46
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.138Z",
+      "source_last_modified": "2026-12-09T09:20:47.519Z",
       "ownership": {
         "roster_id": 9,
         "owner_id": "859906411432366080",
@@ -17401,7 +17391,7 @@
         "rush_yd": 92
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.789Z",
+      "source_last_modified": "2026-12-09T09:20:46.548Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 391,
@@ -17441,7 +17431,7 @@
         "rush_yd": 9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.827Z",
+      "source_last_modified": "2026-12-09T09:20:45.127Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 392,
@@ -17479,7 +17469,7 @@
         "rec_yd": 77
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.391Z",
+      "source_last_modified": "2026-12-09T09:20:50.668Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 393,
@@ -17517,7 +17507,7 @@
         "rec_yd": 74
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.031Z",
+      "source_last_modified": "2026-12-09T09:20:52.588Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 394,
@@ -17555,7 +17545,7 @@
         "rec_yd": 74
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.346Z",
+      "source_last_modified": "2026-12-09T09:20:47.658Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 395,
@@ -17596,7 +17586,7 @@
         "rush_yd": 14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.899Z",
+      "source_last_modified": "2026-12-09T09:20:50.300Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 396,
@@ -17639,7 +17629,7 @@
         "rush_yd": 43
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.704Z",
+      "source_last_modified": "2026-12-09T09:20:48.683Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 397,
@@ -17682,7 +17672,7 @@
         "rush_yd": 43
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.404Z",
+      "source_last_modified": "2026-12-09T09:20:50.677Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 398,
@@ -17720,7 +17710,7 @@
         "rec_yd": 68
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.234Z",
+      "source_last_modified": "2026-12-09T09:20:43.287Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 399,
@@ -17758,7 +17748,7 @@
         "rec_yd": 77
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.240Z",
+      "source_last_modified": "2026-12-09T09:20:46.873Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 400,
@@ -17801,7 +17791,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.214Z",
+      "source_last_modified": "2026-12-09T09:20:56.375Z",
       "ownership": {
         "roster_id": 2,
         "owner_id": "1129877684336578560",
@@ -17849,7 +17839,7 @@
         "rush_yd": 19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.752Z",
+      "source_last_modified": "2026-12-09T09:20:46.520Z",
       "ownership": {
         "roster_id": 6,
         "owner_id": "1008209629677158400",
@@ -17892,7 +17882,7 @@
         "rec_yd": 56
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.259Z",
+      "source_last_modified": "2026-12-09T09:20:44.743Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 403,
@@ -17932,7 +17922,7 @@
         "rush_yd": 30
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.739Z",
+      "source_last_modified": "2026-12-09T09:20:56.751Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 404,
@@ -17975,7 +17965,7 @@
         "rush_yd": 26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.896Z",
+      "source_last_modified": "2026-12-09T09:20:49.526Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 405,
@@ -18018,7 +18008,7 @@
         "rush_yd": 17
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.867Z",
+      "source_last_modified": "2026-12-09T09:20:53.225Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 406,
@@ -18061,7 +18051,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.967Z",
+      "source_last_modified": "2026-12-09T09:20:45.232Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 407,
@@ -18104,7 +18094,7 @@
         "rush_yd": 15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.197Z",
+      "source_last_modified": "2026-12-09T09:20:46.119Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 408,
@@ -18147,7 +18137,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.178Z",
+      "source_last_modified": "2026-12-09T09:20:49.024Z",
       "ownership": {
         "roster_id": 4,
         "owner_id": "1129897778072649728",
@@ -18195,7 +18185,7 @@
         "rush_yd": 24
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.579Z",
+      "source_last_modified": "2026-12-09T09:20:57.375Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 410,
@@ -18238,7 +18228,7 @@
         "rush_yd": 22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.724Z",
+      "source_last_modified": "2026-12-09T09:20:47.925Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 411,
@@ -18278,7 +18268,7 @@
         "rush_yd": 42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.013Z",
+      "source_last_modified": "2026-12-09T09:20:45.261Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 412,
@@ -18321,7 +18311,7 @@
         "rush_yd": 17
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.336Z",
+      "source_last_modified": "2026-12-09T09:20:43.368Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 413,
@@ -18364,7 +18354,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.871Z",
+      "source_last_modified": "2026-12-09T09:20:53.933Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 414,
@@ -18407,7 +18397,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.334Z",
+      "source_last_modified": "2026-12-09T09:20:55.005Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 415,
@@ -18450,7 +18440,7 @@
         "rush_yd": 15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.924Z",
+      "source_last_modified": "2026-12-09T09:20:57.627Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 416,
@@ -18493,7 +18483,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.171Z",
+      "source_last_modified": "2026-12-09T09:20:44.681Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 417,
@@ -18536,7 +18526,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.204Z",
+      "source_last_modified": "2026-12-09T09:20:52.001Z",
       "ownership": {
         "roster_id": 7,
         "owner_id": "1131294900231815168",
@@ -18584,7 +18574,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.218Z",
+      "source_last_modified": "2026-12-09T09:20:43.993Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 419,
@@ -18627,7 +18617,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.427Z",
+      "source_last_modified": "2026-12-09T09:20:49.205Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 420,
@@ -18670,7 +18660,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.292Z",
+      "source_last_modified": "2026-12-09T09:20:46.187Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 421,
@@ -18713,7 +18703,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.739Z",
+      "source_last_modified": "2026-12-09T09:20:53.838Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 422,
@@ -18756,7 +18746,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.433Z",
+      "source_last_modified": "2026-12-09T09:20:55.800Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 423,
@@ -18799,7 +18789,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.765Z",
+      "source_last_modified": "2026-12-09T09:20:50.195Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 424,
@@ -18842,7 +18832,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.083Z",
+      "source_last_modified": "2026-12-09T09:20:57.011Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 425,
@@ -18885,7 +18875,7 @@
         "rush_yd": 12
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.224Z",
+      "source_last_modified": "2026-12-09T09:20:52.731Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 426,
@@ -18928,7 +18918,7 @@
         "rush_yd": 15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.018Z",
+      "source_last_modified": "2026-12-09T09:20:52.579Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 427,
@@ -18968,7 +18958,7 @@
         "rush_yd": 50
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.399Z",
+      "source_last_modified": "2026-12-09T09:20:43.417Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 428,
@@ -19011,7 +19001,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.423Z",
+      "source_last_modified": "2026-12-09T09:20:49.202Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 429,
@@ -19054,7 +19044,7 @@
         "rush_yd": 5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.791Z",
+      "source_last_modified": "2026-12-09T09:20:57.528Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 430,
@@ -19097,7 +19087,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.358Z",
+      "source_last_modified": "2026-12-09T09:20:44.089Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 431,
@@ -19140,7 +19130,7 @@
         "rush_yd": 5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.882Z",
+      "source_last_modified": "2026-12-09T09:20:49.517Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 432,
@@ -19183,7 +19173,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.032Z",
+      "source_last_modified": "2026-12-09T09:20:46.716Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 433,
@@ -19223,7 +19213,7 @@
         "rush_yd": 63
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.575Z",
+      "source_last_modified": "2026-12-09T09:20:52.278Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 434,
@@ -19264,7 +19254,7 @@
         "pass_yd": 194
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.932Z",
+      "source_last_modified": "2026-12-09T09:20:45.206Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 435,
@@ -19304,7 +19294,7 @@
         "rush_yd": 5
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.740Z",
+      "source_last_modified": "2026-12-09T09:20:51.645Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 436,
@@ -19344,7 +19334,7 @@
         "rush_yd": 49
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.463Z",
+      "source_last_modified": "2026-12-09T09:20:47.748Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 437,
@@ -19382,7 +19372,7 @@
         "rec_yd": 51
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.935Z",
+      "source_last_modified": "2026-12-09T09:20:44.520Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 438,
@@ -19420,7 +19410,7 @@
         "rec_yd": 49
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.346Z",
+      "source_last_modified": "2026-12-09T09:20:45.495Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 439,
@@ -19460,7 +19450,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.806Z",
+      "source_last_modified": "2026-12-09T09:20:54.607Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 440,
@@ -19498,7 +19488,7 @@
         "rec_yd": 48
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.434Z",
+      "source_last_modified": "2026-12-09T09:20:48.478Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 441,
@@ -19538,7 +19528,7 @@
         "rush_yd": 63
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.363Z",
+      "source_last_modified": "2026-12-09T09:20:44.815Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 442,
@@ -19576,7 +19566,7 @@
         "rec_yd": 46
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.751Z",
+      "source_last_modified": "2026-12-09T09:20:43.678Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 443,
@@ -19616,7 +19606,7 @@
         "rush_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.245Z",
+      "source_last_modified": "2026-12-09T09:20:46.877Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 444,
@@ -19656,7 +19646,7 @@
         "rush_yd": 42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.055Z",
+      "source_last_modified": "2026-12-09T09:20:55.525Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 445,
@@ -19696,7 +19686,7 @@
         "rush_yd": 41
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.176Z",
+      "source_last_modified": "2026-12-09T09:20:49.730Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 446,
@@ -19736,7 +19726,7 @@
         "rush_yd": 59
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.696Z",
+      "source_last_modified": "2026-12-09T09:20:48.676Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 447,
@@ -19774,7 +19764,7 @@
         "rec_yd": 43
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.795Z",
+      "source_last_modified": "2026-12-09T09:20:54.599Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 448,
@@ -19812,7 +19802,7 @@
         "rec_yd": 53
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.361Z",
+      "source_last_modified": "2026-12-09T09:20:46.238Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 449,
@@ -19850,7 +19840,7 @@
         "rec_yd": 53
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.070Z",
+      "source_last_modified": "2026-12-09T09:20:52.618Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 450,
@@ -19890,7 +19880,7 @@
         "rush_yd": 24
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.317Z",
+      "source_last_modified": "2026-12-09T09:20:44.062Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 451,
@@ -19928,7 +19918,7 @@
         "rec_yd": 52
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.630Z",
+      "source_last_modified": "2026-12-09T09:20:51.561Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 452,
@@ -19968,7 +19958,7 @@
         "rush_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.147Z",
+      "source_last_modified": "2026-12-09T09:20:54.858Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 453,
@@ -20006,7 +19996,7 @@
         "rec_yd": 49
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.498Z",
+      "source_last_modified": "2026-12-09T09:20:56.580Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 454,
@@ -20044,7 +20034,7 @@
         "rec_yd": 45
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.569Z",
+      "source_last_modified": "2026-12-09T09:20:57.368Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 455,
@@ -20084,7 +20074,7 @@
         "rush_yd": 46
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.511Z",
+      "source_last_modified": "2026-12-09T09:20:55.128Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 456,
@@ -20124,7 +20114,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.844Z",
+      "source_last_modified": "2026-12-09T09:20:56.114Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 457,
@@ -20162,7 +20152,7 @@
         "rec_yd": 41
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.859Z",
+      "source_last_modified": "2026-12-09T09:20:48.793Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 458,
@@ -20202,7 +20192,7 @@
         "rush_yd": 29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.879Z",
+      "source_last_modified": "2026-12-09T09:20:44.481Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 459,
@@ -20240,7 +20230,7 @@
         "rec_yd": 41
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.178Z",
+      "source_last_modified": "2026-12-09T09:20:44.686Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 460,
@@ -20278,7 +20268,7 @@
         "rec_yd": 40
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.583Z",
+      "source_last_modified": "2026-12-09T09:20:54.441Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 461,
@@ -20316,7 +20306,7 @@
         "rec_yd": 40
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.645Z",
+      "source_last_modified": "2026-12-09T09:20:57.426Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 462,
@@ -20354,7 +20344,7 @@
         "rec_yd": 40
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.656Z",
+      "source_last_modified": "2026-12-09T09:20:49.367Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 463,
@@ -20394,7 +20384,7 @@
         "rush_yd": 42
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.989Z",
+      "source_last_modified": "2026-12-09T09:20:54.744Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 464,
@@ -20432,7 +20422,7 @@
         "rec_yd": 35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.199Z",
+      "source_last_modified": "2026-12-09T09:20:49.045Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 465,
@@ -20470,7 +20460,7 @@
         "rec_yd": 35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.943Z",
+      "source_last_modified": "2026-12-09T09:20:47.374Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 466,
@@ -20510,7 +20500,7 @@
         "rush_yd": 40
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.334Z",
+      "source_last_modified": "2026-12-09T09:20:44.794Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 467,
@@ -20550,7 +20540,7 @@
         "rush_yd": 41
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.893Z",
+      "source_last_modified": "2026-12-09T09:20:50.295Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 468,
@@ -20588,7 +20578,7 @@
         "rec_yd": 35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.994Z",
+      "source_last_modified": "2026-12-09T09:20:56.214Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 469,
@@ -20628,7 +20618,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.275Z",
+      "source_last_modified": "2026-12-09T09:20:51.288Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 470,
@@ -20666,7 +20656,7 @@
         "rec_yd": 33
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.264Z",
+      "source_last_modified": "2026-12-09T09:20:52.045Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 471,
@@ -20704,7 +20694,7 @@
         "rec_yd": 33
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.763Z",
+      "source_last_modified": "2026-12-09T09:20:49.439Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 472,
@@ -20744,7 +20734,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.572Z",
+      "source_last_modified": "2026-12-09T09:20:46.394Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 473,
@@ -20784,7 +20774,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.006Z",
+      "source_last_modified": "2026-12-09T09:20:45.986Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 474,
@@ -20824,7 +20814,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.272Z",
+      "source_last_modified": "2026-12-09T09:20:49.098Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 475,
@@ -20864,7 +20854,7 @@
         "rush_yd": 28
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.166Z",
+      "source_last_modified": "2026-12-09T09:20:54.872Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 476,
@@ -20902,7 +20892,7 @@
         "rec_yd": 38
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.613Z",
+      "source_last_modified": "2026-12-09T09:20:51.547Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 477,
@@ -20940,7 +20930,7 @@
         "rec_yd": 37
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.520Z",
+      "source_last_modified": "2026-12-09T09:20:52.236Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 478,
@@ -20981,7 +20971,7 @@
         "rush_yd": 32
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.420Z",
+      "source_last_modified": "2026-12-09T09:20:53.613Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 479,
@@ -21019,7 +21009,7 @@
         "rec_yd": 36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.014Z",
+      "source_last_modified": "2026-12-09T09:20:53.334Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 480,
@@ -21057,7 +21047,7 @@
         "rec_yd": 36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.729Z",
+      "source_last_modified": "2026-12-09T09:20:45.068Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 481,
@@ -21095,7 +21085,7 @@
         "rec_yd": 36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.637Z",
+      "source_last_modified": "2026-12-09T09:20:49.353Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 482,
@@ -21133,7 +21123,7 @@
         "rec_yd": 36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.737Z",
+      "source_last_modified": "2026-12-09T09:20:43.668Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 483,
@@ -21171,7 +21161,7 @@
         "rec_yd": 36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.712Z",
+      "source_last_modified": "2026-12-09T09:20:45.057Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 484,
@@ -21209,7 +21199,7 @@
         "rec_yd": 35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.288Z",
+      "source_last_modified": "2026-12-09T09:20:43.330Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 485,
@@ -21247,7 +21237,7 @@
         "rec_yd": 35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.045Z",
+      "source_last_modified": "2026-12-09T09:20:55.519Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 486,
@@ -21286,7 +21276,7 @@
         "rush_yd": 1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.884Z",
+      "source_last_modified": "2026-12-09T09:20:51.755Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 487,
@@ -21324,7 +21314,7 @@
         "rec_yd": 35
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.616Z",
+      "source_last_modified": "2026-12-09T09:20:50.082Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 488,
@@ -21362,7 +21352,7 @@
         "rec_yd": 34
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.407Z",
+      "source_last_modified": "2026-12-09T09:20:46.989Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 489,
@@ -21402,7 +21392,7 @@
         "rush_yd": 46
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:23.410Z",
+      "source_last_modified": "2026-12-09T09:20:43.424Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 490,
@@ -21440,7 +21430,7 @@
         "rush_yd": 62
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.815Z",
+      "source_last_modified": "2026-12-09T09:20:54.615Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 491,
@@ -21478,7 +21468,7 @@
         "rec_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.869Z",
+      "source_last_modified": "2026-12-09T09:20:47.324Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 492,
@@ -21516,7 +21506,7 @@
         "rec_yd": 29
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.012Z",
+      "source_last_modified": "2026-12-09T09:20:53.333Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 493,
@@ -21554,7 +21544,7 @@
         "rec_yd": 28
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.284Z",
+      "source_last_modified": "2026-12-09T09:20:49.813Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 494,
@@ -21592,7 +21582,7 @@
         "rec_yd": 27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.213Z",
+      "source_last_modified": "2026-12-09T09:20:46.852Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 495,
@@ -21630,7 +21620,7 @@
         "rec_yd": 27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.124Z",
+      "source_last_modified": "2026-12-09T09:20:53.419Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 496,
@@ -21668,7 +21658,7 @@
         "rec_yd": 27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.933Z",
+      "source_last_modified": "2026-12-09T09:20:56.177Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 497,
@@ -21706,7 +21696,7 @@
         "rec_yd": 26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.110Z",
+      "source_last_modified": "2026-12-09T09:20:53.410Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 498,
@@ -21746,7 +21736,7 @@
         "rush_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.910Z",
+      "source_last_modified": "2026-12-09T09:20:50.310Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 499,
@@ -21786,7 +21776,7 @@
         "rush_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.343Z",
+      "source_last_modified": "2026-12-09T09:20:53.563Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 500,
@@ -21826,7 +21816,7 @@
         "rush_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.013Z",
+      "source_last_modified": "2026-12-09T09:20:56.228Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 501,
@@ -21866,7 +21856,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.153Z",
+      "source_last_modified": "2026-12-09T09:20:56.331Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 502,
@@ -21904,7 +21894,7 @@
         "rec_yd": 24
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.924Z",
+      "source_last_modified": "2026-12-09T09:20:51.787Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 503,
@@ -21944,7 +21934,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.207Z",
+      "source_last_modified": "2026-12-09T09:20:43.986Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 504,
@@ -21984,7 +21974,7 @@
         "rush_yd": 36
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.595Z",
+      "source_last_modified": "2026-12-09T09:20:56.647Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 505,
@@ -22024,7 +22014,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.020Z",
+      "source_last_modified": "2026-12-09T09:20:56.233Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 506,
@@ -22064,7 +22054,7 @@
         "rush_yd": 16
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.550Z",
+      "source_last_modified": "2026-12-09T09:20:57.355Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 507,
@@ -22104,7 +22094,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:24.999Z",
+      "source_last_modified": "2026-12-09T09:20:44.567Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 508,
@@ -22144,7 +22134,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.714Z",
+      "source_last_modified": "2026-12-09T09:20:56.013Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 509,
@@ -22184,7 +22174,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.750Z",
+      "source_last_modified": "2026-12-09T09:20:51.651Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 510,
@@ -22224,7 +22214,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.854Z",
+      "source_last_modified": "2026-12-09T09:20:52.466Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 511,
@@ -22262,7 +22252,7 @@
         "rec_yd": 28
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.294Z",
+      "source_last_modified": "2026-12-09T09:20:49.112Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 512,
@@ -22302,7 +22292,7 @@
         "rush_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.846Z",
+      "source_last_modified": "2026-12-09T09:20:48.784Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 513,
@@ -22342,7 +22332,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.440Z",
+      "source_last_modified": "2026-12-09T09:20:56.537Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 514,
@@ -22380,7 +22370,7 @@
         "rec_yd": 27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.352Z",
+      "source_last_modified": "2026-12-09T09:20:55.018Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 515,
@@ -22420,7 +22410,7 @@
         "rush_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.535Z",
+      "source_last_modified": "2026-12-09T09:20:44.946Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 516,
@@ -22458,7 +22448,7 @@
         "rec_yd": 26
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.064Z",
+      "source_last_modified": "2026-12-09T09:20:46.032Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 517,
@@ -22497,7 +22487,7 @@
         "rush_yd": 1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.354Z",
+      "source_last_modified": "2026-12-09T09:20:55.020Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 518,
@@ -22535,7 +22525,7 @@
         "rec_yd": 24
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.235Z",
+      "source_last_modified": "2026-12-09T09:20:47.587Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 519,
@@ -22575,7 +22565,7 @@
         "rush_yd": 8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.562Z",
+      "source_last_modified": "2026-12-09T09:20:51.507Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 520,
@@ -22615,7 +22605,7 @@
         "rush_yd": 27
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.992Z",
+      "source_last_modified": "2026-12-09T09:20:45.976Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 521,
@@ -22653,7 +22643,7 @@
         "rec_yd": 23
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.226Z",
+      "source_last_modified": "2026-12-09T09:20:46.860Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 522,
@@ -22693,7 +22683,7 @@
         "rush_yd": 28
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.185Z",
+      "source_last_modified": "2026-12-09T09:20:49.030Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 523,
@@ -22733,7 +22723,7 @@
         "rush_yd": 8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.545Z",
+      "source_last_modified": "2026-12-09T09:20:56.613Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 524,
@@ -22771,7 +22761,7 @@
         "rec_yd": 22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.041Z",
+      "source_last_modified": "2026-12-09T09:20:56.250Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 525,
@@ -22809,7 +22799,7 @@
         "rec_yd": 22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.752Z",
+      "source_last_modified": "2026-12-09T09:20:45.086Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 526,
@@ -22849,7 +22839,7 @@
         "rush_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.778Z",
+      "source_last_modified": "2026-12-09T09:20:45.820Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 527,
@@ -22887,7 +22877,7 @@
         "rec_yd": 22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.394Z",
+      "source_last_modified": "2026-12-09T09:20:50.670Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 528,
@@ -22925,7 +22915,7 @@
         "rec_yd": 22
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.665Z",
+      "source_last_modified": "2026-12-09T09:20:57.436Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 529,
@@ -22963,7 +22953,7 @@
         "rec_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.983Z",
+      "source_last_modified": "2026-12-09T09:20:51.080Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 530,
@@ -23002,7 +22992,7 @@
         "rush_yd": 1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.016Z",
+      "source_last_modified": "2026-12-09T09:20:55.499Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 531,
@@ -23040,7 +23030,7 @@
         "rec_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.641Z",
+      "source_last_modified": "2026-12-09T09:20:47.867Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 532,
@@ -23078,7 +23068,7 @@
         "rec_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.072Z",
+      "source_last_modified": "2026-12-09T09:20:50.426Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 533,
@@ -23116,7 +23106,7 @@
         "rec_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.611Z",
+      "source_last_modified": "2026-12-09T09:20:51.546Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 534,
@@ -23154,7 +23144,7 @@
         "rec_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:34.277Z",
+      "source_last_modified": "2026-12-09T09:20:51.290Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 535,
@@ -23194,7 +23184,7 @@
         "rush_yd": 25
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.841Z",
+      "source_last_modified": "2026-12-09T09:20:48.012Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 536,
@@ -23232,7 +23222,7 @@
         "rec_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.773Z",
+      "source_last_modified": "2026-12-09T09:20:50.202Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 537,
@@ -23272,9 +23262,14 @@
         "rush_yd": 4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.350Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "source_last_modified": "2026-12-09T09:20:47.660Z",
+      "ownership": {
+        "roster_id": 10,
+        "owner_id": "937819151345799168",
+        "team_name": "Sugerdaddy",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 538,
       "projection_sources": [
         "sleeper"
@@ -23310,7 +23305,7 @@
         "rec_yd": 20
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.444Z",
+      "source_last_modified": "2026-12-09T09:20:47.735Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 539,
@@ -23349,7 +23344,7 @@
         "rush_yd": 1
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:25.319Z",
+      "source_last_modified": "2026-12-09T09:20:44.782Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 540,
@@ -23389,7 +23384,7 @@
         "rush_yd": 4
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:28.744Z",
+      "source_last_modified": "2026-12-09T09:20:47.237Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 541,
@@ -23427,7 +23422,7 @@
         "rec_yd": 19
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.199Z",
+      "source_last_modified": "2026-12-09T09:20:54.156Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 542,
@@ -23467,7 +23462,7 @@
         "rush_yd": 3
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:29.749Z",
+      "source_last_modified": "2026-12-09T09:20:47.941Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 543,
@@ -23507,7 +23502,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.491Z",
+      "source_last_modified": "2026-12-09T09:20:50.736Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 544,
@@ -23547,7 +23542,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.234Z",
+      "source_last_modified": "2026-12-09T09:20:49.072Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 545,
@@ -23587,7 +23582,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.517Z",
+      "source_last_modified": "2026-12-09T09:20:48.535Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 546,
@@ -23627,7 +23622,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.001Z",
+      "source_last_modified": "2026-12-09T09:20:45.983Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 547,
@@ -23665,7 +23660,7 @@
         "rec_yd": 15
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:31.802Z",
+      "source_last_modified": "2026-12-09T09:20:49.464Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 548,
@@ -23703,7 +23698,7 @@
         "rec_yd": 14
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.462Z",
+      "source_last_modified": "2026-12-09T09:20:56.552Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 549,
@@ -23741,7 +23736,7 @@
         "rec_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:35.915Z",
+      "source_last_modified": "2026-12-09T09:20:52.512Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 550,
@@ -23779,7 +23774,7 @@
         "rec_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:36.904Z",
+      "source_last_modified": "2026-12-09T09:20:53.251Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 551,
@@ -23817,7 +23812,7 @@
         "rec_yd": 13
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.781Z",
+      "source_last_modified": "2026-12-09T09:20:54.588Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 552,
@@ -23855,7 +23850,7 @@
         "rush_yd": 21
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.408Z",
+      "source_last_modified": "2026-12-09T09:20:50.680Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 553,
@@ -23895,7 +23890,7 @@
         "rush_yd": 2
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:32.755Z",
+      "source_last_modified": "2026-12-09T09:20:50.187Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 554,
@@ -23933,7 +23928,7 @@
         "rec_yd": 9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:41.571Z",
+      "source_last_modified": "2026-12-09T09:20:56.630Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 555,
@@ -23971,7 +23966,7 @@
         "rec_yd": 9
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:26.260Z",
+      "source_last_modified": "2026-12-09T09:20:45.440Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 556,
@@ -24012,7 +24007,7 @@
         "rush_yd": 11
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:37.827Z",
+      "source_last_modified": "2026-12-09T09:20:53.903Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 557,
@@ -24050,7 +24045,7 @@
         "rec_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:33.239Z",
+      "source_last_modified": "2026-12-09T09:20:50.546Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 558,
@@ -24088,7 +24083,7 @@
         "rec_yd": 7
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:42.195Z",
+      "source_last_modified": "2026-12-09T09:20:57.091Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 559,
@@ -24129,7 +24124,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:27.602Z",
+      "source_last_modified": "2026-12-09T09:20:46.418Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 560,
@@ -24167,7 +24162,7 @@
         "rush_yd": 8
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:38.508Z",
+      "source_last_modified": "2026-12-09T09:20:54.386Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 561,
@@ -24205,7 +24200,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:30.745Z",
+      "source_last_modified": "2026-12-09T09:20:48.711Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 562,
@@ -24243,7 +24238,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:40.584Z",
+      "source_last_modified": "2026-12-09T09:20:55.915Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 563,
@@ -24281,7 +24276,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.104Z",
+      "source_last_modified": "2026-12-09T09:20:54.828Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 564,
@@ -24319,7 +24314,7 @@
         "rush_yd": 6
       },
       "source_company": "multi-source ensemble",
-      "source_last_modified": "2026-12-08T09:20:39.887Z",
+      "source_last_modified": "2026-12-09T09:20:55.412Z",
       "ownership": null,
       "league_status": "free_agent",
       "projection_rank": 565,
@@ -24649,14 +24644,6 @@
       ],
       "projected_bench": [
         {
-          "player_id": "5849",
-          "name": "Kyler Murray",
-          "position": "QB",
-          "team": "MIN",
-          "opponent": null,
-          "projected_points": 283.06
-        },
-        {
           "player_id": "6804",
           "name": "Jordan Love",
           "position": "QB",
@@ -24735,6 +24722,14 @@
           "team": "LAR",
           "opponent": null,
           "projected_points": 41.7
+        },
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "opponent": null,
+          "projected_points": 4
         }
       ],
       "projection_rank": 2
@@ -26128,18 +26123,18 @@
           "projected_points": 56.7
         },
         {
-          "player_id": "13272",
-          "name": "Carson Beck",
-          "position": "QB",
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
           "team": "ARI",
           "opponent": null,
-          "projected_points": 54.92
+          "projected_points": 0
         },
         {
-          "player_id": "12491",
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE",
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI",
           "opponent": null,
           "projected_points": 0
         }
