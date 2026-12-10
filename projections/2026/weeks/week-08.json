@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:00:17.455Z",
+  "generated_at": "2026-12-10T18:00:10.044Z",
   "season": "2026",
   "week": 8,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-07T18:00:17.071Z",
+      "fetched_at": "2026-12-10T18:00:09.641Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-07T18:00:13.422Z",
+      "fetched_at": "2026-12-10T18:00:05.622Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-07T18:00:11.982Z",
+      "fetched_at": "2026-12-10T18:00:04.979Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 332,
-    "rostered_player_count_with_projection": 159,
+    "rostered_player_count_with_projection": 158,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -1526,13 +1526,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-03T05:00:54.109Z",
-      "ownership": {
-        "roster_id": 10,
-        "owner_id": "937819151345799168",
-        "team_name": "Sugerdaddy",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 27,
       "projection_sources": [
         "sleeper"
@@ -7832,13 +7827,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-03T05:00:54.280Z",
-      "ownership": {
-        "roster_id": 1,
-        "owner_id": "1129875387229560832",
-        "team_name": "Imperialist Junta",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 154,
       "projection_sources": [
         "sleeper"
@@ -9819,8 +9809,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-03T05:00:54.028Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 10,
+        "owner_id": "937819151345799168",
+        "team_name": "Sugerdaddy",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 196,
       "projection_sources": [
         "sleeper"
@@ -16054,14 +16049,6 @@
       ],
       "projected_bench": [
         {
-          "player_id": "5849",
-          "name": "Kyler Murray",
-          "position": "QB",
-          "team": "MIN",
-          "opponent": "DET",
-          "projected_points": 17.13
-        },
-        {
           "player_id": "6804",
           "name": "Jordan Love",
           "position": "QB",
@@ -16100,6 +16087,14 @@
           "team": "LAR",
           "opponent": "LAC",
           "projected_points": 4.51
+        },
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "opponent": "MIN",
+          "projected_points": 3.75
         },
         {
           "player_id": "8144",
@@ -16882,14 +16877,6 @@
           "projected_points": 6.52
         },
         {
-          "player_id": "12491",
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE",
-          "opponent": "MIA",
-          "projected_points": 6.38
-        },
-        {
           "player_id": "13394",
           "name": "Josh Cameron",
           "position": "WR",
@@ -16922,18 +16909,26 @@
           "projected_points": 0
         },
         {
-          "player_id": "13272",
-          "name": "Carson Beck",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
+          "team": "LV",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
           "team": "ARI",
           "opponent": null,
           "projected_points": 0
         },
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
+          "player_id": "11648",
+          "name": "Kedon Slovis",
           "position": "QB",
-          "team": "LV",
+          "team": "ARI",
           "opponent": null,
           "projected_points": 0
         },
