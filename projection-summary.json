@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:00:25.778Z",
+  "generated_at": "2026-12-11T09:00:25.812Z",
   "season": "2026",
   "league": {
     "league_id": "1327788752298336256",
@@ -92,7 +92,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-10T09:00:09.486Z",
+      "fetched_at": "2026-12-11T09:00:13.702Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -101,7 +101,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-10T09:00:05.565Z",
+      "fetched_at": "2026-12-11T09:00:07.873Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -110,7 +110,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-10T09:00:04.732Z",
+      "fetched_at": "2026-12-11T09:00:06.701Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -335,7 +335,7 @@
           "week": 14,
           "opponent": "GB",
           "game_date": "2026-12-13",
-          "projected_points": 20.42,
+          "projected_points": 20.43,
           "provider_ppr_points": 20.42,
           "projection_sources": [
             "sleeper"
@@ -397,7 +397,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 390.52,
+      "weekly_projected_points_sum": 390.53,
       "week_projection_count": 17,
       "season_projection_rank": 1
     },
@@ -583,8 +583,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 27.07,
-          "provider_ppr_points": 27.03,
+          "projected_points": 26.23,
+          "provider_ppr_points": 26.26,
           "projection_sources": [
             "sleeper"
           ],
@@ -645,7 +645,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 437.23,
+      "weekly_projected_points_sum": 436.39,
       "week_projection_count": 17,
       "season_projection_rank": 2
     },
@@ -923,8 +923,8 @@
           "week": 14,
           "opponent": "CLE",
           "game_date": "2026-12-13",
-          "projected_points": 19.31,
-          "provider_ppr_points": 19.29,
+          "projected_points": 19.45,
+          "provider_ppr_points": 19.4,
           "projection_sources": [
             "sleeper"
           ],
@@ -985,7 +985,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 366.99,
+      "weekly_projected_points_sum": 367.13,
       "week_projection_count": 17,
       "season_projection_rank": 4
     },
@@ -1433,8 +1433,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 17.29,
-          "provider_ppr_points": 17.26,
+          "projected_points": 17.14,
+          "provider_ppr_points": 17.16,
           "projection_sources": [
             "sleeper"
           ],
@@ -1495,7 +1495,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 305.11,
+      "weekly_projected_points_sum": 304.96,
       "week_projection_count": 16,
       "season_projection_rank": 7
     },
@@ -1995,8 +1995,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 19.32,
-          "provider_ppr_points": 19.32,
+          "projected_points": 19.23,
+          "provider_ppr_points": 19.26,
           "projection_sources": [
             "sleeper"
           ],
@@ -2057,7 +2057,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 361.77,
+      "weekly_projected_points_sum": 361.68,
       "week_projection_count": 17,
       "season_projection_rank": 10
     },
@@ -2491,8 +2491,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 17.94,
-          "provider_ppr_points": 17.94,
+          "projected_points": 17.84,
+          "provider_ppr_points": 17.86,
           "projection_sources": [
             "sleeper"
           ],
@@ -2553,7 +2553,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 334.55,
+      "weekly_projected_points_sum": 334.45,
       "week_projection_count": 17,
       "season_projection_rank": 12
     },
@@ -2727,7 +2727,7 @@
           "opponent": "LAR",
           "game_date": "2026-12-13",
           "projected_points": 19.71,
-          "provider_ppr_points": 19.73,
+          "provider_ppr_points": 19.74,
           "projection_sources": [
             "sleeper"
           ],
@@ -2935,8 +2935,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 18.87,
-          "provider_ppr_points": 18.89,
+          "projected_points": 17.92,
+          "provider_ppr_points": 17.89,
           "projection_sources": [
             "sleeper"
           ],
@@ -2997,7 +2997,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 256.59,
+      "weekly_projected_points_sum": 255.64,
       "week_projection_count": 14,
       "season_projection_rank": 14
     },
@@ -3236,8 +3236,8 @@
           "week": 14,
           "opponent": "NYJ",
           "game_date": "2026-12-13",
-          "projected_points": 15.36,
-          "provider_ppr_points": 15.36,
+          "projected_points": 15.4,
+          "provider_ppr_points": 15.4,
           "projection_sources": [
             "sleeper"
           ],
@@ -3298,7 +3298,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 284.07,
+      "weekly_projected_points_sum": 284.11,
       "week_projection_count": 17,
       "season_projection_rank": 16
     },
@@ -3967,8 +3967,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 19.94,
-          "provider_ppr_points": 19.95,
+          "projected_points": 19.86,
+          "provider_ppr_points": 19.87,
           "projection_sources": [
             "sleeper"
           ],
@@ -4029,7 +4029,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 331.46,
+      "weekly_projected_points_sum": 331.38,
       "week_projection_count": 17,
       "season_projection_rank": 19
     },
@@ -4215,8 +4215,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 21.88,
-          "provider_ppr_points": 21.92,
+          "projected_points": 21.58,
+          "provider_ppr_points": 21.56,
           "projection_sources": [
             "sleeper"
           ],
@@ -4277,7 +4277,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 394.4,
+      "weekly_projected_points_sum": 394.1,
       "week_projection_count": 17,
       "season_projection_rank": 20
     },
@@ -4463,8 +4463,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 19.52,
-          "provider_ppr_points": 19.52,
+          "projected_points": 19.72,
+          "provider_ppr_points": 19.74,
           "projection_sources": [
             "sleeper"
           ],
@@ -4525,7 +4525,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 321.12,
+      "weekly_projected_points_sum": 321.32,
       "week_projection_count": 17,
       "season_projection_rank": 21
     },
@@ -4811,8 +4811,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 20.58,
-          "provider_ppr_points": 20.61,
+          "projected_points": 20.7,
+          "provider_ppr_points": 20.74,
           "projection_sources": [
             "sleeper"
           ],
@@ -4873,7 +4873,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 336.51,
+      "weekly_projected_points_sum": 336.63,
       "week_projection_count": 17,
       "season_projection_rank": 23
     },
@@ -6378,8 +6378,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 11.01,
-          "provider_ppr_points": 11,
+          "projected_points": 10.81,
+          "provider_ppr_points": 10.84,
           "projection_sources": [
             "sleeper"
           ],
@@ -6440,7 +6440,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 201.45,
+      "weekly_projected_points_sum": 201.25,
       "week_projection_count": 13,
       "season_projection_rank": 30
     },
@@ -6587,8 +6587,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 15.24,
-          "provider_ppr_points": 15.22,
+          "projected_points": 15.08,
+          "provider_ppr_points": 15.07,
           "projection_sources": [
             "sleeper"
           ],
@@ -6649,7 +6649,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 223.55,
+      "weekly_projected_points_sum": 223.39,
       "week_projection_count": 14,
       "season_projection_rank": 31
     },
@@ -7371,8 +7371,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 9.84,
-          "provider_ppr_points": 9.83,
+          "projected_points": 9.85,
+          "provider_ppr_points": 9.85,
           "projection_sources": [
             "sleeper"
           ],
@@ -7433,7 +7433,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 245.9,
+      "weekly_projected_points_sum": 245.91,
       "week_projection_count": 17,
       "season_projection_rank": 35
     },
@@ -7854,8 +7854,8 @@
           "week": 14,
           "opponent": "NE",
           "game_date": "2026-12-10",
-          "projected_points": 18.24,
-          "provider_ppr_points": 18.26,
+          "projected_points": 18.2,
+          "provider_ppr_points": 18.24,
           "projection_sources": [
             "sleeper"
           ],
@@ -7916,7 +7916,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 287.64,
+      "weekly_projected_points_sum": 287.6,
       "week_projection_count": 16,
       "season_projection_rank": 37
     },
@@ -8102,8 +8102,8 @@
           "week": 14,
           "opponent": "CLE",
           "game_date": "2026-12-13",
-          "projected_points": 14.45,
-          "provider_ppr_points": 14.48,
+          "projected_points": 14.33,
+          "provider_ppr_points": 14.34,
           "projection_sources": [
             "sleeper"
           ],
@@ -8164,7 +8164,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 275.29,
+      "weekly_projected_points_sum": 275.17,
       "week_projection_count": 17,
       "season_projection_rank": 38
     },
@@ -9251,8 +9251,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 22.83,
-          "provider_ppr_points": 22.84,
+          "projected_points": 22.94,
+          "provider_ppr_points": 22.93,
           "projection_sources": [
             "sleeper"
           ],
@@ -9313,7 +9313,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 284.92,
+      "weekly_projected_points_sum": 285.03,
       "week_projection_count": 14,
       "season_projection_rank": 43
     },
@@ -9747,8 +9747,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 13.19,
-          "provider_ppr_points": 13.15,
+          "projected_points": 12.95,
+          "provider_ppr_points": 12.95,
           "projection_sources": [
             "sleeper"
           ],
@@ -9809,7 +9809,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 253.27,
+      "weekly_projected_points_sum": 253.03,
       "week_projection_count": 17,
       "season_projection_rank": 45
     },
@@ -9995,8 +9995,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 13.35,
-          "provider_ppr_points": 13.36,
+          "projected_points": 13.24,
+          "provider_ppr_points": 13.25,
           "projection_sources": [
             "sleeper"
           ],
@@ -10057,7 +10057,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 267.05,
+      "weekly_projected_points_sum": 266.94,
       "week_projection_count": 17,
       "season_projection_rank": 46
     },
@@ -10243,8 +10243,8 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 18.38,
-          "provider_ppr_points": 18.42,
+          "projected_points": 18.28,
+          "provider_ppr_points": 18.32,
           "projection_sources": [
             "sleeper"
           ],
@@ -10305,7 +10305,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 295.84,
+      "weekly_projected_points_sum": 295.74,
       "week_projection_count": 17,
       "season_projection_rank": 47
     },
@@ -10713,8 +10713,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 12.86,
-          "provider_ppr_points": 12.9,
+          "projected_points": 12.79,
+          "provider_ppr_points": 12.82,
           "projection_sources": [
             "sleeper"
           ],
@@ -10775,7 +10775,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 204.43,
+      "weekly_projected_points_sum": 204.36,
       "week_projection_count": 15,
       "season_projection_rank": 49
     },
@@ -12241,8 +12241,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 14.87,
-          "provider_ppr_points": 14.9,
+          "projected_points": 14.79,
+          "provider_ppr_points": 14.81,
           "projection_sources": [
             "sleeper"
           ],
@@ -12303,7 +12303,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 242.25,
+      "weekly_projected_points_sum": 242.17,
       "week_projection_count": 15,
       "season_projection_rank": 56
     },
@@ -12868,8 +12868,8 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 15.08,
-          "provider_ppr_points": 15.12,
+          "projected_points": 14.97,
+          "provider_ppr_points": 15,
           "projection_sources": [
             "sleeper"
           ],
@@ -12930,7 +12930,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 248,
+      "weekly_projected_points_sum": 247.89,
       "week_projection_count": 17,
       "season_projection_rank": 59
     },
@@ -13573,8 +13573,8 @@
           "week": 14,
           "opponent": "NYJ",
           "game_date": "2026-12-13",
-          "projected_points": 10.37,
-          "provider_ppr_points": 10.45,
+          "projected_points": 10.43,
+          "provider_ppr_points": 10.46,
           "projection_sources": [
             "sleeper"
           ],
@@ -13635,7 +13635,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 202.31,
+      "weekly_projected_points_sum": 202.37,
       "week_projection_count": 17,
       "season_projection_rank": 62
     },
@@ -14096,8 +14096,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 13.39,
-          "provider_ppr_points": 13.38,
+          "projected_points": 13.31,
+          "provider_ppr_points": 13.28,
           "projection_sources": [
             "sleeper"
           ],
@@ -14158,7 +14158,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 220.81,
+      "weekly_projected_points_sum": 220.73,
       "week_projection_count": 15,
       "season_projection_rank": 65
     },
@@ -15050,8 +15050,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 13.84,
-          "provider_ppr_points": 13.84,
+          "projected_points": 12.35,
+          "provider_ppr_points": 12.36,
           "projection_sources": [
             "sleeper"
           ],
@@ -15112,7 +15112,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 226.21,
+      "weekly_projected_points_sum": 224.72,
       "week_projection_count": 17,
       "season_projection_rank": 70
     },
@@ -15298,8 +15298,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 14.26,
-          "provider_ppr_points": 14.28,
+          "projected_points": 15.16,
+          "provider_ppr_points": 15.14,
           "projection_sources": [
             "sleeper"
           ],
@@ -15360,7 +15360,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 260.6,
+      "weekly_projected_points_sum": 261.5,
       "week_projection_count": 17,
       "season_projection_rank": 71
     },
@@ -15794,8 +15794,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 13.36,
-          "provider_ppr_points": 13.36,
+          "projected_points": 11.84,
+          "provider_ppr_points": 11.83,
           "projection_sources": [
             "sleeper"
           ],
@@ -15856,7 +15856,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 191.6,
+      "weekly_projected_points_sum": 190.08,
       "week_projection_count": 17,
       "season_projection_rank": 73
     },
@@ -15977,8 +15977,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 10.02,
-          "provider_ppr_points": 10.01,
+          "projected_points": 10.05,
+          "provider_ppr_points": 10.05,
           "projection_sources": [
             "sleeper"
           ],
@@ -16039,7 +16039,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 124.81,
+      "weekly_projected_points_sum": 124.84,
       "week_projection_count": 12,
       "season_projection_rank": 74
     },
@@ -16473,8 +16473,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 13.19,
-          "provider_ppr_points": 13.19,
+          "projected_points": 13.29,
+          "provider_ppr_points": 13.28,
           "projection_sources": [
             "sleeper"
           ],
@@ -16535,7 +16535,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 214.77,
+      "weekly_projected_points_sum": 214.87,
       "week_projection_count": 17,
       "season_projection_rank": 76
     },
@@ -16878,8 +16878,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 8.14,
-          "provider_ppr_points": 8.17,
+          "projected_points": 8.18,
+          "provider_ppr_points": 8.24,
           "projection_sources": [
             "sleeper"
           ],
@@ -16940,7 +16940,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 186.01,
+      "weekly_projected_points_sum": 186.05,
       "week_projection_count": 15,
       "season_projection_rank": 78
     },
@@ -17649,8 +17649,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 12.15,
-          "provider_ppr_points": 12.16,
+          "projected_points": 12.19,
+          "provider_ppr_points": 12.23,
           "projection_sources": [
             "sleeper"
           ],
@@ -17711,7 +17711,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 208.61,
+      "weekly_projected_points_sum": 208.65,
       "week_projection_count": 17,
       "season_projection_rank": 82
     },
@@ -17884,8 +17884,8 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 11.22,
-          "provider_ppr_points": 11.26,
+          "projected_points": 11.31,
+          "provider_ppr_points": 11.32,
           "projection_sources": [
             "sleeper"
           ],
@@ -17946,7 +17946,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 181.49,
+      "weekly_projected_points_sum": 181.58,
       "week_projection_count": 16,
       "season_projection_rank": 83
     },
@@ -18132,8 +18132,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 2.85,
-          "provider_ppr_points": 2.84,
+          "projected_points": 2.83,
+          "provider_ppr_points": 2.82,
           "projection_sources": [
             "sleeper"
           ],
@@ -18194,7 +18194,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 98.93,
+      "weekly_projected_points_sum": 98.91,
       "week_projection_count": 17,
       "season_projection_rank": 84
     },
@@ -18733,8 +18733,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 8.82,
-          "provider_ppr_points": 8.81,
+          "projected_points": 8.78,
+          "provider_ppr_points": 8.76,
           "projection_sources": [
             "sleeper"
           ],
@@ -18795,7 +18795,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 179.32,
+      "weekly_projected_points_sum": 179.28,
       "week_projection_count": 17,
       "season_projection_rank": 87
     },
@@ -18981,8 +18981,8 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 10.31,
-          "provider_ppr_points": 10.29,
+          "projected_points": 10.23,
+          "provider_ppr_points": 10.19,
           "projection_sources": [
             "sleeper"
           ],
@@ -19043,7 +19043,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 184.24,
+      "weekly_projected_points_sum": 184.16,
       "week_projection_count": 17,
       "season_projection_rank": 88
     },
@@ -19204,7 +19204,7 @@
           "opponent": "GB",
           "game_date": "2026-12-13",
           "projected_points": 12.38,
-          "provider_ppr_points": 12.37,
+          "provider_ppr_points": 12.38,
           "projection_sources": [
             "sleeper"
           ],
@@ -19857,8 +19857,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 10.75,
-          "provider_ppr_points": 10.77,
+          "projected_points": 10.78,
+          "provider_ppr_points": 10.78,
           "projection_sources": [
             "sleeper"
           ],
@@ -19919,7 +19919,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 199.68,
+      "weekly_projected_points_sum": 199.71,
       "week_projection_count": 15,
       "season_projection_rank": 93
     },
@@ -20106,7 +20106,7 @@
           "opponent": "BUF",
           "game_date": "2026-12-13",
           "projected_points": 10.41,
-          "provider_ppr_points": 10.41,
+          "provider_ppr_points": 10.42,
           "projection_sources": [
             "sleeper"
           ],
@@ -20349,7 +20349,7 @@
           "opponent": "NYJ",
           "game_date": "2026-12-13",
           "projected_points": 5.06,
-          "provider_ppr_points": 5.07,
+          "provider_ppr_points": 5.08,
           "projection_sources": [
             "sleeper"
           ],
@@ -20857,8 +20857,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 9.67,
-          "provider_ppr_points": 9.69,
+          "projected_points": 9.61,
+          "provider_ppr_points": 9.63,
           "projection_sources": [
             "sleeper"
           ],
@@ -20919,7 +20919,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 181.01,
+      "weekly_projected_points_sum": 180.95,
       "week_projection_count": 18,
       "season_projection_rank": 97
     },
@@ -21053,8 +21053,8 @@
           "week": 14,
           "opponent": "NE",
           "game_date": "2026-12-10",
-          "projected_points": 9.63,
-          "provider_ppr_points": 9.68,
+          "projected_points": 9.98,
+          "provider_ppr_points": 9.93,
           "projection_sources": [
             "sleeper"
           ],
@@ -21115,7 +21115,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 130.21,
+      "weekly_projected_points_sum": 130.56,
       "week_projection_count": 13,
       "season_projection_rank": 98
     },
@@ -21301,8 +21301,8 @@
           "week": 14,
           "opponent": "CLE",
           "game_date": "2026-12-13",
-          "projected_points": 7.77,
-          "provider_ppr_points": 7.75,
+          "projected_points": 7.72,
+          "provider_ppr_points": 7.68,
           "projection_sources": [
             "sleeper"
           ],
@@ -21363,7 +21363,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 150.17,
+      "weekly_projected_points_sum": 150.12,
       "week_projection_count": 17,
       "season_projection_rank": 99
     },
@@ -21549,8 +21549,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 12.82,
-          "provider_ppr_points": 12.82,
+          "projected_points": 12.75,
+          "provider_ppr_points": 12.74,
           "projection_sources": [
             "sleeper"
           ],
@@ -21611,7 +21611,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 206.72,
+      "weekly_projected_points_sum": 206.65,
       "week_projection_count": 17,
       "season_projection_rank": 100
     },
@@ -21863,8 +21863,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 6.48,
-          "provider_ppr_points": 6.46,
+          "projected_points": 6.45,
+          "provider_ppr_points": 6.42,
           "projection_sources": [
             "sleeper"
           ],
@@ -21925,7 +21925,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 74.87,
+      "weekly_projected_points_sum": 74.84,
       "week_projection_count": 10,
       "season_projection_rank": 102
     },
@@ -22112,7 +22112,7 @@
           "opponent": "GB",
           "game_date": "2026-12-13",
           "projected_points": 9.08,
-          "provider_ppr_points": 9.09,
+          "provider_ppr_points": 9.1,
           "projection_sources": [
             "sleeper"
           ],
@@ -22503,8 +22503,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 11.13,
-          "provider_ppr_points": 11.11,
+          "projected_points": 11.17,
+          "provider_ppr_points": 11.16,
           "projection_sources": [
             "sleeper"
           ],
@@ -22565,7 +22565,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 246.79,
+      "weekly_projected_points_sum": 246.83,
       "week_projection_count": 17,
       "season_projection_rank": 105
     },
@@ -23118,7 +23118,7 @@
           "opponent": "LAR",
           "game_date": "2026-12-13",
           "projected_points": 13.55,
-          "provider_ppr_points": 13.56,
+          "provider_ppr_points": 13.57,
           "projection_sources": [
             "sleeper"
           ],
@@ -23365,8 +23365,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 8.11,
-          "provider_ppr_points": 8.12,
+          "projected_points": 8.06,
+          "provider_ppr_points": 8.06,
           "projection_sources": [
             "sleeper"
           ],
@@ -23427,7 +23427,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 158.49,
+      "weekly_projected_points_sum": 158.44,
       "week_projection_count": 17,
       "season_projection_rank": 109
     },
@@ -23614,7 +23614,7 @@
           "opponent": "MIN",
           "game_date": "2026-12-10",
           "projected_points": 15.3,
-          "provider_ppr_points": 15.26,
+          "provider_ppr_points": 15.28,
           "projection_sources": [
             "sleeper"
           ],
@@ -24358,8 +24358,8 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 12.81,
-          "provider_ppr_points": 12.81,
+          "projected_points": 12.71,
+          "provider_ppr_points": 12.71,
           "projection_sources": [
             "sleeper"
           ],
@@ -24420,7 +24420,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 210.69,
+      "weekly_projected_points_sum": 210.59,
       "week_projection_count": 16,
       "season_projection_rank": 114
     },
@@ -25319,8 +25319,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 6.49,
-          "provider_ppr_points": 6.48,
+          "projected_points": 6.46,
+          "provider_ppr_points": 6.44,
           "projection_sources": [
             "sleeper"
           ],
@@ -25381,7 +25381,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 138.35,
+      "weekly_projected_points_sum": 138.32,
       "week_projection_count": 17,
       "season_projection_rank": 118
     },
@@ -25502,8 +25502,8 @@
           "week": 14,
           "opponent": "MIN",
           "game_date": "2026-12-10",
-          "projected_points": 6.18,
-          "provider_ppr_points": 6.17,
+          "projected_points": 6.19,
+          "provider_ppr_points": 6.18,
           "projection_sources": [
             "sleeper"
           ],
@@ -25564,7 +25564,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 101.17,
+      "weekly_projected_points_sum": 101.18,
       "week_projection_count": 12,
       "season_projection_rank": 119
     },
@@ -25711,8 +25711,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 7.89,
-          "provider_ppr_points": 7.89,
+          "projected_points": 7.91,
+          "provider_ppr_points": 7.91,
           "projection_sources": [
             "sleeper"
           ],
@@ -25773,7 +25773,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 126.65,
+      "weekly_projected_points_sum": 126.67,
       "week_projection_count": 14,
       "season_projection_rank": 120
     },
@@ -25933,8 +25933,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 9.01,
-          "provider_ppr_points": 9,
+          "projected_points": 8.95,
+          "provider_ppr_points": 8.93,
           "projection_sources": [
             "sleeper"
           ],
@@ -25995,7 +25995,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 143.33,
+      "weekly_projected_points_sum": 143.27,
       "week_projection_count": 15,
       "season_projection_rank": 121
     },
@@ -27077,8 +27077,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 12.1,
-          "provider_ppr_points": 12.11,
+          "projected_points": 11.89,
+          "provider_ppr_points": 11.92,
           "projection_sources": [
             "sleeper"
           ],
@@ -27139,7 +27139,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 217.44,
+      "weekly_projected_points_sum": 217.23,
       "week_projection_count": 17,
       "season_projection_rank": 126
     },
@@ -27560,8 +27560,8 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 10.96,
-          "provider_ppr_points": 10.98,
+          "projected_points": 10.87,
+          "provider_ppr_points": 10.89,
           "projection_sources": [
             "sleeper"
           ],
@@ -27622,7 +27622,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 177.01,
+      "weekly_projected_points_sum": 176.92,
       "week_projection_count": 17,
       "season_projection_rank": 128
     },
@@ -27991,8 +27991,8 @@
           "week": 14,
           "opponent": "NE",
           "game_date": "2026-12-10",
-          "projected_points": 11.55,
-          "provider_ppr_points": 11.56,
+          "projected_points": 11.88,
+          "provider_ppr_points": 11.88,
           "projection_sources": [
             "sleeper"
           ],
@@ -28053,7 +28053,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 168.9,
+      "weekly_projected_points_sum": 169.23,
       "week_projection_count": 16,
       "season_projection_rank": 130
     },
@@ -28123,7 +28123,7 @@
           "opponent": "NO",
           "game_date": "2026-12-13",
           "projected_points": 6.1,
-          "provider_ppr_points": 6.1,
+          "provider_ppr_points": 6.12,
           "projection_sources": [
             "sleeper"
           ],
@@ -28305,8 +28305,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 10.42,
-          "provider_ppr_points": 10.41,
+          "projected_points": 11.26,
+          "provider_ppr_points": 11.3,
           "projection_sources": [
             "sleeper"
           ],
@@ -28367,7 +28367,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 91.07,
+      "weekly_projected_points_sum": 91.91,
       "week_projection_count": 12,
       "season_projection_rank": 132
     },
@@ -28502,7 +28502,7 @@
           "opponent": "NE",
           "game_date": "2026-12-10",
           "projected_points": 9.79,
-          "provider_ppr_points": 9.78,
+          "provider_ppr_points": 9.76,
           "projection_sources": [
             "sleeper"
           ],
@@ -28749,8 +28749,8 @@
           "week": 14,
           "opponent": "MIN",
           "game_date": "2026-12-10",
-          "projected_points": 7.79,
-          "provider_ppr_points": 7.77,
+          "projected_points": 8.89,
+          "provider_ppr_points": 8.9,
           "projection_sources": [
             "sleeper"
           ],
@@ -28811,7 +28811,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 156.68,
+      "weekly_projected_points_sum": 157.78,
       "week_projection_count": 17,
       "season_projection_rank": 134
     },
@@ -29611,8 +29611,8 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 19.3,
-          "provider_ppr_points": 19.29,
+          "projected_points": 19.4,
+          "provider_ppr_points": 19.38,
           "projection_sources": [
             "sleeper"
           ],
@@ -29673,7 +29673,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 276.6,
+      "weekly_projected_points_sum": 276.7,
       "week_projection_count": 17,
       "season_projection_rank": 138
     },
@@ -30017,7 +30017,7 @@
           "opponent": "NYJ",
           "game_date": "2026-12-13",
           "projected_points": 8.89,
-          "provider_ppr_points": 8.86,
+          "provider_ppr_points": 8.88,
           "projection_sources": [
             "sleeper"
           ],
@@ -30473,8 +30473,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 6.95,
-          "provider_ppr_points": 6.93,
+          "projected_points": 6.87,
+          "provider_ppr_points": 6.85,
           "projection_sources": [
             "sleeper"
           ],
@@ -30535,7 +30535,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 134.41,
+      "weekly_projected_points_sum": 134.33,
       "week_projection_count": 17,
       "season_projection_rank": 142
     },
@@ -30946,8 +30946,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 6.58,
-          "provider_ppr_points": 6.55,
+          "projected_points": 6.47,
+          "provider_ppr_points": 6.49,
           "projection_sources": [
             "sleeper"
           ],
@@ -31008,7 +31008,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 146.53,
+      "weekly_projected_points_sum": 146.42,
       "week_projection_count": 16,
       "season_projection_rank": 144
     },
@@ -31307,8 +31307,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 5.25,
-          "provider_ppr_points": 5.28,
+          "projected_points": 5.19,
+          "provider_ppr_points": 5.21,
           "projection_sources": [
             "sleeper"
           ],
@@ -31369,7 +31369,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 96.56,
+      "weekly_projected_points_sum": 96.5,
       "week_projection_count": 15,
       "season_projection_rank": 146
     },
@@ -31556,7 +31556,7 @@
           "opponent": "NE",
           "game_date": "2026-12-10",
           "projected_points": 10.67,
-          "provider_ppr_points": 10.64,
+          "provider_ppr_points": 10.62,
           "projection_sources": [
             "sleeper"
           ],
@@ -32234,8 +32234,8 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 9.95,
-          "provider_ppr_points": 9.92,
+          "projected_points": 9.87,
+          "provider_ppr_points": 9.83,
           "projection_sources": [
             "sleeper"
           ],
@@ -32296,7 +32296,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 163.38,
+      "weekly_projected_points_sum": 163.3,
       "week_projection_count": 16,
       "season_projection_rank": 150
     },
@@ -32482,8 +32482,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 5.98,
-          "provider_ppr_points": 5.99,
+          "projected_points": 6.04,
+          "provider_ppr_points": 6.02,
           "projection_sources": [
             "sleeper"
           ],
@@ -32544,7 +32544,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 119.24,
+      "weekly_projected_points_sum": 119.3,
       "week_projection_count": 17,
       "season_projection_rank": 151
     },
@@ -33457,8 +33457,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 7.69,
-          "provider_ppr_points": 7.69,
+          "projected_points": 7.66,
+          "provider_ppr_points": 7.65,
           "projection_sources": [
             "sleeper"
           ],
@@ -33519,7 +33519,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 138.91,
+      "weekly_projected_points_sum": 138.88,
       "week_projection_count": 17,
       "season_projection_rank": 156
     },
@@ -33963,7 +33963,7 @@
         "roster_id": 9,
         "owner_id": "859906411432366080",
         "team_name": "The Crusty CreamPies",
-        "roster_status": "reserve"
+        "roster_status": "active_roster"
       },
       "full_season_projected_points": 127.4,
       "full_season_provider_ppr_points": 127.4,
@@ -34897,8 +34897,8 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 8.14,
-          "provider_ppr_points": 8.17,
+          "projected_points": 8.09,
+          "provider_ppr_points": 8.1,
           "projection_sources": [
             "sleeper"
           ],
@@ -34959,7 +34959,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 138.48,
+      "weekly_projected_points_sum": 138.43,
       "week_projection_count": 17,
       "season_projection_rank": 163
     },
@@ -35626,8 +35626,8 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 3.7,
-          "provider_ppr_points": 3.73,
+          "projected_points": 3.67,
+          "provider_ppr_points": 3.69,
           "projection_sources": [
             "sleeper"
           ],
@@ -35688,7 +35688,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 77.25,
+      "weekly_projected_points_sum": 77.22,
       "week_projection_count": 17,
       "season_projection_rank": 166
     },
@@ -36191,8 +36191,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 5.58,
-          "provider_ppr_points": 5.56,
+          "projected_points": 5.6,
+          "provider_ppr_points": 5.58,
           "projection_sources": [
             "sleeper"
           ],
@@ -36253,7 +36253,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 59.26,
+      "weekly_projected_points_sum": 59.28,
       "week_projection_count": 12,
       "season_projection_rank": 169
     },
@@ -36348,8 +36348,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 6.96,
-          "provider_ppr_points": 6.96,
+          "projected_points": 6.91,
+          "provider_ppr_points": 6.9,
           "projection_sources": [
             "sleeper"
           ],
@@ -36410,7 +36410,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 86.81,
+      "weekly_projected_points_sum": 86.76,
       "week_projection_count": 10,
       "season_projection_rank": 170
     },
@@ -36591,8 +36591,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 5.74,
-          "provider_ppr_points": 5.73,
+          "projected_points": 5.1,
+          "provider_ppr_points": 5.12,
           "projection_sources": [
             "sleeper"
           ],
@@ -36653,7 +36653,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 117.05,
+      "weekly_projected_points_sum": 116.41,
       "week_projection_count": 17,
       "season_projection_rank": 171
     },
@@ -36839,8 +36839,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 7.55,
-          "provider_ppr_points": 7.59,
+          "projected_points": 7.5,
+          "provider_ppr_points": 7.53,
           "projection_sources": [
             "sleeper"
           ],
@@ -36901,7 +36901,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 151.01,
+      "weekly_projected_points_sum": 150.96,
       "week_projection_count": 17,
       "season_projection_rank": 172
     },
@@ -37087,8 +37087,8 @@
           "week": 14,
           "opponent": "LAR",
           "game_date": "2026-12-13",
-          "projected_points": 7.83,
-          "provider_ppr_points": 7.8,
+          "projected_points": 6.79,
+          "provider_ppr_points": 6.76,
           "projection_sources": [
             "sleeper"
           ],
@@ -37149,7 +37149,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 135.76,
+      "weekly_projected_points_sum": 134.72,
       "week_projection_count": 17,
       "season_projection_rank": 173
     },
@@ -37448,8 +37448,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 6.79,
-          "provider_ppr_points": 6.77,
+          "projected_points": 6.63,
+          "provider_ppr_points": 6.67,
           "projection_sources": [
             "sleeper"
           ],
@@ -37510,7 +37510,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 115.45,
+      "weekly_projected_points_sum": 115.29,
       "week_projection_count": 17,
       "season_projection_rank": 175
     },
@@ -37892,8 +37892,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 7.62,
-          "provider_ppr_points": 7.63,
+          "projected_points": 7.59,
+          "provider_ppr_points": 7.59,
           "projection_sources": [
             "sleeper"
           ],
@@ -37954,7 +37954,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 138.08,
+      "weekly_projected_points_sum": 138.05,
       "week_projection_count": 17,
       "season_projection_rank": 177
     },
@@ -38854,8 +38854,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 7.42,
-          "provider_ppr_points": 7.4,
+          "projected_points": 7.37,
+          "provider_ppr_points": 7.36,
           "projection_sources": [
             "sleeper"
           ],
@@ -38916,7 +38916,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 126.62,
+      "weekly_projected_points_sum": 126.57,
       "week_projection_count": 17,
       "season_projection_rank": 182
     },
@@ -39664,8 +39664,8 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 13.33,
-          "provider_ppr_points": 13.29,
+          "projected_points": 13.22,
+          "provider_ppr_points": 13.21,
           "projection_sources": [
             "sleeper"
           ],
@@ -39726,7 +39726,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 101.04,
+      "weekly_projected_points_sum": 100.93,
       "week_projection_count": 7,
       "season_projection_rank": 186
     },
@@ -40147,8 +40147,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 3.04,
-          "provider_ppr_points": 3.06,
+          "projected_points": 3.02,
+          "provider_ppr_points": 3.04,
           "projection_sources": [
             "sleeper"
           ],
@@ -40209,7 +40209,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 50.68,
+      "weekly_projected_points_sum": 50.66,
       "week_projection_count": 17,
       "season_projection_rank": 188
     },
@@ -40560,8 +40560,8 @@
           "week": 14,
           "opponent": "NYJ",
           "game_date": "2026-12-13",
-          "projected_points": 9.82,
-          "provider_ppr_points": 9.85,
+          "projected_points": 9.88,
+          "provider_ppr_points": 9.87,
           "projection_sources": [
             "sleeper"
           ],
@@ -40622,7 +40622,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 107.14,
+      "weekly_projected_points_sum": 107.2,
       "week_projection_count": 13,
       "season_projection_rank": 190
     },
@@ -40769,8 +40769,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 8.96,
-          "provider_ppr_points": 8.95,
+          "projected_points": 7.98,
+          "provider_ppr_points": 8.01,
           "projection_sources": [
             "sleeper"
           ],
@@ -40831,7 +40831,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 128.74,
+      "weekly_projected_points_sum": 127.76,
       "week_projection_count": 14,
       "season_projection_rank": 191
     },
@@ -41017,8 +41017,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 2.29,
-          "provider_ppr_points": 2.31,
+          "projected_points": 2.27,
+          "provider_ppr_points": 2.29,
           "projection_sources": [
             "sleeper"
           ],
@@ -41079,7 +41079,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 35.64,
+      "weekly_projected_points_sum": 35.62,
       "week_projection_count": 17,
       "season_projection_rank": 192
     },
@@ -41517,8 +41517,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 2.22,
-          "provider_ppr_points": 2.23,
+          "projected_points": 2.19,
+          "provider_ppr_points": 2.19,
           "projection_sources": [
             "sleeper"
           ],
@@ -41579,7 +41579,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 54.02,
+      "weekly_projected_points_sum": 53.99,
       "week_projection_count": 16,
       "season_projection_rank": 196
     },
@@ -41656,8 +41656,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 5.82,
-          "provider_ppr_points": 5.88,
+          "projected_points": 5.8,
+          "provider_ppr_points": 5.85,
           "projection_sources": [
             "sleeper"
           ],
@@ -41718,7 +41718,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 49.62,
+      "weekly_projected_points_sum": 49.6,
       "week_projection_count": 9,
       "season_projection_rank": 197
     },
@@ -42009,7 +42009,7 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 8.38,
+          "projected_points": 8.37,
           "provider_ppr_points": 8.35,
           "projection_sources": [
             "sleeper"
@@ -42071,7 +42071,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 94.82,
+      "weekly_projected_points_sum": 94.81,
       "week_projection_count": 12,
       "season_projection_rank": 199
     },
@@ -42252,8 +42252,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 4.21,
-          "provider_ppr_points": 4.23,
+          "projected_points": 4.23,
+          "provider_ppr_points": 4.26,
           "projection_sources": [
             "sleeper"
           ],
@@ -42314,7 +42314,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 72.94,
+      "weekly_projected_points_sum": 72.96,
       "week_projection_count": 17,
       "season_projection_rank": 200
     },
@@ -42500,8 +42500,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 5.7,
-          "provider_ppr_points": 5.7,
+          "projected_points": 5.56,
+          "provider_ppr_points": 5.61,
           "projection_sources": [
             "sleeper"
           ],
@@ -42562,7 +42562,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 117.6,
+      "weekly_projected_points_sum": 117.46,
       "week_projection_count": 17,
       "season_projection_rank": 201
     },
@@ -43091,8 +43091,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 5.18,
-          "provider_ppr_points": 5.21,
+          "projected_points": 5.16,
+          "provider_ppr_points": 5.18,
           "projection_sources": [
             "sleeper"
           ],
@@ -43153,7 +43153,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 91.93,
+      "weekly_projected_points_sum": 91.91,
       "week_projection_count": 17,
       "season_projection_rank": 204
     },
@@ -43982,8 +43982,8 @@
           "week": 14,
           "opponent": "MIN",
           "game_date": "2026-12-10",
-          "projected_points": 7.85,
-          "provider_ppr_points": 7.82,
+          "projected_points": 7.86,
+          "provider_ppr_points": 7.83,
           "projection_sources": [
             "sleeper"
           ],
@@ -44044,7 +44044,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 131.74,
+      "weekly_projected_points_sum": 131.75,
       "week_projection_count": 17,
       "season_projection_rank": 208
     },
@@ -44304,8 +44304,8 @@
           "week": 14,
           "opponent": "CLE",
           "game_date": "2026-12-13",
-          "projected_points": 2.43,
-          "provider_ppr_points": 2.47,
+          "projected_points": 2.41,
+          "provider_ppr_points": 2.45,
           "projection_sources": [
             "sleeper"
           ],
@@ -44366,7 +44366,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 45.96,
+      "weekly_projected_points_sum": 45.94,
       "week_projection_count": 14,
       "season_projection_rank": 210
     },
@@ -45282,8 +45282,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 1.11,
-          "provider_ppr_points": 1.14,
+          "projected_points": 1.1,
+          "provider_ppr_points": 1.12,
           "projection_sources": [
             "sleeper"
           ],
@@ -45344,7 +45344,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 33.21,
+      "weekly_projected_points_sum": 33.2,
       "week_projection_count": 13,
       "season_projection_rank": 215
     },
@@ -45994,7 +45994,7 @@
           "opponent": "CLE",
           "game_date": "2026-12-13",
           "projected_points": 1.67,
-          "provider_ppr_points": 1.62,
+          "provider_ppr_points": 1.61,
           "projection_sources": [
             "sleeper"
           ],
@@ -46445,8 +46445,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 1.11,
-          "provider_ppr_points": 1.1,
+          "projected_points": 1.09,
+          "provider_ppr_points": 1.08,
           "projection_sources": [
             "sleeper"
           ],
@@ -46507,7 +46507,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 55.53,
+      "weekly_projected_points_sum": 55.51,
       "week_projection_count": 17,
       "season_projection_rank": 221
     },
@@ -47353,8 +47353,8 @@
           "week": 14,
           "opponent": "CLE",
           "game_date": "2026-12-13",
-          "projected_points": 6.36,
-          "provider_ppr_points": 6.36,
+          "projected_points": 6.31,
+          "provider_ppr_points": 6.3,
           "projection_sources": [
             "sleeper"
           ],
@@ -47415,7 +47415,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 87.62,
+      "weekly_projected_points_sum": 87.57,
       "week_projection_count": 15,
       "season_projection_rank": 226
     },
@@ -47631,8 +47631,8 @@
           "week": 14,
           "opponent": "NYJ",
           "game_date": "2026-12-13",
-          "projected_points": 5.17,
-          "provider_ppr_points": 5.19,
+          "projected_points": 5.23,
+          "provider_ppr_points": 5.2,
           "projection_sources": [
             "sleeper"
           ],
@@ -47693,7 +47693,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 89.8,
+      "weekly_projected_points_sum": 89.86,
       "week_projection_count": 17,
       "season_projection_rank": 228
     },
@@ -48358,8 +48358,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 8.03,
-          "provider_ppr_points": 8.04,
+          "projected_points": 8.04,
+          "provider_ppr_points": 8.06,
           "projection_sources": [
             "sleeper"
           ],
@@ -48420,7 +48420,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 131.35,
+      "weekly_projected_points_sum": 131.36,
       "week_projection_count": 17,
       "season_projection_rank": 232
     },
@@ -48928,8 +48928,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 5.15,
-          "provider_ppr_points": 5.13,
+          "projected_points": 4.57,
+          "provider_ppr_points": 4.59,
           "projection_sources": [
             "sleeper"
           ],
@@ -48990,7 +48990,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 93.08,
+      "weekly_projected_points_sum": 92.5,
       "week_projection_count": 16,
       "season_projection_rank": 235
     },
@@ -49085,8 +49085,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 15.53,
-          "provider_ppr_points": 15.48,
+          "projected_points": 15.61,
+          "provider_ppr_points": 15.61,
           "projection_sources": [
             "sleeper"
           ],
@@ -49147,7 +49147,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 125.18,
+      "weekly_projected_points_sum": 125.26,
       "week_projection_count": 10,
       "season_projection_rank": 236
     },
@@ -49329,7 +49329,7 @@
           "opponent": "NYJ",
           "game_date": "2026-12-13",
           "projected_points": 2.21,
-          "provider_ppr_points": 2.2,
+          "provider_ppr_points": 2.21,
           "projection_sources": [
             "sleeper"
           ],
@@ -49716,7 +49716,7 @@
           "opponent": "CIN",
           "game_date": "2026-12-13",
           "projected_points": 7.4,
-          "provider_ppr_points": 7.38,
+          "provider_ppr_points": 7.37,
           "projection_sources": [
             "sleeper"
           ],
@@ -50298,8 +50298,8 @@
           "week": 14,
           "opponent": "NYJ",
           "game_date": "2026-12-13",
-          "projected_points": 13.7,
-          "provider_ppr_points": 13.74,
+          "projected_points": 13.76,
+          "provider_ppr_points": 13.77,
           "projection_sources": [
             "sleeper"
           ],
@@ -50360,7 +50360,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 166.54,
+      "weekly_projected_points_sum": 166.6,
       "week_projection_count": 13,
       "season_projection_rank": 242
     },
@@ -51277,7 +51277,7 @@
           "opponent": "ATL",
           "game_date": "2026-12-13",
           "projected_points": 1.03,
-          "provider_ppr_points": 0.99,
+          "provider_ppr_points": 0.98,
           "projection_sources": [
             "sleeper"
           ],
@@ -51580,8 +51580,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 1,
-          "provider_ppr_points": 1,
+          "projected_points": 0.91,
+          "provider_ppr_points": 0.89,
           "projection_sources": [
             "sleeper"
           ],
@@ -51642,7 +51642,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 28.05,
+      "weekly_projected_points_sum": 27.96,
       "week_projection_count": 17,
       "season_projection_rank": 249
     },
@@ -52584,8 +52584,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 4.76,
-          "provider_ppr_points": 4.76,
+          "projected_points": 4.68,
+          "provider_ppr_points": 4.72,
           "projection_sources": [
             "sleeper"
           ],
@@ -52646,7 +52646,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 78.16,
+      "weekly_projected_points_sum": 78.08,
       "week_projection_count": 17,
       "season_projection_rank": 254
     },
@@ -52827,8 +52827,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 3.99,
-          "provider_ppr_points": 4.01,
+          "projected_points": 3.97,
+          "provider_ppr_points": 3.99,
           "projection_sources": [
             "sleeper"
           ],
@@ -52889,7 +52889,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 66.32,
+      "weekly_projected_points_sum": 66.3,
       "week_projection_count": 17,
       "season_projection_rank": 255
     },
@@ -53301,8 +53301,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 0.41,
-          "provider_ppr_points": 0.39,
+          "projected_points": 0.37,
+          "provider_ppr_points": 0.35,
           "projection_sources": [
             "sleeper"
           ],
@@ -53363,7 +53363,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 3.3,
+      "weekly_projected_points_sum": 3.26,
       "week_projection_count": 7,
       "season_projection_rank": 258
     },
@@ -53500,8 +53500,8 @@
           "week": 14,
           "opponent": "MIN",
           "game_date": "2026-12-10",
-          "projected_points": 8.61,
-          "provider_ppr_points": 8.62,
+          "projected_points": 9.09,
+          "provider_ppr_points": 9.13,
           "projection_sources": [
             "sleeper"
           ],
@@ -53562,7 +53562,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 100.95,
+      "weekly_projected_points_sum": 101.43,
       "week_projection_count": 12,
       "season_projection_rank": 260
     },
@@ -53747,7 +53747,7 @@
           "opponent": "MIN",
           "game_date": "2026-12-10",
           "projected_points": 4.77,
-          "provider_ppr_points": 4.77,
+          "provider_ppr_points": 4.78,
           "projection_sources": [
             "sleeper"
           ],
@@ -54010,8 +54010,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 4.36,
-          "provider_ppr_points": 4.35,
+          "projected_points": 3.96,
+          "provider_ppr_points": 4.01,
           "projection_sources": [
             "sleeper"
           ],
@@ -54072,7 +54072,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 43.88,
+      "weekly_projected_points_sum": 43.48,
       "week_projection_count": 17,
       "season_projection_rank": 263
     },
@@ -54575,8 +54575,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 5.7,
-          "provider_ppr_points": 5.75,
+          "projected_points": 5.79,
+          "provider_ppr_points": 5.8,
           "projection_sources": [
             "sleeper"
           ],
@@ -54637,7 +54637,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 94.44,
+      "weekly_projected_points_sum": 94.53,
       "week_projection_count": 15,
       "season_projection_rank": 266
     },
@@ -55593,8 +55593,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 2.7,
-          "provider_ppr_points": 2.74,
+          "projected_points": 2.71,
+          "provider_ppr_points": 2.76,
           "projection_sources": [
             "sleeper"
           ],
@@ -55655,7 +55655,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 8.75,
+      "weekly_projected_points_sum": 8.76,
       "week_projection_count": 5,
       "season_projection_rank": 272
     },
@@ -55784,8 +55784,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 1.45,
-          "provider_ppr_points": 1.46,
+          "projected_points": 1.44,
+          "provider_ppr_points": 1.45,
           "projection_sources": [
             "sleeper"
           ],
@@ -55846,7 +55846,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 14.13,
+      "weekly_projected_points_sum": 14.12,
       "week_projection_count": 13,
       "season_projection_rank": 273
     },
@@ -56741,8 +56741,8 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 2.1,
-          "provider_ppr_points": 2.09,
+          "projected_points": 2.08,
+          "provider_ppr_points": 2.07,
           "projection_sources": [
             "sleeper"
           ],
@@ -56803,7 +56803,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 35.17,
+      "weekly_projected_points_sum": 35.15,
       "week_projection_count": 16,
       "season_projection_rank": 278
     },
@@ -57390,8 +57390,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 0.65,
-          "provider_ppr_points": 0.68,
+          "projected_points": 0.74,
+          "provider_ppr_points": 0.76,
           "projection_sources": [
             "sleeper"
           ],
@@ -57452,7 +57452,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 31.06,
+      "weekly_projected_points_sum": 31.15,
       "week_projection_count": 15,
       "season_projection_rank": 283
     },
@@ -57607,8 +57607,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 3.24,
-          "provider_ppr_points": 3.22,
+          "projected_points": 3.33,
+          "provider_ppr_points": 3.31,
           "projection_sources": [
             "sleeper"
           ],
@@ -57669,7 +57669,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 50.58,
+      "weekly_projected_points_sum": 50.67,
       "week_projection_count": 15,
       "season_projection_rank": 284
     },
@@ -58728,8 +58728,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 1.65,
-          "provider_ppr_points": 1.67,
+          "projected_points": 1.64,
+          "provider_ppr_points": 1.66,
           "projection_sources": [
             "sleeper"
           ],
@@ -58790,7 +58790,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 29.79,
+      "weekly_projected_points_sum": 29.78,
       "week_projection_count": 16,
       "season_projection_rank": 291
     },
@@ -59154,8 +59154,8 @@
           "week": 14,
           "opponent": "NE",
           "game_date": "2026-12-10",
-          "projected_points": 17.52,
-          "provider_ppr_points": 17.52,
+          "projected_points": 17.44,
+          "provider_ppr_points": 17.46,
           "projection_sources": [
             "sleeper"
           ],
@@ -59216,7 +59216,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 301.48,
+      "weekly_projected_points_sum": 301.4,
       "week_projection_count": 18,
       "season_projection_rank": 293
     },
@@ -61173,8 +61173,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 3.27,
-          "provider_ppr_points": 3.29,
+          "projected_points": 3.25,
+          "provider_ppr_points": 3.26,
           "projection_sources": [
             "sleeper"
           ],
@@ -61235,7 +61235,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 71.45,
+      "weekly_projected_points_sum": 71.43,
       "week_projection_count": 16,
       "season_projection_rank": 304
     },
@@ -61599,7 +61599,7 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 0.46,
+          "projected_points": 0.45,
           "provider_ppr_points": 0.51,
           "projection_sources": [
             "sleeper"
@@ -61661,7 +61661,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 26.16,
+      "weekly_projected_points_sum": 26.15,
       "week_projection_count": 13,
       "season_projection_rank": 306
     },
@@ -61842,8 +61842,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 1.16,
-          "provider_ppr_points": 1.15,
+          "projected_points": 1.15,
+          "provider_ppr_points": 1.14,
           "projection_sources": [
             "sleeper"
           ],
@@ -61904,7 +61904,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 55.33,
+      "weekly_projected_points_sum": 55.32,
       "week_projection_count": 17,
       "season_projection_rank": 307
     },
@@ -62862,8 +62862,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 1.97,
-          "provider_ppr_points": 1.95,
+          "projected_points": 1.74,
+          "provider_ppr_points": 1.74,
           "projection_sources": [
             "sleeper"
           ],
@@ -62924,7 +62924,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 26.13,
+      "weekly_projected_points_sum": 25.9,
       "week_projection_count": 13,
       "season_projection_rank": 313
     },
@@ -63539,8 +63539,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 4.85,
-          "provider_ppr_points": 4.87,
+          "projected_points": 4.28,
+          "provider_ppr_points": 4.28,
           "projection_sources": [
             "sleeper"
           ],
@@ -63601,7 +63601,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 51.78,
+      "weekly_projected_points_sum": 51.21,
       "week_projection_count": 17,
       "season_projection_rank": 317
     },
@@ -63817,8 +63817,8 @@
           "week": 14,
           "opponent": "CLE",
           "game_date": "2026-12-13",
-          "projected_points": 2.73,
-          "provider_ppr_points": 2.69,
+          "projected_points": 2.69,
+          "provider_ppr_points": 2.66,
           "projection_sources": [
             "sleeper"
           ],
@@ -63879,7 +63879,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 55.58,
+      "weekly_projected_points_sum": 55.54,
       "week_projection_count": 17,
       "season_projection_rank": 319
     },
@@ -64730,7 +64730,7 @@
           "opponent": "PIT",
           "game_date": "2026-12-14",
           "projected_points": 1.04,
-          "provider_ppr_points": 1.07,
+          "provider_ppr_points": 1.06,
           "projection_sources": [
             "sleeper"
           ],
@@ -65124,8 +65124,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 3.88,
-          "provider_ppr_points": 3.91,
+          "projected_points": 3.44,
+          "provider_ppr_points": 3.48,
           "projection_sources": [
             "sleeper"
           ],
@@ -65186,7 +65186,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 63.32,
+      "weekly_projected_points_sum": 62.88,
       "week_projection_count": 17,
       "season_projection_rank": 325
     },
@@ -66711,8 +66711,8 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 5.44,
-          "provider_ppr_points": 5.44,
+          "projected_points": 5.4,
+          "provider_ppr_points": 5.39,
           "projection_sources": [
             "sleeper"
           ],
@@ -66773,7 +66773,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 79.05,
+      "weekly_projected_points_sum": 79.01,
       "week_projection_count": 17,
       "season_projection_rank": 333
     },
@@ -66954,8 +66954,8 @@
           "week": 14,
           "opponent": "KC",
           "game_date": "2026-12-13",
-          "projected_points": 3.95,
-          "provider_ppr_points": 3.98,
+          "projected_points": 3.93,
+          "provider_ppr_points": 3.95,
           "projection_sources": [
             "sleeper"
           ],
@@ -67016,7 +67016,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 59.5,
+      "weekly_projected_points_sum": 59.48,
       "week_projection_count": 17,
       "season_projection_rank": 334
     },
@@ -67967,19 +67967,6 @@
           "confidence_score": 35
         },
         {
-          "week": 14,
-          "opponent": "MIN",
-          "game_date": "2026-12-10",
-          "projected_points": 2.67,
-          "provider_ppr_points": 2.67,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
           "week": 15,
           "opponent": "KC",
           "game_date": "2026-12-21",
@@ -68032,8 +68019,8 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 60.62,
-      "week_projection_count": 17,
+      "weekly_projected_points_sum": 57.95,
+      "week_projection_count": 16,
       "season_projection_rank": 342
     },
     {
@@ -68399,8 +68386,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 2.43,
-          "provider_ppr_points": 2.42,
+          "projected_points": 2.44,
+          "provider_ppr_points": 2.44,
           "projection_sources": [
             "sleeper"
           ],
@@ -68461,7 +68448,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 72.99,
+      "weekly_projected_points_sum": 73,
       "week_projection_count": 13,
       "season_projection_rank": 345
     },
@@ -69999,8 +69986,8 @@
           "week": 14,
           "opponent": "NE",
           "game_date": "2026-12-10",
-          "projected_points": 3.91,
-          "provider_ppr_points": 3.92,
+          "projected_points": 4.45,
+          "provider_ppr_points": 4.49,
           "projection_sources": [
             "sleeper"
           ],
@@ -70061,7 +70048,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 66.5,
+      "weekly_projected_points_sum": 67.04,
       "week_projection_count": 17,
       "season_projection_rank": 358
     },
@@ -70159,10 +70146,23 @@
           "projection_source_count": 1,
           "source_spread_points": null,
           "confidence_score": 35
+        },
+        {
+          "week": 14,
+          "opponent": "LAR",
+          "game_date": "2026-12-13",
+          "projected_points": 0.53,
+          "provider_ppr_points": 0.52,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 23.08,
-      "week_projection_count": 6,
+      "weekly_projected_points_sum": 23.61,
+      "week_projection_count": 7,
       "season_projection_rank": 359
     },
     {
@@ -70494,7 +70494,7 @@
           "opponent": "NYJ",
           "game_date": "2026-12-13",
           "projected_points": 2.67,
-          "provider_ppr_points": 2.66,
+          "provider_ppr_points": 2.67,
           "projection_sources": [
             "sleeper"
           ],
@@ -70979,8 +70979,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 6.04,
-          "provider_ppr_points": 5.99,
+          "projected_points": 5.37,
+          "provider_ppr_points": 5.33,
           "projection_sources": [
             "sleeper"
           ],
@@ -71041,7 +71041,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 116.87,
+      "weekly_projected_points_sum": 116.2,
       "week_projection_count": 17,
       "season_projection_rank": 366
     },
@@ -71465,8 +71465,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 2.53,
-          "provider_ppr_points": 2.55,
+          "projected_points": 2.51,
+          "provider_ppr_points": 2.53,
           "projection_sources": [
             "sleeper"
           ],
@@ -71527,7 +71527,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 40.52,
+      "weekly_projected_points_sum": 40.5,
       "week_projection_count": 17,
       "season_projection_rank": 368
     },
@@ -71708,8 +71708,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 1.84,
-          "provider_ppr_points": 1.82,
+          "projected_points": 1.85,
+          "provider_ppr_points": 1.83,
           "projection_sources": [
             "sleeper"
           ],
@@ -71770,7 +71770,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 30.68,
+      "weekly_projected_points_sum": 30.69,
       "week_projection_count": 17,
       "season_projection_rank": 369
     },
@@ -72123,8 +72123,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 1.54,
-          "provider_ppr_points": 1.57,
+          "projected_points": 1.53,
+          "provider_ppr_points": 1.56,
           "projection_sources": [
             "sleeper"
           ],
@@ -72185,7 +72185,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 48.63,
+      "weekly_projected_points_sum": 48.62,
       "week_projection_count": 13,
       "season_projection_rank": 375
     },
@@ -72792,8 +72792,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 0.73,
-          "provider_ppr_points": 0.72,
+          "projected_points": 0.62,
+          "provider_ppr_points": 0.64,
           "projection_sources": [
             "sleeper"
           ],
@@ -72854,7 +72854,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 12.26,
+      "weekly_projected_points_sum": 12.15,
       "week_projection_count": 17,
       "season_projection_rank": 381
     },
@@ -74466,19 +74466,6 @@
           "confidence_score": 35
         },
         {
-          "week": 14,
-          "opponent": "NYJ",
-          "game_date": "2026-12-13",
-          "projected_points": 0.98,
-          "provider_ppr_points": 1,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
           "week": 15,
           "opponent": "LV",
           "game_date": "2026-12-20",
@@ -74531,8 +74518,8 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 10.29,
-      "week_projection_count": 9,
+      "weekly_projected_points_sum": 9.31,
+      "week_projection_count": 8,
       "season_projection_rank": 394
     },
     {
@@ -75125,8 +75112,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 8.78,
-          "provider_ppr_points": 8.81,
+          "projected_points": 9.44,
+          "provider_ppr_points": 9.42,
           "projection_sources": [
             "sleeper"
           ],
@@ -75187,7 +75174,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 178.89,
+      "weekly_projected_points_sum": 179.55,
       "week_projection_count": 17,
       "season_projection_rank": 397
     },
@@ -75497,8 +75484,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 9,
-          "provider_ppr_points": 9.03,
+          "projected_points": 9.02,
+          "provider_ppr_points": 9.07,
           "projection_sources": [
             "sleeper"
           ],
@@ -75559,7 +75546,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 71.15,
+      "weekly_projected_points_sum": 71.17,
       "week_projection_count": 10,
       "season_projection_rank": 399
     },
@@ -76173,8 +76160,8 @@
           "week": 14,
           "opponent": "CLE",
           "game_date": "2026-12-13",
-          "projected_points": 2.2,
-          "provider_ppr_points": 2.25,
+          "projected_points": 2.21,
+          "provider_ppr_points": 2.27,
           "projection_sources": [
             "sleeper"
           ],
@@ -76196,7 +76183,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 7.23,
+      "weekly_projected_points_sum": 7.24,
       "week_projection_count": 4,
       "season_projection_rank": 406
     },
@@ -76475,8 +76462,8 @@
           "week": 14,
           "opponent": "MIA",
           "game_date": "2026-12-13",
-          "projected_points": 2.97,
-          "provider_ppr_points": 2.95,
+          "projected_points": 3.07,
+          "provider_ppr_points": 3.1,
           "projection_sources": [
             "sleeper"
           ],
@@ -76537,7 +76524,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 16.88,
+      "weekly_projected_points_sum": 16.98,
       "week_projection_count": 8,
       "season_projection_rank": 408
     },
@@ -76625,8 +76612,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 0.9,
-          "provider_ppr_points": 0.89,
+          "projected_points": 0.82,
+          "provider_ppr_points": 0.79,
           "projection_sources": [
             "sleeper"
           ],
@@ -76687,7 +76674,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 16.74,
+      "weekly_projected_points_sum": 16.66,
       "week_projection_count": 10,
       "season_projection_rank": 409
     },
@@ -76868,8 +76855,8 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 5.23,
-          "provider_ppr_points": 5.23,
+          "projected_points": 5.19,
+          "provider_ppr_points": 5.18,
           "projection_sources": [
             "sleeper"
           ],
@@ -76930,7 +76917,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 51.67,
+      "weekly_projected_points_sum": 51.63,
       "week_projection_count": 17,
       "season_projection_rank": 410
     },
@@ -78380,8 +78367,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 12.47,
-          "provider_ppr_points": 12.45,
+          "projected_points": 12.34,
+          "provider_ppr_points": 12.34,
           "projection_sources": [
             "sleeper"
           ],
@@ -78442,7 +78429,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 170.69,
+      "weekly_projected_points_sum": 170.56,
       "week_projection_count": 12,
       "season_projection_rank": 421
     },
@@ -78649,7 +78636,7 @@
           "week": 14,
           "opponent": "NO",
           "game_date": "2026-12-13",
-          "projected_points": 0.31,
+          "projected_points": 0.32,
           "provider_ppr_points": 0.3,
           "projection_sources": [
             "sleeper"
@@ -78711,7 +78698,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 26,
+      "weekly_projected_points_sum": 26.01,
       "week_projection_count": 17,
       "season_projection_rank": 423
     },
@@ -79192,8 +79179,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 0.74,
-          "provider_ppr_points": 0.78,
+          "projected_points": 0.68,
+          "provider_ppr_points": 0.7,
           "projection_sources": [
             "sleeper"
           ],
@@ -79254,7 +79241,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 16.86,
+      "weekly_projected_points_sum": 16.8,
       "week_projection_count": 17,
       "season_projection_rank": 426
     },
@@ -79454,7 +79441,7 @@
           "opponent": "SEA",
           "game_date": "2026-12-13",
           "projected_points": 0.5,
-          "provider_ppr_points": 0.48,
+          "provider_ppr_points": 0.49,
           "projection_sources": [
             "sleeper"
           ],
@@ -79527,8 +79514,8 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 13.04,
-          "provider_ppr_points": 13.04,
+          "projected_points": 13,
+          "provider_ppr_points": 12.98,
           "projection_sources": [
             "sleeper"
           ],
@@ -79589,7 +79576,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 72.08,
+      "weekly_projected_points_sum": 72.04,
       "week_projection_count": 6,
       "season_projection_rank": 433
     },
@@ -80129,7 +80116,7 @@
           "opponent": "MIN",
           "game_date": "2026-12-10",
           "projected_points": 12.74,
-          "provider_ppr_points": 12.7,
+          "provider_ppr_points": 12.74,
           "projection_sources": [
             "sleeper"
           ],
@@ -80642,8 +80629,8 @@
           "week": 14,
           "opponent": "CIN",
           "game_date": "2026-12-13",
-          "projected_points": 0.81,
-          "provider_ppr_points": 0.83,
+          "projected_points": 0.8,
+          "provider_ppr_points": 0.82,
           "projection_sources": [
             "sleeper"
           ],
@@ -80704,7 +80691,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 12.02,
+      "weekly_projected_points_sum": 12.01,
       "week_projection_count": 17,
       "season_projection_rank": 451
     },
@@ -81211,8 +81198,8 @@
           "week": 14,
           "opponent": "CLE",
           "game_date": "2026-12-13",
-          "projected_points": 10.35,
-          "provider_ppr_points": 10.32,
+          "projected_points": 10.25,
+          "provider_ppr_points": 10.25,
           "projection_sources": [
             "sleeper"
           ],
@@ -81221,7 +81208,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 10.35,
+      "weekly_projected_points_sum": 10.25,
       "week_projection_count": 1,
       "season_projection_rank": 457
     },
@@ -81272,8 +81259,8 @@
           "week": 14,
           "opponent": "JAX",
           "game_date": "2026-12-14",
-          "projected_points": 11.89,
-          "provider_ppr_points": 11.88,
+          "projected_points": 11.82,
+          "provider_ppr_points": 11.84,
           "projection_sources": [
             "sleeper"
           ],
@@ -81334,7 +81321,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 86.5,
+      "weekly_projected_points_sum": 86.43,
       "week_projection_count": 7,
       "season_projection_rank": 458
     },
@@ -82392,7 +82379,7 @@
           "opponent": "KC",
           "game_date": "2026-12-13",
           "projected_points": 0.26,
-          "provider_ppr_points": 0.25,
+          "provider_ppr_points": 0.24,
           "projection_sources": [
             "sleeper"
           ],
@@ -82823,6 +82810,143 @@
       "season_projection_rank": 471
     },
     {
+      "player_id": "13603",
+      "name": "Gregory Desrosiers Jr.",
+      "position": "RB",
+      "team": "NYG",
+      "ownership": null,
+      "full_season_projected_points": null,
+      "full_season_provider_ppr_points": null,
+      "full_season_projection_sources": [],
+      "full_season_projection_source_count": 0,
+      "full_season_source_spread_points": null,
+      "full_season_confidence_score": null,
+      "projected_games": null,
+      "projected_points_per_game": null,
+      "weekly": [
+        {
+          "week": 9,
+          "opponent": "PHI",
+          "game_date": "2026-11-08",
+          "projected_points": 4.01,
+          "provider_ppr_points": 4.05,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 10,
+          "opponent": "WAS",
+          "game_date": "2026-11-12",
+          "projected_points": 0.37,
+          "provider_ppr_points": 0.37,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "game_date": "2026-11-29",
+          "projected_points": 0.91,
+          "provider_ppr_points": 0.88,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 13,
+          "opponent": "SF",
+          "game_date": "2026-12-06",
+          "projected_points": 4.27,
+          "provider_ppr_points": 4.22,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 14,
+          "opponent": "SEA",
+          "game_date": "2026-12-13",
+          "projected_points": 0.21,
+          "provider_ppr_points": 0.22,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 15,
+          "opponent": "CLE",
+          "game_date": "2026-12-20",
+          "projected_points": 0.01,
+          "provider_ppr_points": 0.01,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 16,
+          "opponent": "DET",
+          "game_date": "2026-12-28",
+          "projected_points": 0.01,
+          "provider_ppr_points": 0.01,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 17,
+          "opponent": "DAL",
+          "game_date": "2027-01-03",
+          "projected_points": 0.01,
+          "provider_ppr_points": 0.02,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 18,
+          "opponent": "PHI",
+          "game_date": "2027-01-10",
+          "projected_points": 0.01,
+          "provider_ppr_points": 0.01,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        }
+      ],
+      "weekly_projected_points_sum": 9.81,
+      "week_projection_count": 9,
+      "season_projection_rank": 472
+    },
+    {
       "player_id": "8204",
       "name": "Bo Melton",
       "position": "WR",
@@ -83063,7 +83187,7 @@
       ],
       "weekly_projected_points_sum": 13.78,
       "week_projection_count": 17,
-      "season_projection_rank": 472
+      "season_projection_rank": 473
     },
     {
       "player_id": "5985",
@@ -83306,143 +83430,6 @@
       ],
       "weekly_projected_points_sum": 46.83,
       "week_projection_count": 17,
-      "season_projection_rank": 473
-    },
-    {
-      "player_id": "13603",
-      "name": "Gregory Desrosiers Jr.",
-      "position": "RB",
-      "team": "NYG",
-      "ownership": null,
-      "full_season_projected_points": null,
-      "full_season_provider_ppr_points": null,
-      "full_season_projection_sources": [],
-      "full_season_projection_source_count": 0,
-      "full_season_source_spread_points": null,
-      "full_season_confidence_score": null,
-      "projected_games": null,
-      "projected_points_per_game": null,
-      "weekly": [
-        {
-          "week": 9,
-          "opponent": "PHI",
-          "game_date": "2026-11-08",
-          "projected_points": 4.01,
-          "provider_ppr_points": 4.05,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 10,
-          "opponent": "WAS",
-          "game_date": "2026-11-12",
-          "projected_points": 0.37,
-          "provider_ppr_points": 0.37,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 12,
-          "opponent": "IND",
-          "game_date": "2026-11-29",
-          "projected_points": 0.91,
-          "provider_ppr_points": 0.88,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 13,
-          "opponent": "SF",
-          "game_date": "2026-12-06",
-          "projected_points": 4.27,
-          "provider_ppr_points": 4.22,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 14,
-          "opponent": "SEA",
-          "game_date": "2026-12-13",
-          "projected_points": 0.2,
-          "provider_ppr_points": 0.21,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 15,
-          "opponent": "CLE",
-          "game_date": "2026-12-20",
-          "projected_points": 0.01,
-          "provider_ppr_points": 0.01,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 16,
-          "opponent": "DET",
-          "game_date": "2026-12-28",
-          "projected_points": 0.01,
-          "provider_ppr_points": 0.01,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 17,
-          "opponent": "DAL",
-          "game_date": "2027-01-03",
-          "projected_points": 0.01,
-          "provider_ppr_points": 0.02,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 18,
-          "opponent": "PHI",
-          "game_date": "2027-01-10",
-          "projected_points": 0.01,
-          "provider_ppr_points": 0.01,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        }
-      ],
-      "weekly_projected_points_sum": 9.8,
-      "week_projection_count": 9,
       "season_projection_rank": 474
     },
     {
@@ -83504,7 +83491,7 @@
           "opponent": "CLE",
           "game_date": "2026-12-13",
           "projected_points": 1.02,
-          "provider_ppr_points": 1,
+          "provider_ppr_points": 0.99,
           "projection_sources": [
             "sleeper"
           ],
@@ -85725,7 +85712,7 @@
           "opponent": "NYJ",
           "game_date": "2026-12-13",
           "projected_points": 2.48,
-          "provider_ppr_points": 2.46,
+          "provider_ppr_points": 2.47,
           "projection_sources": [
             "sleeper"
           ],
@@ -86319,7 +86306,7 @@
           "opponent": "CLE",
           "game_date": "2026-12-13",
           "projected_points": 0.6,
-          "provider_ppr_points": 0.62,
+          "provider_ppr_points": 0.61,
           "projection_sources": [
             "sleeper"
           ],
@@ -89344,8 +89331,8 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 0.8,
-          "provider_ppr_points": 0.8,
+          "projected_points": 0.79,
+          "provider_ppr_points": 0.79,
           "projection_sources": [
             "sleeper"
           ],
@@ -89406,133 +89393,9 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 6.59,
+      "weekly_projected_points_sum": 6.58,
       "week_projection_count": 7,
       "season_projection_rank": 527
-    },
-    {
-      "player_id": "6451",
-      "name": "Stephen Carlson",
-      "position": "TE",
-      "team": "CHI",
-      "ownership": null,
-      "full_season_projected_points": null,
-      "full_season_provider_ppr_points": null,
-      "full_season_projection_sources": [],
-      "full_season_projection_source_count": 0,
-      "full_season_source_spread_points": null,
-      "full_season_confidence_score": null,
-      "projected_games": null,
-      "projected_points_per_game": null,
-      "weekly": [
-        {
-          "week": 11,
-          "opponent": "NO",
-          "game_date": "2026-11-22",
-          "projected_points": 0.14,
-          "provider_ppr_points": 0.17,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 12,
-          "opponent": "DET",
-          "game_date": "2026-11-26",
-          "projected_points": 0.22,
-          "provider_ppr_points": 0.19,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 13,
-          "opponent": "JAX",
-          "game_date": "2026-12-06",
-          "projected_points": 2.59,
-          "provider_ppr_points": 2.57,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 14,
-          "opponent": "MIA",
-          "game_date": "2026-12-13",
-          "projected_points": 3.04,
-          "provider_ppr_points": 3.02,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 15,
-          "opponent": "BUF",
-          "game_date": "2026-12-19",
-          "projected_points": 0.11,
-          "provider_ppr_points": 0.14,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 16,
-          "opponent": "GB",
-          "game_date": "2026-12-25",
-          "projected_points": 0.12,
-          "provider_ppr_points": 0.15,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 17,
-          "opponent": "DET",
-          "game_date": "2027-01-03",
-          "projected_points": 0.19,
-          "provider_ppr_points": 0.17,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        },
-        {
-          "week": 18,
-          "opponent": "MIN",
-          "game_date": "2027-01-10",
-          "projected_points": 0.13,
-          "provider_ppr_points": 0.14,
-          "projection_sources": [
-            "sleeper"
-          ],
-          "projection_source_count": 1,
-          "source_spread_points": null,
-          "confidence_score": 35
-        }
-      ],
-      "weekly_projected_points_sum": 6.54,
-      "week_projection_count": 8,
-      "season_projection_rank": 528
     },
     {
       "player_id": "11034",
@@ -89632,7 +89495,7 @@
       ],
       "weekly_projected_points_sum": 9.41,
       "week_projection_count": 6,
-      "season_projection_rank": 529
+      "season_projection_rank": 528
     },
     {
       "player_id": "4171",
@@ -89653,7 +89516,7 @@
       "weekly": [],
       "weekly_projected_points_sum": 0,
       "week_projection_count": 0,
-      "season_projection_rank": 530
+      "season_projection_rank": 529
     },
     {
       "player_id": "8200",
@@ -89688,7 +89551,7 @@
       ],
       "weekly_projected_points_sum": 0.37,
       "week_projection_count": 1,
-      "season_projection_rank": 531
+      "season_projection_rank": 530
     },
     {
       "player_id": "6960",
@@ -89709,7 +89572,7 @@
       "weekly": [],
       "weekly_projected_points_sum": 0,
       "week_projection_count": 0,
-      "season_projection_rank": 532
+      "season_projection_rank": 531
     },
     {
       "player_id": "5185",
@@ -89730,7 +89593,7 @@
       "weekly": [],
       "weekly_projected_points_sum": 0,
       "week_projection_count": 0,
-      "season_projection_rank": 533
+      "season_projection_rank": 532
     },
     {
       "player_id": "12765",
@@ -89867,7 +89730,7 @@
       ],
       "weekly_projected_points_sum": 6.4,
       "week_projection_count": 9,
-      "season_projection_rank": 534
+      "season_projection_rank": 533
     },
     {
       "player_id": "8250",
@@ -90108,7 +89971,7 @@
       ],
       "weekly_projected_points_sum": 6.29,
       "week_projection_count": 17,
-      "season_projection_rank": 535
+      "season_projection_rank": 534
     },
     {
       "player_id": "11651",
@@ -90129,7 +89992,7 @@
       "weekly": [],
       "weekly_projected_points_sum": 0,
       "week_projection_count": 0,
-      "season_projection_rank": 536
+      "season_projection_rank": 535
     },
     {
       "player_id": "8223",
@@ -90179,7 +90042,7 @@
           "opponent": "NYG",
           "game_date": "2026-12-13",
           "projected_points": 2.28,
-          "provider_ppr_points": 2.28,
+          "provider_ppr_points": 2.29,
           "projection_sources": [
             "sleeper"
           ],
@@ -90242,6 +90105,130 @@
       ],
       "weekly_projected_points_sum": 14.63,
       "week_projection_count": 7,
+      "season_projection_rank": 536
+    },
+    {
+      "player_id": "6451",
+      "name": "Stephen Carlson",
+      "position": "TE",
+      "team": "CHI",
+      "ownership": null,
+      "full_season_projected_points": null,
+      "full_season_provider_ppr_points": null,
+      "full_season_projection_sources": [],
+      "full_season_projection_source_count": 0,
+      "full_season_source_spread_points": null,
+      "full_season_confidence_score": null,
+      "projected_games": null,
+      "projected_points_per_game": null,
+      "weekly": [
+        {
+          "week": 11,
+          "opponent": "NO",
+          "game_date": "2026-11-22",
+          "projected_points": 0.14,
+          "provider_ppr_points": 0.17,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "game_date": "2026-11-26",
+          "projected_points": 0.22,
+          "provider_ppr_points": 0.19,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 13,
+          "opponent": "JAX",
+          "game_date": "2026-12-06",
+          "projected_points": 2.59,
+          "provider_ppr_points": 2.57,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 14,
+          "opponent": "MIA",
+          "game_date": "2026-12-13",
+          "projected_points": 2.64,
+          "provider_ppr_points": 2.66,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 15,
+          "opponent": "BUF",
+          "game_date": "2026-12-19",
+          "projected_points": 0.11,
+          "provider_ppr_points": 0.14,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 16,
+          "opponent": "GB",
+          "game_date": "2026-12-25",
+          "projected_points": 0.12,
+          "provider_ppr_points": 0.15,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 17,
+          "opponent": "DET",
+          "game_date": "2027-01-03",
+          "projected_points": 0.19,
+          "provider_ppr_points": 0.17,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        },
+        {
+          "week": 18,
+          "opponent": "MIN",
+          "game_date": "2027-01-10",
+          "projected_points": 0.13,
+          "provider_ppr_points": 0.14,
+          "projection_sources": [
+            "sleeper"
+          ],
+          "projection_source_count": 1,
+          "source_spread_points": null,
+          "confidence_score": 35
+        }
+      ],
+      "weekly_projected_points_sum": 6.14,
+      "week_projection_count": 8,
       "season_projection_rank": 537
     },
     {
@@ -90838,8 +90825,8 @@
           "week": 14,
           "opponent": "NYG",
           "game_date": "2026-12-13",
-          "projected_points": 1.31,
-          "provider_ppr_points": 1.32,
+          "projected_points": 1.29,
+          "provider_ppr_points": 1.3,
           "projection_sources": [
             "sleeper"
           ],
@@ -90900,7 +90887,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 20.92,
+      "weekly_projected_points_sum": 20.9,
       "week_projection_count": 17,
       "season_projection_rank": 541
     },
@@ -92029,7 +92016,7 @@
           "week": 14,
           "opponent": "CAR",
           "game_date": "2026-12-13",
-          "projected_points": 1.02,
+          "projected_points": 1.01,
           "provider_ppr_points": 1,
           "projection_sources": [
             "sleeper"
@@ -92091,7 +92078,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 24.85,
+      "weekly_projected_points_sum": 24.84,
       "week_projection_count": 13,
       "season_projection_rank": 551
     },
@@ -92730,8 +92717,8 @@
           "week": 14,
           "opponent": "PIT",
           "game_date": "2026-12-14",
-          "projected_points": 3.71,
-          "provider_ppr_points": 3.76,
+          "projected_points": 3.7,
+          "provider_ppr_points": 3.75,
           "projection_sources": [
             "sleeper"
           ],
@@ -92792,7 +92779,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 30.63,
+      "weekly_projected_points_sum": 30.62,
       "week_projection_count": 17,
       "season_projection_rank": 559
     },
@@ -93666,8 +93653,8 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 1.58,
-          "provider_ppr_points": 1.57,
+          "projected_points": 1.59,
+          "provider_ppr_points": 1.58,
           "projection_sources": [
             "sleeper"
           ],
@@ -93728,7 +93715,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 30.33,
+      "weekly_projected_points_sum": 30.34,
       "week_projection_count": 12,
       "season_projection_rank": 565
     },
@@ -94139,8 +94126,8 @@
           "week": 14,
           "opponent": "MIN",
           "game_date": "2026-12-10",
-          "projected_points": 1.63,
-          "provider_ppr_points": 1.61,
+          "projected_points": 3.18,
+          "provider_ppr_points": 3.21,
           "projection_sources": [
             "sleeper"
           ],
@@ -94201,7 +94188,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 61.27,
+      "weekly_projected_points_sum": 62.82,
       "week_projection_count": 16,
       "season_projection_rank": 567
     },
@@ -94506,8 +94493,8 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 1.94,
-          "provider_ppr_points": 1.92,
+          "projected_points": 1.92,
+          "provider_ppr_points": 1.9,
           "projection_sources": [
             "sleeper"
           ],
@@ -94568,7 +94555,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 35.83,
+      "weekly_projected_points_sum": 35.81,
       "week_projection_count": 17,
       "season_projection_rank": 569
     },
@@ -95666,7 +95653,7 @@
           "opponent": "ATL",
           "game_date": "2026-12-13",
           "projected_points": 0.73,
-          "provider_ppr_points": 0.72,
+          "provider_ppr_points": 0.71,
           "projection_sources": [
             "sleeper"
           ],
@@ -96001,7 +95988,7 @@
           "week": 14,
           "opponent": "SEA",
           "game_date": "2026-12-13",
-          "projected_points": 0.31,
+          "projected_points": 0.3,
           "provider_ppr_points": 0.3,
           "projection_sources": [
             "sleeper"
@@ -96063,7 +96050,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 4.05,
+      "weekly_projected_points_sum": 4.04,
       "week_projection_count": 17,
       "season_projection_rank": 585
     },
@@ -97107,8 +97094,8 @@
           "week": 14,
           "opponent": "TEN",
           "game_date": "2026-12-13",
-          "projected_points": 5.32,
-          "provider_ppr_points": 5.31,
+          "projected_points": 5.69,
+          "provider_ppr_points": 5.7,
           "projection_sources": [
             "sleeper"
           ],
@@ -97169,7 +97156,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 61.62,
+      "weekly_projected_points_sum": 61.99,
       "week_projection_count": 17,
       "season_projection_rank": 592
     },
@@ -97735,7 +97722,7 @@
           "week": 14,
           "opponent": "ATL",
           "game_date": "2026-12-13",
-          "projected_points": 0.39,
+          "projected_points": 0.38,
           "provider_ppr_points": 0.38,
           "projection_sources": [
             "sleeper"
@@ -97797,7 +97784,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 3.84,
+      "weekly_projected_points_sum": 3.83,
       "week_projection_count": 11,
       "season_projection_rank": 599
     },
@@ -99699,8 +99686,8 @@
           "week": 14,
           "opponent": "LAR",
           "game_date": "2026-12-13",
-          "projected_points": 2.96,
-          "provider_ppr_points": 2.97,
+          "projected_points": 2.78,
+          "provider_ppr_points": 2.78,
           "projection_sources": [
             "sleeper"
           ],
@@ -99761,7 +99748,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 46.9,
+      "weekly_projected_points_sum": 46.72,
       "week_projection_count": 14,
       "season_projection_rank": 614
     },
@@ -100305,7 +100292,7 @@
           "opponent": "CLE",
           "game_date": "2026-12-13",
           "projected_points": 0.26,
-          "provider_ppr_points": 0.24,
+          "provider_ppr_points": 0.23,
           "projection_sources": [
             "sleeper"
           ],
@@ -102043,8 +102030,8 @@
           "week": 14,
           "opponent": "LAR",
           "game_date": "2026-12-13",
-          "projected_points": 0.02,
-          "provider_ppr_points": 0.02,
+          "projected_points": 0.09,
+          "provider_ppr_points": 0.11,
           "projection_sources": [
             "sleeper"
           ],
@@ -102105,7 +102092,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 23.19,
+      "weekly_projected_points_sum": 23.26,
       "week_projection_count": 17,
       "season_projection_rank": 629
     },
@@ -102385,7 +102372,7 @@
           "opponent": "CLE",
           "game_date": "2026-12-13",
           "projected_points": 0.15,
-          "provider_ppr_points": 0.18,
+          "provider_ppr_points": 0.17,
           "projection_sources": [
             "sleeper"
           ],
@@ -103050,8 +103037,8 @@
           "week": 14,
           "opponent": "CHI",
           "game_date": "2026-12-13",
-          "projected_points": 0.15,
-          "provider_ppr_points": 0.18,
+          "projected_points": 0.14,
+          "provider_ppr_points": 0.16,
           "projection_sources": [
             "sleeper"
           ],
@@ -103112,7 +103099,7 @@
           "confidence_score": 35
         }
       ],
-      "weekly_projected_points_sum": 1.27,
+      "weekly_projected_points_sum": 1.26,
       "week_projection_count": 6,
       "season_projection_rank": 637
     },
@@ -105142,7 +105129,7 @@
         },
         {
           "week": 14,
-          "projected_points": 135.68,
+          "projected_points": 136.19,
           "lineup_projection_coverage": 1
         },
         {
@@ -105280,8 +105267,8 @@
           "week": 14,
           "opponent_roster_id": 9,
           "opponent_team": "The Crusty CreamPies",
-          "projected_points": 135.68,
-          "opponent_projected_points": 136.23,
+          "projected_points": 136.19,
+          "opponent_projected_points": 136.46,
           "projected_result": "loss"
         },
         {
@@ -105317,10 +105304,10 @@
           "projected_result": "win"
         }
       ],
-      "weekly_projected_points_sum": 2868.55,
-      "regular_season_projected_points_sum": 2218.02,
+      "weekly_projected_points_sum": 2869.06,
+      "regular_season_projected_points_sum": 2218.53,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 159.36,
+      "average_weekly_projected_points": 159.39,
       "season_projection_rank": 1
     },
     {
@@ -105397,7 +105384,7 @@
         },
         {
           "week": 14,
-          "projected_points": 175.04,
+          "projected_points": 174.4,
           "lineup_projection_coverage": 1
         },
         {
@@ -105535,8 +105522,8 @@
           "week": 14,
           "opponent_roster_id": 4,
           "opponent_team": "Raw Dawgs",
-          "projected_points": 175.04,
-          "opponent_projected_points": 150.43,
+          "projected_points": 174.4,
+          "opponent_projected_points": 149.33,
           "projected_result": "win"
         },
         {
@@ -105572,10 +105559,10 @@
           "projected_result": "win"
         }
       ],
-      "weekly_projected_points_sum": 3125.56,
-      "regular_season_projected_points_sum": 2377.37,
+      "weekly_projected_points_sum": 3124.92,
+      "regular_season_projected_points_sum": 2376.73,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 173.64,
+      "average_weekly_projected_points": 173.61,
       "season_projection_rank": 2
     },
     {
@@ -105652,7 +105639,7 @@
         },
         {
           "week": 14,
-          "projected_points": 150.43,
+          "projected_points": 149.33,
           "lineup_projection_coverage": 1
         },
         {
@@ -105790,8 +105777,8 @@
           "week": 14,
           "opponent_roster_id": 10,
           "opponent_team": "Sugerdaddy",
-          "projected_points": 150.43,
-          "opponent_projected_points": 175.04,
+          "projected_points": 149.33,
+          "opponent_projected_points": 174.4,
           "projected_result": "loss"
         },
         {
@@ -105827,10 +105814,10 @@
           "projected_result": "win"
         }
       ],
-      "weekly_projected_points_sum": 2726.63,
-      "regular_season_projected_points_sum": 2073.06,
+      "weekly_projected_points_sum": 2725.53,
+      "regular_season_projected_points_sum": 2071.96,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 151.48,
+      "average_weekly_projected_points": 151.42,
       "season_projection_rank": 3
     },
     {
@@ -105907,7 +105894,7 @@
         },
         {
           "week": 14,
-          "projected_points": 136.23,
+          "projected_points": 136.46,
           "lineup_projection_coverage": 1
         },
         {
@@ -106045,8 +106032,8 @@
           "week": 14,
           "opponent_roster_id": 7,
           "opponent_team": "I Chase Brown People",
-          "projected_points": 136.23,
-          "opponent_projected_points": 135.68,
+          "projected_points": 136.46,
+          "opponent_projected_points": 136.19,
           "projected_result": "win"
         },
         {
@@ -106082,10 +106069,10 @@
           "projected_result": "win"
         }
       ],
-      "weekly_projected_points_sum": 2734.65,
-      "regular_season_projected_points_sum": 2129.69,
+      "weekly_projected_points_sum": 2734.88,
+      "regular_season_projected_points_sum": 2129.92,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 151.93,
+      "average_weekly_projected_points": 151.94,
       "season_projection_rank": 4
     },
     {
@@ -106162,7 +106149,7 @@
         },
         {
           "week": 14,
-          "projected_points": 123.36,
+          "projected_points": 123.34,
           "lineup_projection_coverage": 1
         },
         {
@@ -106300,8 +106287,8 @@
           "week": 14,
           "opponent_roster_id": 3,
           "opponent_team": "Third Down Syndrome",
-          "projected_points": 123.36,
-          "opponent_projected_points": 97.75,
+          "projected_points": 123.34,
+          "opponent_projected_points": 96.1,
           "projected_result": "win"
         },
         {
@@ -106337,8 +106324,8 @@
           "projected_result": "loss"
         }
       ],
-      "weekly_projected_points_sum": 2204.32,
-      "regular_season_projected_points_sum": 1708.25,
+      "weekly_projected_points_sum": 2204.3,
+      "regular_season_projected_points_sum": 1708.23,
       "week_projection_count": 18,
       "average_weekly_projected_points": 122.46,
       "season_projection_rank": 5
@@ -106417,7 +106404,7 @@
         },
         {
           "week": 14,
-          "projected_points": 97.75,
+          "projected_points": 96.1,
           "lineup_projection_coverage": 1
         },
         {
@@ -106555,8 +106542,8 @@
           "week": 14,
           "opponent_roster_id": 8,
           "opponent_team": "PurpleRhane",
-          "projected_points": 97.75,
-          "opponent_projected_points": 123.36,
+          "projected_points": 96.1,
+          "opponent_projected_points": 123.34,
           "projected_result": "loss"
         },
         {
@@ -106592,10 +106579,10 @@
           "projected_result": "loss"
         }
       ],
-      "weekly_projected_points_sum": 1751.01,
-      "regular_season_projected_points_sum": 1338.89,
+      "weekly_projected_points_sum": 1749.36,
+      "regular_season_projected_points_sum": 1337.24,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 97.28,
+      "average_weekly_projected_points": 97.19,
       "season_projection_rank": 6
     },
     {
@@ -106672,7 +106659,7 @@
         },
         {
           "week": 14,
-          "projected_points": 118.98,
+          "projected_points": 119.34,
           "lineup_projection_coverage": 1
         },
         {
@@ -106810,8 +106797,8 @@
           "week": 14,
           "opponent_roster_id": 1,
           "opponent_team": "Imperialist Junta",
-          "projected_points": 118.98,
-          "opponent_projected_points": 126.79,
+          "projected_points": 119.34,
+          "opponent_projected_points": 125.16,
           "projected_result": "loss"
         },
         {
@@ -106847,10 +106834,10 @@
           "projected_result": "loss"
         }
       ],
-      "weekly_projected_points_sum": 2126.81,
-      "regular_season_projected_points_sum": 1583.37,
+      "weekly_projected_points_sum": 2127.17,
+      "regular_season_projected_points_sum": 1583.73,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 118.16,
+      "average_weekly_projected_points": 118.18,
       "season_projection_rank": 7
     },
     {
@@ -106927,7 +106914,7 @@
         },
         {
           "week": 14,
-          "projected_points": 128.56,
+          "projected_points": 129.71,
           "lineup_projection_coverage": 1
         },
         {
@@ -107065,8 +107052,8 @@
           "week": 14,
           "opponent_roster_id": 6,
           "opponent_team": "McCaffrican Americans",
-          "projected_points": 128.56,
-          "opponent_projected_points": 91.42,
+          "projected_points": 129.71,
+          "opponent_projected_points": 91.08,
           "projected_result": "win"
         },
         {
@@ -107102,10 +107089,10 @@
           "projected_result": "loss"
         }
       ],
-      "weekly_projected_points_sum": 2342.1,
-      "regular_season_projected_points_sum": 1812.8,
+      "weekly_projected_points_sum": 2343.25,
+      "regular_season_projected_points_sum": 1813.95,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 130.12,
+      "average_weekly_projected_points": 130.18,
       "season_projection_rank": 8
     },
     {
@@ -107182,7 +107169,7 @@
         },
         {
           "week": 14,
-          "projected_points": 126.79,
+          "projected_points": 125.16,
           "lineup_projection_coverage": 1
         },
         {
@@ -107320,8 +107307,8 @@
           "week": 14,
           "opponent_roster_id": 2,
           "opponent_team": "Cam dog",
-          "projected_points": 126.79,
-          "opponent_projected_points": 118.98,
+          "projected_points": 125.16,
+          "opponent_projected_points": 119.34,
           "projected_result": "win"
         },
         {
@@ -107357,10 +107344,10 @@
           "projected_result": "loss"
         }
       ],
-      "weekly_projected_points_sum": 2196.08,
-      "regular_season_projected_points_sum": 1664.72,
+      "weekly_projected_points_sum": 2194.45,
+      "regular_season_projected_points_sum": 1663.09,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 122,
+      "average_weekly_projected_points": 121.91,
       "season_projection_rank": 9
     },
     {
@@ -107437,7 +107424,7 @@
         },
         {
           "week": 14,
-          "projected_points": 91.42,
+          "projected_points": 91.08,
           "lineup_projection_coverage": 1
         },
         {
@@ -107575,8 +107562,8 @@
           "week": 14,
           "opponent_roster_id": 5,
           "opponent_team": "BING BONG",
-          "projected_points": 91.42,
-          "opponent_projected_points": 128.56,
+          "projected_points": 91.08,
+          "opponent_projected_points": 129.71,
           "projected_result": "loss"
         },
         {
@@ -107612,10 +107599,10 @@
           "projected_result": "win"
         }
       ],
-      "weekly_projected_points_sum": 1825.85,
-      "regular_season_projected_points_sum": 1409.45,
+      "weekly_projected_points_sum": 1825.51,
+      "regular_season_projected_points_sum": 1409.11,
       "week_projection_count": 18,
-      "average_weekly_projected_points": 101.44,
+      "average_weekly_projected_points": 101.42,
       "season_projection_rank": 10
     }
   ]
