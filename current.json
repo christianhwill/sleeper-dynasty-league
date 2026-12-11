@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:00:07.372Z",
+  "generated_at": "2026-12-11T12:00:07.341Z",
   "season": "2026",
   "league": {
     "league_id": "1327788752298336256",
@@ -3637,21 +3637,6 @@
           "years_exp": null
         },
         {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "first_name": "Seth",
-          "last_name": "McGowan",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "IND",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "age": 25,
-          "years_exp": null
-        },
-        {
           "player_id": "1373",
           "name": "Geno Smith",
           "first_name": "Geno",
@@ -3755,6 +3740,21 @@
           "injury_status": null,
           "age": 27,
           "years_exp": 6
+        },
+        {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "first_name": "Cade",
+          "last_name": "Otton",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 4
         },
         {
           "player_id": "8112",
@@ -3879,19 +3879,19 @@
           "years_exp": 2
         },
         {
-          "player_id": "8408",
-          "name": "Jordan Mason",
-          "first_name": "Jordan",
-          "last_name": "Mason",
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "first_name": "Ashton",
+          "last_name": "Jeanty",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "MIN",
+          "team": "LV",
           "status": "Active",
           "injury_status": null,
-          "age": 27,
-          "years_exp": 4
+          "age": 23,
+          "years_exp": 1
         },
         {
           "player_id": "9224",
@@ -3909,17 +3909,17 @@
           "years_exp": 3
         },
         {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
-          "first_name": "CeeDee",
-          "last_name": "Lamb",
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "first_name": "Tee",
+          "last_name": "Higgins",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "DAL",
+          "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 27,
           "years_exp": 6
         },
@@ -3939,15 +3939,15 @@
           "years_exp": 3
         },
         {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "first_name": "Trey",
-          "last_name": "McBride",
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "first_name": "Cade",
+          "last_name": "Otton",
           "position": "TE",
           "fantasy_positions": [
             "TE"
           ],
-          "team": "ARI",
+          "team": "TB",
           "status": "Active",
           "injury_status": null,
           "age": 27,
@@ -7385,6 +7385,71 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1436923014947016704",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796951652803,
+      "created_iso": "2026-12-11T01:14:12.803Z",
+      "week": 14,
+      "leg": 14,
+      "creator": "1131294900231815168",
+      "roster_ids": [
+        7
+      ],
+      "teams": [
+        {
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "8111",
+            "name": "Cade Otton",
+            "first_name": "Cade",
+            "last_name": "Otton",
+            "position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 4
+          },
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "13424",
+            "name": "Seth McGowan",
+            "first_name": "Seth",
+            "last_name": "McGowan",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "IND",
+            "status": "Active",
+            "injury_status": "Questionable",
+            "age": 25,
+            "years_exp": null
+          },
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
+    },
     {
       "transaction_id": "1436781053908901888",
       "type": "free_agent",
@@ -13648,125 +13713,6 @@
         }
       ],
       "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": null,
-      "metadata": null
-    },
-    {
-      "transaction_id": "1416849817103048704",
-      "type": "trade",
-      "status": "complete",
-      "created": 1792165829496,
-      "created_iso": "2026-10-16T15:50:29.496Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1131304330881077248",
-      "roster_ids": [
-        8,
-        10
-      ],
-      "teams": [
-        {
-          "roster_id": 8,
-          "team_name": "PurpleRhane"
-        },
-        {
-          "roster_id": 10,
-          "team_name": "Sugerdaddy"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "8110",
-            "name": "Jake Ferguson",
-            "first_name": "Jake",
-            "last_name": "Ferguson",
-            "position": "TE",
-            "fantasy_positions": [
-              "TE"
-            ],
-            "team": "DAL",
-            "status": "Active",
-            "injury_status": "Out",
-            "age": 27,
-            "years_exp": 4
-          },
-          "roster_id": 8,
-          "team_name": "PurpleRhane"
-        },
-        {
-          "player": {
-            "player_id": "12506",
-            "name": "Harold Fannin Jr.",
-            "first_name": "Harold",
-            "last_name": "Fannin Jr.",
-            "position": "TE",
-            "fantasy_positions": [
-              "TE"
-            ],
-            "team": "CLE",
-            "status": "Active",
-            "injury_status": "Questionable",
-            "age": 22,
-            "years_exp": 1
-          },
-          "roster_id": 10,
-          "team_name": "Sugerdaddy"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "8110",
-            "name": "Jake Ferguson",
-            "first_name": "Jake",
-            "last_name": "Ferguson",
-            "position": "TE",
-            "fantasy_positions": [
-              "TE"
-            ],
-            "team": "DAL",
-            "status": "Active",
-            "injury_status": "Out",
-            "age": 27,
-            "years_exp": 4
-          },
-          "roster_id": 10,
-          "team_name": "Sugerdaddy"
-        },
-        {
-          "player": {
-            "player_id": "12506",
-            "name": "Harold Fannin Jr.",
-            "first_name": "Harold",
-            "last_name": "Fannin Jr.",
-            "position": "TE",
-            "fantasy_positions": [
-              "TE"
-            ],
-            "team": "CLE",
-            "status": "Active",
-            "injury_status": "Questionable",
-            "age": 22,
-            "years_exp": 1
-          },
-          "roster_id": 8,
-          "team_name": "PurpleRhane"
-        }
-      ],
-      "draft_picks": [
-        {
-          "season": "2028",
-          "round": 2,
-          "original_roster_id": 2,
-          "previous_owner_roster_id": 10,
-          "current_owner_roster_id": 8,
-          "original_team": "Cam dog",
-          "previous_team": "Sugerdaddy",
-          "current_team": "PurpleRhane"
-        }
-      ],
       "waiver_budget": [],
       "waiver_bid": null,
       "metadata": null
