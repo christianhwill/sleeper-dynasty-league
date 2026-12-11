@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:00:13.548Z",
+  "generated_at": "2026-12-11T18:00:08.344Z",
   "season": "2026",
   "week": 13,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-08T18:00:13.141Z",
+      "fetched_at": "2026-12-11T18:00:07.817Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-08T18:00:13.141Z",
+      "fetched_at": "2026-12-11T18:00:07.817Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-08T18:00:12.253Z",
+      "fetched_at": "2026-12-11T18:00:06.454Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 349,
-    "rostered_player_count_with_projection": 153,
+    "rostered_player_count_with_projection": 156,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -3265,8 +3265,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.505Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 1,
+        "owner_id": "1129875387229560832",
+        "team_name": "Imperialist Junta",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 61,
       "projection_sources": [
         "sleeper"
@@ -7429,8 +7434,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.465Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 146,
       "projection_sources": [
         "sleeper"
@@ -8682,8 +8692,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.514Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 1,
+        "owner_id": "1129875387229560832",
+        "team_name": "Imperialist Junta",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 173,
       "projection_sources": [
         "sleeper"
@@ -8767,13 +8782,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.602Z",
-      "ownership": {
-        "roster_id": 1,
-        "owner_id": "1129875387229560832",
-        "team_name": "Imperialist Junta",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 175,
       "projection_sources": [
         "sleeper"
@@ -9259,8 +9269,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.277Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 10,
+        "owner_id": "937819151345799168",
+        "team_name": "Sugerdaddy",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 186,
       "projection_sources": [
         "sleeper"
@@ -11554,7 +11569,7 @@
         "roster_id": 9,
         "owner_id": "859906411432366080",
         "team_name": "The Crusty CreamPies",
-        "roster_status": "reserve"
+        "roster_status": "active_roster"
       },
       "league_status": "rostered",
       "projection_rank": 238,
@@ -16330,12 +16345,12 @@
           "projected_points": 5.63
         },
         {
-          "player_id": "5849",
-          "name": "Kyler Murray",
-          "position": "QB",
-          "team": "MIN",
-          "opponent": null,
-          "projected_points": 0
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "opponent": "ATL",
+          "projected_points": 4.53
         }
       ],
       "weekly_projection_rank": 1
@@ -16483,6 +16498,14 @@
           "projected_points": 7.05
         },
         {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB",
+          "opponent": "LAC",
+          "projected_points": 6.54
+        },
+        {
           "player_id": "12527",
           "name": "Ashton Jeanty",
           "position": "RB",
@@ -16511,14 +16534,6 @@
           "name": "Puka Nacua",
           "position": "WR",
           "team": "LAR",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND",
           "opponent": null,
           "projected_points": 0
         },
@@ -16917,18 +16932,18 @@
           "projected_points": 6.14
         },
         {
+          "player_id": "11618",
+          "name": "Jalen McMillan",
+          "position": "WR",
+          "team": "TB",
+          "opponent": "LAC",
+          "projected_points": 2.03
+        },
+        {
           "player_id": "9229",
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "11581",
-          "name": "MarShawn Lloyd",
-          "position": "RB",
-          "team": "GB",
           "opponent": null,
           "projected_points": 0
         },
@@ -17054,6 +17069,14 @@
       ],
       "projected_bench": [
         {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI",
+          "opponent": "PHI",
+          "projected_points": 13.08
+        },
+        {
           "player_id": "9500",
           "name": "Josh Downs",
           "position": "WR",
@@ -17094,26 +17117,18 @@
           "projected_points": 5.62
         },
         {
-          "player_id": "12491",
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE",
-          "opponent": "BUF",
-          "projected_points": 5.18
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "opponent": "PHI",
+          "projected_points": 5.26
         },
         {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "13272",
-          "name": "Carson Beck",
-          "position": "QB",
-          "team": "ARI",
           "opponent": null,
           "projected_points": 0
         },
