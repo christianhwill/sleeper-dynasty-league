@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:00:14.211Z",
+  "generated_at": "2026-12-12T18:00:18.573Z",
   "season": "2026",
   "week": 3,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-09T18:00:13.736Z",
+      "fetched_at": "2026-12-12T18:00:18.054Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-09T18:00:06.316Z",
+      "fetched_at": "2026-12-12T18:00:07.944Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-09T18:00:04.868Z",
+      "fetched_at": "2026-12-12T18:00:06.465Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 381,
-    "rostered_player_count_with_projection": 182,
+    "rostered_player_count_with_projection": 181,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -5679,13 +5679,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.419Z",
-      "ownership": {
-        "roster_id": 9,
-        "owner_id": "859906411432366080",
-        "team_name": "The Crusty CreamPies",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 109,
       "projection_sources": [
         "sleeper"
@@ -8360,8 +8355,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.772Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 164,
       "projection_sources": [
         "sleeper"
@@ -12795,7 +12795,7 @@
         "roster_id": 9,
         "owner_id": "859906411432366080",
         "team_name": "The Crusty CreamPies",
-        "roster_status": "reserve"
+        "roster_status": "active_roster"
       },
       "league_status": "rostered",
       "projection_rank": 262,
@@ -13904,13 +13904,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.602Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 287,
       "projection_sources": [
         "sleeper"
@@ -18171,20 +18166,20 @@
           "projected_points": 7.85
         },
         {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB",
+          "opponent": "MIN",
+          "projected_points": 7.25
+        },
+        {
           "player_id": "4147",
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
           "opponent": "PIT",
           "projected_points": 5.16
-        },
-        {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND",
-          "opponent": "HOU",
-          "projected_points": 1.86
         },
         {
           "player_id": "11557",
@@ -18364,14 +18359,6 @@
           "projected_points": 10.76
         },
         {
-          "player_id": "11581",
-          "name": "MarShawn Lloyd",
-          "position": "RB",
-          "team": "GB",
-          "opponent": "ATL",
-          "projected_points": 10.18
-        },
-        {
           "player_id": "11834",
           "name": "Devaughn Vele",
           "position": "WR",
@@ -18402,6 +18389,14 @@
           "team": "ARI",
           "opponent": "SF",
           "projected_points": 7.13
+        },
+        {
+          "player_id": "11618",
+          "name": "Jalen McMillan",
+          "position": "WR",
+          "team": "TB",
+          "opponent": "MIN",
+          "projected_points": 2.22
         },
         {
           "player_id": "9229",
