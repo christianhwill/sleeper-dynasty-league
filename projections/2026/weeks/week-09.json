@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:00:14.843Z",
+  "generated_at": "2026-12-13T18:00:17.743Z",
   "season": "2026",
   "week": 9,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-10T18:00:14.458Z",
+      "fetched_at": "2026-12-13T18:00:17.218Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-10T18:00:05.622Z",
+      "fetched_at": "2026-12-13T18:00:08.080Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-10T18:00:04.979Z",
+      "fetched_at": "2026-12-13T18:00:06.387Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -7364,8 +7364,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-10T05:00:49.352Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 144,
       "projection_sources": [
         "sleeper"
@@ -8115,13 +8120,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-10T05:00:48.919Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 160,
       "projection_sources": [
         "sleeper"
@@ -16977,20 +16977,20 @@
           "projected_points": 8.39
         },
         {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB",
+          "opponent": "CHI",
+          "projected_points": 7.62
+        },
+        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
           "team": "NE",
           "opponent": "GB",
           "projected_points": 7.62
-        },
-        {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND",
-          "opponent": "DAL",
-          "projected_points": 6.83
         },
         {
           "player_id": "4147",
@@ -17186,18 +17186,18 @@
           "projected_points": 0
         },
         {
-          "player_id": "8228",
-          "name": "Jaylen Warren",
-          "position": "RB",
-          "team": "PIT",
+          "player_id": "11618",
+          "name": "Jalen McMillan",
+          "position": "WR",
+          "team": "TB",
           "opponent": null,
           "projected_points": 0
         },
         {
-          "player_id": "11581",
-          "name": "MarShawn Lloyd",
+          "player_id": "8228",
+          "name": "Jaylen Warren",
           "position": "RB",
-          "team": "GB",
+          "team": "PIT",
           "opponent": null,
           "projected_points": 0
         },
