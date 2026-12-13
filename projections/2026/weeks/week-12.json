@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:00:18.080Z",
+  "generated_at": "2026-12-13T21:00:17.809Z",
   "season": "2026",
   "week": 12,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-10T21:00:17.501Z",
+      "fetched_at": "2026-12-13T21:00:17.311Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-10T21:00:07.449Z",
+      "fetched_at": "2026-12-13T21:00:07.904Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-10T21:00:06.231Z",
+      "fetched_at": "2026-12-13T21:00:06.219Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -8605,13 +8605,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-01T05:00:50.479Z",
-      "ownership": {
-        "roster_id": 9,
-        "owner_id": "859906411432366080",
-        "team_name": "The Crusty CreamPies",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 170,
       "projection_sources": [
         "sleeper"
@@ -9088,8 +9083,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-01T05:00:51.152Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 180,
       "projection_sources": [
         "sleeper"
@@ -18717,6 +18717,14 @@
           "projected_points": 8.62
         },
         {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB",
+          "opponent": "CAR",
+          "projected_points": 6.12
+        },
+        {
           "player_id": "4881",
           "name": "Lamar Jackson",
           "position": "QB",
@@ -18729,14 +18737,6 @@
           "name": "Puka Nacua",
           "position": "WR",
           "team": "LAR",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND",
           "opponent": null,
           "projected_points": 0
         },
@@ -18910,14 +18910,6 @@
           "projected_points": 6.86
         },
         {
-          "player_id": "11581",
-          "name": "MarShawn Lloyd",
-          "position": "RB",
-          "team": "GB",
-          "opponent": "LAR",
-          "projected_points": 6.36
-        },
-        {
           "player_id": "11834",
           "name": "Devaughn Vele",
           "position": "WR",
@@ -18932,6 +18924,14 @@
           "team": "PIT",
           "opponent": "DEN",
           "projected_points": 5.3
+        },
+        {
+          "player_id": "11618",
+          "name": "Jalen McMillan",
+          "position": "WR",
+          "team": "TB",
+          "opponent": null,
+          "projected_points": 0
         },
         {
           "player_id": "9756",
