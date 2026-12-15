@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:00:03.916Z",
+  "generated_at": "2026-12-15T15:00:10.898Z",
   "intelligence_version": "1.0",
   "league": {
     "league_id": "1327788752298336256",
@@ -14,11 +14,11 @@
       "2026"
     ],
     "stored_game_count": 252,
-    "completed_game_count": 227,
-    "completed_regular_season_games": 205,
+    "completed_game_count": 232,
+    "completed_regular_season_games": 210,
     "completed_postseason_games": 22,
-    "completed_regular_season_weeks": 41,
-    "excluded_future_or_incomplete_matchups": 25,
+    "completed_regular_season_weeks": 42,
+    "excluded_future_or_incomplete_matchups": 20,
     "owners_analyzed": 10,
     "transaction_participations_analyzed": 811,
     "future_matchups_excluded_from_historical_metrics": true
@@ -103,43 +103,43 @@
     "matchup_records": {
       "highest_combined_score": {
         "season": "2026",
-        "week": 8,
+        "week": 14,
         "phase": "regular",
-        "matchup_id": 2,
+        "matchup_id": 3,
         "team_1": {
           "season": "2026",
-          "week": 8,
+          "week": 14,
           "phase": "regular",
-          "matchup_id": 2,
-          "owner_key": "user:1131294900231815168",
-          "owner_id": "1131294900231815168",
-          "display_name": "CalJansen",
-          "current_roster_id": 7,
-          "current_team_name": "I Chase Brown People",
-          "historical_team_name": "I Chase Brown People",
+          "matchup_id": 3,
+          "owner_key": "user:1129897778072649728",
+          "owner_id": "1129897778072649728",
+          "display_name": "jfrelich",
+          "current_roster_id": 4,
+          "current_team_name": "Raw Dawgs",
+          "historical_team_name": "Raw Dawgs",
           "opponent_team_name": "Sugerdaddy",
-          "points": 171.48,
-          "opponent_points": 174.74,
-          "result": "loss"
+          "points": 177.56,
+          "opponent_points": 171.46,
+          "result": "win"
         },
         "team_2": {
           "season": "2026",
-          "week": 8,
+          "week": 14,
           "phase": "regular",
-          "matchup_id": 2,
+          "matchup_id": 3,
           "owner_key": "user:937819151345799168",
           "owner_id": "937819151345799168",
           "display_name": "gsugerman",
           "current_roster_id": 10,
           "current_team_name": "Sugerdaddy",
           "historical_team_name": "Sugerdaddy",
-          "opponent_team_name": "I Chase Brown People",
-          "points": 174.74,
-          "opponent_points": 171.48,
-          "result": "win"
+          "opponent_team_name": "Raw Dawgs",
+          "points": 171.46,
+          "opponent_points": 177.56,
+          "result": "loss"
         },
-        "combined_points": 346.22,
-        "margin": 3.26
+        "combined_points": 349.02,
+        "margin": 6.1
       },
       "lowest_combined_score": {
         "season": "2026",
@@ -382,14 +382,14 @@
         "Raw Dawgs"
       ],
       "regular_season": {
-        "wins": 34,
+        "wins": 35,
         "losses": 7,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.829,
-        "points_for": 6082.62,
-        "points_against": 5023.02,
-        "points_per_game": 148.36
+        "games": 42,
+        "win_pct": 0.833,
+        "points_for": 6260.18,
+        "points_against": 5194.48,
+        "points_per_game": 149.05
       },
       "postseason": {
         "wins": 3,
@@ -402,26 +402,26 @@
         "points_per_game": 163.66
       },
       "overall": {
-        "wins": 37,
+        "wins": 38,
         "losses": 8,
         "ties": 0,
-        "games": 45,
-        "win_pct": 0.822,
-        "points_for": 6737.26,
-        "points_against": 5593.9,
-        "points_per_game": 149.72
+        "games": 46,
+        "win_pct": 0.826,
+        "points_for": 6914.82,
+        "points_against": 5765.36,
+        "points_per_game": 150.32
       },
       "championships": 1,
       "championship_seasons": [
         "2024"
       ],
       "all_play": {
-        "wins": 264,
-        "losses": 105,
+        "wins": 272,
+        "losses": 106,
         "ties": 0,
-        "win_pct": 0.715,
-        "expected_wins": 29.334,
-        "luck_wins": 4.666,
+        "win_pct": 0.72,
+        "expected_wins": 30.223,
+        "luck_wins": 4.777,
         "rank": 2
       },
       "current_power": {
@@ -454,14 +454,14 @@
         "I Chase Brown People"
       ],
       "regular_season": {
-        "wins": 28,
+        "wins": 29,
         "losses": 13,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.683,
-        "points_for": 5953.4,
-        "points_against": 5040.12,
-        "points_per_game": 145.2
+        "games": 42,
+        "win_pct": 0.69,
+        "points_for": 6135.54,
+        "points_against": 5146.36,
+        "points_per_game": 146.08
       },
       "postseason": {
         "wins": 4,
@@ -474,25 +474,25 @@
         "points_per_game": 158.32
       },
       "overall": {
-        "wins": 32,
+        "wins": 33,
         "losses": 13,
         "ties": 0,
-        "games": 45,
-        "win_pct": 0.711,
-        "points_for": 6586.68,
-        "points_against": 5572.34,
-        "points_per_game": 146.37
+        "games": 46,
+        "win_pct": 0.717,
+        "points_for": 6768.82,
+        "points_against": 5678.58,
+        "points_per_game": 147.15
       },
       "championships": 1,
       "championship_seasons": [
         "2025"
       ],
       "all_play": {
-        "wins": 242,
+        "wins": 251,
         "losses": 127,
         "ties": 0,
-        "win_pct": 0.656,
-        "expected_wins": 26.889,
+        "win_pct": 0.664,
+        "expected_wins": 27.889,
         "luck_wins": 1.111,
         "rank": 3
       },
@@ -526,13 +526,13 @@
       ],
       "regular_season": {
         "wins": 28,
-        "losses": 13,
+        "losses": 14,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.683,
-        "points_for": 6279.88,
-        "points_against": 5362.92,
-        "points_per_game": 153.17
+        "games": 42,
+        "win_pct": 0.667,
+        "points_for": 6451.34,
+        "points_against": 5540.48,
+        "points_per_game": 153.6
       },
       "postseason": {
         "wins": 3,
@@ -546,23 +546,23 @@
       },
       "overall": {
         "wins": 31,
-        "losses": 16,
+        "losses": 17,
         "ties": 0,
-        "games": 47,
-        "win_pct": 0.66,
-        "points_for": 7087.16,
-        "points_against": 6203.04,
-        "points_per_game": 150.79
+        "games": 48,
+        "win_pct": 0.646,
+        "points_for": 7258.62,
+        "points_against": 6380.6,
+        "points_per_game": 151.22
       },
       "championships": 0,
       "championship_seasons": [],
       "all_play": {
-        "wins": 278,
-        "losses": 91,
+        "wins": 285,
+        "losses": 93,
         "ties": 0,
-        "win_pct": 0.753,
-        "expected_wins": 30.889,
-        "luck_wins": -2.889,
+        "win_pct": 0.754,
+        "expected_wins": 31.667,
+        "luck_wins": -3.667,
         "rank": 1
       },
       "current_power": {
@@ -595,13 +595,13 @@
       ],
       "regular_season": {
         "wins": 24,
-        "losses": 17,
+        "losses": 18,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.585,
-        "points_for": 5494.1,
-        "points_against": 5234.52,
-        "points_per_game": 134
+        "games": 42,
+        "win_pct": 0.571,
+        "points_for": 5600.34,
+        "points_against": 5416.66,
+        "points_per_game": 133.34
       },
       "postseason": {
         "wins": 3,
@@ -615,23 +615,23 @@
       },
       "overall": {
         "wins": 27,
-        "losses": 20,
+        "losses": 21,
         "ties": 0,
-        "games": 47,
-        "win_pct": 0.574,
-        "points_for": 6377.36,
-        "points_against": 6039.74,
-        "points_per_game": 135.69
+        "games": 48,
+        "win_pct": 0.563,
+        "points_for": 6483.6,
+        "points_against": 6221.88,
+        "points_per_game": 135.07
       },
       "championships": 0,
       "championship_seasons": [],
       "all_play": {
-        "wins": 204,
-        "losses": 165,
+        "wins": 207,
+        "losses": 171,
         "ties": 0,
-        "win_pct": 0.553,
-        "expected_wins": 22.666,
-        "luck_wins": 1.334,
+        "win_pct": 0.548,
+        "expected_wins": 22.999,
+        "luck_wins": 1.001,
         "rank": 4
       },
       "current_power": {
@@ -649,6 +649,75 @@
       "franchise_rank": 4
     },
     {
+      "owner_key": "user:1008209629677158400",
+      "owner_id": "1008209629677158400",
+      "display_name": "Jordansm12",
+      "current_roster_id": 6,
+      "current_team_name": "McCaffrican Americans",
+      "seasons_active": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "team_names_used": [
+        "McCaffrican Americans"
+      ],
+      "regular_season": {
+        "wins": 19,
+        "losses": 23,
+        "ties": 0,
+        "games": 42,
+        "win_pct": 0.452,
+        "points_for": 4937.34,
+        "points_against": 5437.62,
+        "points_per_game": 117.56
+      },
+      "postseason": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0,
+        "games": 4,
+        "win_pct": 0.5,
+        "points_for": 460.64,
+        "points_against": 551.04,
+        "points_per_game": 115.16
+      },
+      "overall": {
+        "wins": 21,
+        "losses": 25,
+        "ties": 0,
+        "games": 46,
+        "win_pct": 0.457,
+        "points_for": 5397.98,
+        "points_against": 5988.66,
+        "points_per_game": 117.35
+      },
+      "championships": 0,
+      "championship_seasons": [],
+      "all_play": {
+        "wins": 145,
+        "losses": 233,
+        "ties": 0,
+        "win_pct": 0.384,
+        "expected_wins": 16.111,
+        "luck_wins": 2.889,
+        "rank": 8
+      },
+      "current_power": {
+        "rank": 10,
+        "power_score": 14.45,
+        "roster_value_score": 0,
+        "competitive_score": 11.11,
+        "draft_capital_score": 55.56
+      },
+      "current_roster_value": {
+        "rank": 10,
+        "score": 0,
+        "lineup_adjusted_value": 20095.85
+      },
+      "franchise_rank": 5
+    },
+    {
       "owner_key": "user:1129909167751426048",
       "owner_id": "1129909167751426048",
       "display_name": "DuggyP",
@@ -664,13 +733,13 @@
       ],
       "regular_season": {
         "wins": 18,
-        "losses": 23,
+        "losses": 24,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.439,
-        "points_for": 4982.34,
-        "points_against": 5319.04,
-        "points_per_game": 121.52
+        "games": 42,
+        "win_pct": 0.429,
+        "points_for": 5082.8,
+        "points_against": 5473.46,
+        "points_per_game": 121.02
       },
       "postseason": {
         "wins": 1,
@@ -684,24 +753,24 @@
       },
       "overall": {
         "wins": 19,
-        "losses": 26,
+        "losses": 27,
         "ties": 0,
-        "games": 45,
-        "win_pct": 0.422,
-        "points_for": 5448.54,
-        "points_against": 5886.88,
-        "points_per_game": 121.08
+        "games": 46,
+        "win_pct": 0.413,
+        "points_for": 5549,
+        "points_against": 6041.3,
+        "points_per_game": 120.63
       },
       "championships": 0,
       "championship_seasons": [],
       "all_play": {
         "wins": 143,
-        "losses": 226,
+        "losses": 235,
         "ties": 0,
-        "win_pct": 0.388,
+        "win_pct": 0.378,
         "expected_wins": 15.889,
         "luck_wins": 2.111,
-        "rank": 8
+        "rank": 9
       },
       "current_power": {
         "rank": 9,
@@ -715,76 +784,76 @@
         "score": 11.11,
         "lineup_adjusted_value": 25996.5
       },
-      "franchise_rank": 5
+      "franchise_rank": 6
     },
     {
-      "owner_key": "user:1008209629677158400",
-      "owner_id": "1008209629677158400",
-      "display_name": "Jordansm12",
-      "current_roster_id": 6,
-      "current_team_name": "McCaffrican Americans",
+      "owner_key": "user:1131304330881077248",
+      "owner_id": "1131304330881077248",
+      "display_name": "RhaneJones",
+      "current_roster_id": 8,
+      "current_team_name": "PurpleRhane",
       "seasons_active": [
         "2024",
         "2025",
         "2026"
       ],
       "team_names_used": [
-        "McCaffrican Americans"
+        "PurpleRhane"
       ],
       "regular_season": {
         "wins": 18,
-        "losses": 23,
+        "losses": 24,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.439,
-        "points_for": 4782.92,
-        "points_against": 5337.16,
-        "points_per_game": 116.66
+        "games": 42,
+        "win_pct": 0.429,
+        "points_for": 5062.16,
+        "points_against": 5418.82,
+        "points_per_game": 120.53
       },
       "postseason": {
-        "wins": 2,
-        "losses": 2,
+        "wins": 3,
+        "losses": 1,
         "ties": 0,
         "games": 4,
-        "win_pct": 0.5,
-        "points_for": 460.64,
-        "points_against": 551.04,
-        "points_per_game": 115.16
+        "win_pct": 0.75,
+        "points_for": 576.5,
+        "points_against": 519.8,
+        "points_per_game": 144.13
       },
       "overall": {
-        "wins": 20,
+        "wins": 21,
         "losses": 25,
         "ties": 0,
-        "games": 45,
-        "win_pct": 0.444,
-        "points_for": 5243.56,
-        "points_against": 5888.2,
-        "points_per_game": 116.52
+        "games": 46,
+        "win_pct": 0.457,
+        "points_for": 5638.66,
+        "points_against": 5938.62,
+        "points_per_game": 122.58
       },
       "championships": 0,
       "championship_seasons": [],
       "all_play": {
-        "wins": 140,
-        "losses": 229,
+        "wins": 152,
+        "losses": 226,
         "ties": 0,
-        "win_pct": 0.379,
-        "expected_wins": 15.556,
-        "luck_wins": 2.444,
-        "rank": 9
+        "win_pct": 0.402,
+        "expected_wins": 16.89,
+        "luck_wins": 1.11,
+        "rank": 7
       },
       "current_power": {
-        "rank": 10,
-        "power_score": 14.45,
-        "roster_value_score": 0,
-        "competitive_score": 11.11,
-        "draft_capital_score": 55.56
+        "rank": 6,
+        "power_score": 52.78,
+        "roster_value_score": 44.44,
+        "competitive_score": 50,
+        "draft_capital_score": 77.78
       },
       "current_roster_value": {
-        "rank": 10,
-        "score": 0,
-        "lineup_adjusted_value": 20095.85
+        "rank": 6,
+        "score": 44.44,
+        "lineup_adjusted_value": 40754.75
       },
-      "franchise_rank": 6
+      "franchise_rank": 7
     },
     {
       "owner_key": "user:1129875387229560832",
@@ -804,13 +873,13 @@
       ],
       "regular_season": {
         "wins": 17,
-        "losses": 24,
+        "losses": 25,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.415,
-        "points_for": 5065.96,
-        "points_against": 5248.6,
-        "points_per_game": 123.56
+        "games": 42,
+        "win_pct": 0.405,
+        "points_for": 5168.56,
+        "points_against": 5375.84,
+        "points_per_game": 123.06
       },
       "postseason": {
         "wins": 2,
@@ -824,23 +893,23 @@
       },
       "overall": {
         "wins": 19,
-        "losses": 26,
+        "losses": 27,
         "ties": 0,
-        "games": 45,
-        "win_pct": 0.422,
-        "points_for": 5666.54,
-        "points_against": 5790.66,
-        "points_per_game": 125.92
+        "games": 46,
+        "win_pct": 0.413,
+        "points_for": 5769.14,
+        "points_against": 5917.9,
+        "points_per_game": 125.42
       },
       "championships": 0,
       "championship_seasons": [],
       "all_play": {
-        "wins": 164,
-        "losses": 205,
+        "wins": 166,
+        "losses": 212,
         "ties": 0,
-        "win_pct": 0.444,
-        "expected_wins": 18.223,
-        "luck_wins": -1.223,
+        "win_pct": 0.439,
+        "expected_wins": 18.445,
+        "luck_wins": -1.445,
         "rank": 5
       },
       "current_power": {
@@ -854,75 +923,6 @@
         "rank": 8,
         "score": 22.22,
         "lineup_adjusted_value": 39317.4
-      },
-      "franchise_rank": 7
-    },
-    {
-      "owner_key": "user:1131304330881077248",
-      "owner_id": "1131304330881077248",
-      "display_name": "RhaneJones",
-      "current_roster_id": 8,
-      "current_team_name": "PurpleRhane",
-      "seasons_active": [
-        "2024",
-        "2025",
-        "2026"
-      ],
-      "team_names_used": [
-        "PurpleRhane"
-      ],
-      "regular_season": {
-        "wins": 17,
-        "losses": 24,
-        "ties": 0,
-        "games": 41,
-        "win_pct": 0.415,
-        "points_for": 4903.78,
-        "points_against": 5316.98,
-        "points_per_game": 119.6
-      },
-      "postseason": {
-        "wins": 3,
-        "losses": 1,
-        "ties": 0,
-        "games": 4,
-        "win_pct": 0.75,
-        "points_for": 576.5,
-        "points_against": 519.8,
-        "points_per_game": 144.13
-      },
-      "overall": {
-        "wins": 20,
-        "losses": 25,
-        "ties": 0,
-        "games": 45,
-        "win_pct": 0.444,
-        "points_for": 5480.28,
-        "points_against": 5836.78,
-        "points_per_game": 121.78
-      },
-      "championships": 0,
-      "championship_seasons": [],
-      "all_play": {
-        "wins": 146,
-        "losses": 223,
-        "ties": 0,
-        "win_pct": 0.396,
-        "expected_wins": 16.223,
-        "luck_wins": 0.777,
-        "rank": 7
-      },
-      "current_power": {
-        "rank": 6,
-        "power_score": 52.78,
-        "roster_value_score": 44.44,
-        "competitive_score": 50,
-        "draft_capital_score": 77.78
-      },
-      "current_roster_value": {
-        "rank": 6,
-        "score": 44.44,
-        "lineup_adjusted_value": 40754.75
       },
       "franchise_rank": 8
     },
@@ -943,14 +943,14 @@
         "Cam dog"
       ],
       "regular_season": {
-        "wins": 12,
+        "wins": 13,
         "losses": 29,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.293,
-        "points_for": 5061.62,
-        "points_against": 5632.62,
-        "points_per_game": 123.45
+        "games": 42,
+        "win_pct": 0.31,
+        "points_for": 5188.86,
+        "points_against": 5735.22,
+        "points_per_game": 123.54
       },
       "postseason": {
         "wins": 0,
@@ -963,24 +963,24 @@
         "points_per_game": 112.61
       },
       "overall": {
-        "wins": 12,
+        "wins": 13,
         "losses": 33,
         "ties": 0,
-        "games": 45,
-        "win_pct": 0.267,
-        "points_for": 5512.04,
-        "points_against": 6180.88,
-        "points_per_game": 122.49
+        "games": 46,
+        "win_pct": 0.283,
+        "points_for": 5639.28,
+        "points_against": 6283.48,
+        "points_per_game": 122.59
       },
       "championships": 0,
       "championship_seasons": [],
       "all_play": {
-        "wins": 150,
-        "losses": 219,
+        "wins": 154,
+        "losses": 224,
         "ties": 0,
         "win_pct": 0.407,
-        "expected_wins": 16.667,
-        "luck_wins": -4.667,
+        "expected_wins": 17.111,
+        "luck_wins": -4.111,
         "rank": 6
       },
       "current_power": {
@@ -1013,13 +1013,13 @@
       ],
       "regular_season": {
         "wins": 9,
-        "losses": 32,
+        "losses": 33,
         "ties": 0,
-        "games": 41,
-        "win_pct": 0.22,
-        "points_for": 4605.34,
-        "points_against": 5696.98,
-        "points_per_game": 112.33
+        "games": 42,
+        "win_pct": 0.214,
+        "points_for": 4707.18,
+        "points_against": 5855.36,
+        "points_per_game": 112.08
       },
       "postseason": {
         "wins": 1,
@@ -1033,23 +1033,23 @@
       },
       "overall": {
         "wins": 10,
-        "losses": 35,
+        "losses": 36,
         "ties": 0,
-        "games": 45,
-        "win_pct": 0.222,
-        "points_for": 5076.26,
-        "points_against": 6223.26,
-        "points_per_game": 112.81
+        "games": 46,
+        "win_pct": 0.217,
+        "points_for": 5178.1,
+        "points_against": 6381.64,
+        "points_per_game": 112.57
       },
       "championships": 0,
       "championship_seasons": [],
       "all_play": {
-        "wins": 114,
-        "losses": 255,
+        "wins": 115,
+        "losses": 263,
         "ties": 0,
-        "win_pct": 0.309,
-        "expected_wins": 12.666,
-        "luck_wins": -3.666,
+        "win_pct": 0.304,
+        "expected_wins": 12.778,
+        "luck_wins": -3.778,
         "rank": 10
       },
       "current_power": {
@@ -4483,18 +4483,18 @@
         "display_name": "gsugerman",
         "current_roster_id": 10,
         "current_team_name": "Sugerdaddy",
-        "weeks": 13,
+        "weeks": 14,
         "actual_wins": 12,
-        "actual_losses": 1,
+        "actual_losses": 2,
         "actual_ties": 0,
         "actual_win_equivalents": 12,
-        "all_play_wins": 108,
-        "all_play_losses": 9,
+        "all_play_wins": 115,
+        "all_play_losses": 11,
         "all_play_ties": 0,
-        "expected_wins": 12,
-        "points_for": 2227.32,
-        "points_against": 1668.7,
-        "opponent_points_sum": 1668.7,
+        "expected_wins": 12.778,
+        "points_for": 2398.78,
+        "points_against": 1846.26,
+        "opponent_points_sum": 1846.26,
         "weekly": [
           {
             "week": 1,
@@ -4625,16 +4625,26 @@
             "all_play_losses": 0,
             "all_play_ties": 0,
             "expected_wins": 1
+          },
+          {
+            "week": 14,
+            "points": 171.46,
+            "opponent_points": 177.56,
+            "actual_result": "loss",
+            "all_play_wins": 7,
+            "all_play_losses": 2,
+            "all_play_ties": 0,
+            "expected_wins": 0.778
           }
         ],
-        "luck_wins": 0,
-        "all_play_win_pct": 0.923,
-        "points_per_week": 171.33,
-        "average_opponent_points": 128.36,
+        "luck_wins": -0.778,
+        "all_play_win_pct": 0.913,
+        "points_per_week": 171.34,
+        "average_opponent_points": 131.88,
         "all_play_rank": 1,
-        "luck_rank": 6,
+        "luck_rank": 7,
         "unluckiest_rank": 3,
-        "schedule_strength_rank": 4
+        "schedule_strength_rank": 3
       },
       {
         "season": "2026",
@@ -4643,18 +4653,18 @@
         "display_name": "CalJansen",
         "current_roster_id": 7,
         "current_team_name": "I Chase Brown People",
-        "weeks": 13,
-        "actual_wins": 10,
+        "weeks": 14,
+        "actual_wins": 11,
         "actual_losses": 3,
         "actual_ties": 0,
-        "actual_win_equivalents": 10,
-        "all_play_wins": 89,
+        "actual_win_equivalents": 11,
+        "all_play_wins": 98,
         "all_play_losses": 28,
         "all_play_ties": 0,
-        "expected_wins": 9.889,
-        "points_for": 2031.48,
-        "points_against": 1501.78,
-        "opponent_points_sum": 1501.78,
+        "expected_wins": 10.889,
+        "points_for": 2213.62,
+        "points_against": 1608.02,
+        "opponent_points_sum": 1608.02,
         "weekly": [
           {
             "week": 1,
@@ -4785,14 +4795,24 @@
             "all_play_losses": 2,
             "all_play_ties": 0,
             "expected_wins": 0.778
+          },
+          {
+            "week": 14,
+            "points": 182.14,
+            "opponent_points": 106.24,
+            "actual_result": "win",
+            "all_play_wins": 9,
+            "all_play_losses": 0,
+            "all_play_ties": 0,
+            "expected_wins": 1
           }
         ],
         "luck_wins": 0.111,
-        "all_play_win_pct": 0.761,
-        "points_per_week": 156.27,
-        "average_opponent_points": 115.52,
+        "all_play_win_pct": 0.778,
+        "points_per_week": 158.12,
+        "average_opponent_points": 114.86,
         "all_play_rank": 2,
-        "luck_rank": 5,
+        "luck_rank": 6,
         "unluckiest_rank": 4,
         "schedule_strength_rank": 10
       },
@@ -4803,18 +4823,18 @@
         "display_name": "jfrelich",
         "current_roster_id": 4,
         "current_team_name": "Raw Dawgs",
-        "weeks": 13,
-        "actual_wins": 11,
+        "weeks": 14,
+        "actual_wins": 12,
         "actual_losses": 2,
         "actual_ties": 0,
-        "actual_win_equivalents": 11,
-        "all_play_wins": 88,
-        "all_play_losses": 29,
+        "actual_win_equivalents": 12,
+        "all_play_wins": 96,
+        "all_play_losses": 30,
         "all_play_ties": 0,
-        "expected_wins": 9.778,
-        "points_for": 1948.56,
-        "points_against": 1601,
-        "opponent_points_sum": 1601,
+        "expected_wins": 10.667,
+        "points_for": 2126.12,
+        "points_against": 1772.46,
+        "opponent_points_sum": 1772.46,
         "weekly": [
           {
             "week": 1,
@@ -4945,16 +4965,26 @@
             "all_play_losses": 1,
             "all_play_ties": 0,
             "expected_wins": 0.889
+          },
+          {
+            "week": 14,
+            "points": 177.56,
+            "opponent_points": 171.46,
+            "actual_result": "win",
+            "all_play_wins": 8,
+            "all_play_losses": 1,
+            "all_play_ties": 0,
+            "expected_wins": 0.889
           }
         ],
-        "luck_wins": 1.222,
-        "all_play_win_pct": 0.752,
-        "points_per_week": 149.89,
-        "average_opponent_points": 123.15,
+        "luck_wins": 1.333,
+        "all_play_win_pct": 0.762,
+        "points_per_week": 151.87,
+        "average_opponent_points": 126.6,
         "all_play_rank": 3,
-        "luck_rank": 1,
+        "luck_rank": 2,
         "unluckiest_rank": 8,
-        "schedule_strength_rank": 9
+        "schedule_strength_rank": 6
       },
       {
         "season": "2026",
@@ -4963,18 +4993,18 @@
         "display_name": "kuntlicker5",
         "current_roster_id": 9,
         "current_team_name": "The Crusty CreamPies",
-        "weeks": 13,
+        "weeks": 14,
         "actual_wins": 9,
-        "actual_losses": 4,
+        "actual_losses": 5,
         "actual_ties": 0,
         "actual_win_equivalents": 9,
-        "all_play_wins": 73,
-        "all_play_losses": 44,
+        "all_play_wins": 76,
+        "all_play_losses": 50,
         "all_play_ties": 0,
-        "expected_wins": 8.111,
-        "points_for": 1827.1,
-        "points_against": 1647.92,
-        "opponent_points_sum": 1647.92,
+        "expected_wins": 8.444,
+        "points_for": 1933.34,
+        "points_against": 1830.06,
+        "opponent_points_sum": 1830.06,
         "weekly": [
           {
             "week": 1,
@@ -5105,16 +5135,26 @@
             "all_play_losses": 4,
             "all_play_ties": 0,
             "expected_wins": 0.556
+          },
+          {
+            "week": 14,
+            "points": 106.24,
+            "opponent_points": 182.14,
+            "actual_result": "loss",
+            "all_play_wins": 3,
+            "all_play_losses": 6,
+            "all_play_ties": 0,
+            "expected_wins": 0.333
           }
         ],
-        "luck_wins": 0.889,
-        "all_play_win_pct": 0.624,
-        "points_per_week": 140.55,
-        "average_opponent_points": 126.76,
+        "luck_wins": 0.556,
+        "all_play_win_pct": 0.603,
+        "points_per_week": 138.1,
+        "average_opponent_points": 130.72,
         "all_play_rank": 4,
-        "luck_rank": 2,
+        "luck_rank": 3,
         "unluckiest_rank": 7,
-        "schedule_strength_rank": 6
+        "schedule_strength_rank": 4
       },
       {
         "season": "2026",
@@ -5123,18 +5163,18 @@
         "display_name": "DuggyP",
         "current_roster_id": 5,
         "current_team_name": "BING BONG",
-        "weeks": 13,
+        "weeks": 14,
         "actual_wins": 7,
-        "actual_losses": 6,
+        "actual_losses": 7,
         "actual_ties": 0,
         "actual_win_equivalents": 7,
         "all_play_wins": 59,
-        "all_play_losses": 58,
+        "all_play_losses": 67,
         "all_play_ties": 0,
         "expected_wins": 6.556,
-        "points_for": 1679,
-        "points_against": 1608.7,
-        "opponent_points_sum": 1608.7,
+        "points_for": 1779.46,
+        "points_against": 1763.12,
+        "opponent_points_sum": 1763.12,
         "weekly": [
           {
             "week": 1,
@@ -5265,16 +5305,26 @@
             "all_play_losses": 3,
             "all_play_ties": 0,
             "expected_wins": 0.667
+          },
+          {
+            "week": 14,
+            "points": 100.46,
+            "opponent_points": 154.42,
+            "actual_result": "loss",
+            "all_play_wins": 0,
+            "all_play_losses": 9,
+            "all_play_ties": 0,
+            "expected_wins": 0
           }
         ],
         "luck_wins": 0.444,
-        "all_play_win_pct": 0.504,
-        "points_per_week": 129.15,
-        "average_opponent_points": 123.75,
+        "all_play_win_pct": 0.468,
+        "points_per_week": 127.1,
+        "average_opponent_points": 125.94,
         "all_play_rank": 5,
         "luck_rank": 4,
-        "unluckiest_rank": 5,
-        "schedule_strength_rank": 8
+        "unluckiest_rank": 6,
+        "schedule_strength_rank": 9
       },
       {
         "season": "2026",
@@ -5283,18 +5333,18 @@
         "display_name": "RhaneJones",
         "current_roster_id": 8,
         "current_team_name": "PurpleRhane",
-        "weeks": 13,
-        "actual_wins": 5,
+        "weeks": 14,
+        "actual_wins": 6,
         "actual_losses": 8,
         "actual_ties": 0,
-        "actual_win_equivalents": 5,
-        "all_play_wins": 45,
-        "all_play_losses": 72,
+        "actual_win_equivalents": 6,
+        "all_play_wins": 51,
+        "all_play_losses": 75,
         "all_play_ties": 0,
-        "expected_wins": 5,
-        "points_for": 1502.8,
-        "points_against": 1712.08,
-        "opponent_points_sum": 1712.08,
+        "expected_wins": 5.667,
+        "points_for": 1661.18,
+        "points_against": 1813.92,
+        "opponent_points_sum": 1813.92,
         "weekly": [
           {
             "week": 1,
@@ -5425,16 +5475,26 @@
             "all_play_losses": 5,
             "all_play_ties": 0,
             "expected_wins": 0.444
+          },
+          {
+            "week": 14,
+            "points": 158.38,
+            "opponent_points": 101.84,
+            "actual_result": "win",
+            "all_play_wins": 6,
+            "all_play_losses": 3,
+            "all_play_ties": 0,
+            "expected_wins": 0.667
           }
         ],
-        "luck_wins": 0,
-        "all_play_win_pct": 0.385,
-        "points_per_week": 115.6,
-        "average_opponent_points": 131.7,
+        "luck_wins": 0.333,
+        "all_play_win_pct": 0.405,
+        "points_per_week": 118.66,
+        "average_opponent_points": 129.57,
         "all_play_rank": 6,
-        "luck_rank": 6,
-        "unluckiest_rank": 3,
-        "schedule_strength_rank": 3
+        "luck_rank": 5,
+        "unluckiest_rank": 5,
+        "schedule_strength_rank": 5
       },
       {
         "season": "2026",
@@ -5443,18 +5503,18 @@
         "display_name": "christianhw17",
         "current_roster_id": 1,
         "current_team_name": "Imperialist Junta",
-        "weeks": 13,
+        "weeks": 14,
         "actual_wins": 3,
-        "actual_losses": 10,
+        "actual_losses": 11,
         "actual_ties": 0,
         "actual_win_equivalents": 3,
-        "all_play_wins": 42,
-        "all_play_losses": 75,
+        "all_play_wins": 44,
+        "all_play_losses": 82,
         "all_play_ties": 0,
-        "expected_wins": 4.667,
-        "points_for": 1518.2,
-        "points_against": 1645.06,
-        "opponent_points_sum": 1645.06,
+        "expected_wins": 4.889,
+        "points_for": 1620.8,
+        "points_against": 1772.3,
+        "opponent_points_sum": 1772.3,
         "weekly": [
           {
             "week": 1,
@@ -5585,14 +5645,24 @@
             "all_play_losses": 8,
             "all_play_ties": 0,
             "expected_wins": 0.111
+          },
+          {
+            "week": 14,
+            "points": 102.6,
+            "opponent_points": 127.24,
+            "actual_result": "loss",
+            "all_play_wins": 2,
+            "all_play_losses": 7,
+            "all_play_ties": 0,
+            "expected_wins": 0.222
           }
         ],
-        "luck_wins": -1.667,
-        "all_play_win_pct": 0.359,
-        "points_per_week": 116.78,
-        "average_opponent_points": 126.54,
+        "luck_wins": -1.889,
+        "all_play_win_pct": 0.349,
+        "points_per_week": 115.77,
+        "average_opponent_points": 126.59,
         "all_play_rank": 7,
-        "luck_rank": 7,
+        "luck_rank": 8,
         "unluckiest_rank": 2,
         "schedule_strength_rank": 7
       },
@@ -5603,18 +5673,18 @@
         "display_name": "cjosiecki",
         "current_roster_id": 2,
         "current_team_name": "Cam dog",
-        "weeks": 13,
-        "actual_wins": 1,
+        "weeks": 14,
+        "actual_wins": 2,
         "actual_losses": 12,
         "actual_ties": 0,
-        "actual_win_equivalents": 1,
-        "all_play_wins": 34,
-        "all_play_losses": 83,
+        "actual_win_equivalents": 2,
+        "all_play_wins": 38,
+        "all_play_losses": 88,
         "all_play_ties": 0,
-        "expected_wins": 3.778,
-        "points_for": 1464.28,
-        "points_against": 1868.16,
-        "opponent_points_sum": 1868.16,
+        "expected_wins": 4.222,
+        "points_for": 1591.52,
+        "points_against": 1970.76,
+        "opponent_points_sum": 1970.76,
         "weekly": [
           {
             "week": 1,
@@ -5745,16 +5815,26 @@
             "all_play_losses": 6,
             "all_play_ties": 0,
             "expected_wins": 0.333
+          },
+          {
+            "week": 14,
+            "points": 127.24,
+            "opponent_points": 102.6,
+            "actual_result": "win",
+            "all_play_wins": 4,
+            "all_play_losses": 5,
+            "all_play_ties": 0,
+            "expected_wins": 0.444
           }
         ],
-        "luck_wins": -2.778,
-        "all_play_win_pct": 0.291,
-        "points_per_week": 112.64,
-        "average_opponent_points": 143.7,
+        "luck_wins": -2.222,
+        "all_play_win_pct": 0.302,
+        "points_per_week": 113.68,
+        "average_opponent_points": 140.77,
         "all_play_rank": 8,
-        "luck_rank": 8,
+        "luck_rank": 9,
         "unluckiest_rank": 1,
-        "schedule_strength_rank": 1
+        "schedule_strength_rank": 2
       },
       {
         "season": "2026",
@@ -5763,18 +5843,18 @@
         "display_name": "Jordansm12",
         "current_roster_id": 6,
         "current_team_name": "McCaffrican Americans",
-        "weeks": 13,
-        "actual_wins": 4,
+        "weeks": 14,
+        "actual_wins": 5,
         "actual_losses": 9,
         "actual_ties": 0,
-        "actual_win_equivalents": 4,
-        "all_play_wins": 25,
-        "all_play_losses": 92,
+        "actual_win_equivalents": 5,
+        "all_play_wins": 30,
+        "all_play_losses": 96,
         "all_play_ties": 0,
-        "expected_wins": 2.778,
-        "points_for": 1281.32,
-        "points_against": 1666.96,
-        "opponent_points_sum": 1666.96,
+        "expected_wins": 3.333,
+        "points_for": 1435.74,
+        "points_against": 1767.42,
+        "opponent_points_sum": 1767.42,
         "weekly": [
           {
             "week": 1,
@@ -5905,16 +5985,26 @@
             "all_play_losses": 7,
             "all_play_ties": 0,
             "expected_wins": 0.222
+          },
+          {
+            "week": 14,
+            "points": 154.42,
+            "opponent_points": 100.46,
+            "actual_result": "win",
+            "all_play_wins": 5,
+            "all_play_losses": 4,
+            "all_play_ties": 0,
+            "expected_wins": 0.556
           }
         ],
-        "luck_wins": 1.222,
-        "all_play_win_pct": 0.214,
-        "points_per_week": 98.56,
-        "average_opponent_points": 128.23,
+        "luck_wins": 1.667,
+        "all_play_win_pct": 0.238,
+        "points_per_week": 102.55,
+        "average_opponent_points": 126.24,
         "all_play_rank": 9,
         "luck_rank": 1,
-        "unluckiest_rank": 8,
-        "schedule_strength_rank": 5
+        "unluckiest_rank": 9,
+        "schedule_strength_rank": 8
       },
       {
         "season": "2026",
@@ -5923,18 +6013,18 @@
         "display_name": "colemueller1010",
         "current_roster_id": 3,
         "current_team_name": "Third Down Syndrome",
-        "weeks": 13,
+        "weeks": 14,
         "actual_wins": 3,
-        "actual_losses": 10,
+        "actual_losses": 11,
         "actual_ties": 0,
         "actual_win_equivalents": 3,
-        "all_play_wins": 22,
-        "all_play_losses": 95,
+        "all_play_wins": 23,
+        "all_play_losses": 103,
         "all_play_ties": 0,
-        "expected_wins": 2.444,
-        "points_for": 1285.26,
-        "points_against": 1844.96,
-        "opponent_points_sum": 1844.96,
+        "expected_wins": 2.556,
+        "points_for": 1387.1,
+        "points_against": 2003.34,
+        "opponent_points_sum": 2003.34,
         "weekly": [
           {
             "week": 1,
@@ -6065,16 +6155,26 @@
             "all_play_losses": 9,
             "all_play_ties": 0,
             "expected_wins": 0
+          },
+          {
+            "week": 14,
+            "points": 101.84,
+            "opponent_points": 158.38,
+            "actual_result": "loss",
+            "all_play_wins": 1,
+            "all_play_losses": 8,
+            "all_play_ties": 0,
+            "expected_wins": 0.111
           }
         ],
-        "luck_wins": 0.556,
-        "all_play_win_pct": 0.188,
-        "points_per_week": 98.87,
-        "average_opponent_points": 141.92,
+        "luck_wins": 0.444,
+        "all_play_win_pct": 0.183,
+        "points_per_week": 99.08,
+        "average_opponent_points": 143.1,
         "all_play_rank": 10,
-        "luck_rank": 3,
+        "luck_rank": 4,
         "unluckiest_rank": 6,
-        "schedule_strength_rank": 2
+        "schedule_strength_rank": 1
       }
     ],
     "career": [
@@ -6089,22 +6189,22 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
+        "weeks": 42,
         "actual_wins": 28,
-        "actual_losses": 13,
+        "actual_losses": 14,
         "actual_ties": 0,
         "actual_win_equivalents": 28,
-        "all_play_wins": 278,
-        "all_play_losses": 91,
+        "all_play_wins": 285,
+        "all_play_losses": 93,
         "all_play_ties": 0,
-        "expected_wins": 30.889,
-        "points_for": 6279.88,
-        "points_against": 5362.92,
-        "opponent_points_sum": 5362.92,
-        "luck_wins": -2.889,
-        "all_play_win_pct": 0.753,
-        "points_per_week": 153.17,
-        "average_opponent_points": 130.8,
+        "expected_wins": 31.667,
+        "points_for": 6451.34,
+        "points_against": 5540.48,
+        "opponent_points_sum": 5540.48,
+        "luck_wins": -3.667,
+        "all_play_win_pct": 0.754,
+        "points_per_week": 153.6,
+        "average_opponent_points": 131.92,
         "all_play_rank": 1,
         "luck_rank": 8,
         "unluckiest_rank": 3,
@@ -6121,26 +6221,26 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
-        "actual_wins": 34,
+        "weeks": 42,
+        "actual_wins": 35,
         "actual_losses": 7,
         "actual_ties": 0,
-        "actual_win_equivalents": 34,
-        "all_play_wins": 264,
-        "all_play_losses": 105,
+        "actual_win_equivalents": 35,
+        "all_play_wins": 272,
+        "all_play_losses": 106,
         "all_play_ties": 0,
-        "expected_wins": 29.334,
-        "points_for": 6082.62,
-        "points_against": 5023.02,
-        "opponent_points_sum": 5023.02,
-        "luck_wins": 4.666,
-        "all_play_win_pct": 0.715,
-        "points_per_week": 148.36,
-        "average_opponent_points": 122.51,
+        "expected_wins": 30.223,
+        "points_for": 6260.18,
+        "points_against": 5194.48,
+        "opponent_points_sum": 5194.48,
+        "luck_wins": 4.777,
+        "all_play_win_pct": 0.72,
+        "points_per_week": 149.05,
+        "average_opponent_points": 123.68,
         "all_play_rank": 2,
         "luck_rank": 1,
         "unluckiest_rank": 10,
-        "schedule_strength_rank": 10
+        "schedule_strength_rank": 9
       },
       {
         "owner_key": "user:1131294900231815168",
@@ -6153,26 +6253,26 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
-        "actual_wins": 28,
+        "weeks": 42,
+        "actual_wins": 29,
         "actual_losses": 13,
         "actual_ties": 0,
-        "actual_win_equivalents": 28,
-        "all_play_wins": 242,
+        "actual_win_equivalents": 29,
+        "all_play_wins": 251,
         "all_play_losses": 127,
         "all_play_ties": 0,
-        "expected_wins": 26.889,
-        "points_for": 5953.4,
-        "points_against": 5040.12,
-        "opponent_points_sum": 5040.12,
+        "expected_wins": 27.889,
+        "points_for": 6135.54,
+        "points_against": 5146.36,
+        "opponent_points_sum": 5146.36,
         "luck_wins": 1.111,
-        "all_play_win_pct": 0.656,
-        "points_per_week": 145.2,
-        "average_opponent_points": 122.93,
+        "all_play_win_pct": 0.664,
+        "points_per_week": 146.08,
+        "average_opponent_points": 122.53,
         "all_play_rank": 3,
-        "luck_rank": 5,
-        "unluckiest_rank": 6,
-        "schedule_strength_rank": 9
+        "luck_rank": 4,
+        "unluckiest_rank": 7,
+        "schedule_strength_rank": 10
       },
       {
         "owner_key": "user:859906411432366080",
@@ -6185,26 +6285,26 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
+        "weeks": 42,
         "actual_wins": 24,
-        "actual_losses": 17,
+        "actual_losses": 18,
         "actual_ties": 0,
         "actual_win_equivalents": 24,
-        "all_play_wins": 204,
-        "all_play_losses": 165,
+        "all_play_wins": 207,
+        "all_play_losses": 171,
         "all_play_ties": 0,
-        "expected_wins": 22.666,
-        "points_for": 5494.1,
-        "points_against": 5234.52,
-        "opponent_points_sum": 5234.52,
-        "luck_wins": 1.334,
-        "all_play_win_pct": 0.553,
-        "points_per_week": 134,
-        "average_opponent_points": 127.67,
+        "expected_wins": 22.999,
+        "points_for": 5600.34,
+        "points_against": 5416.66,
+        "opponent_points_sum": 5416.66,
+        "luck_wins": 1.001,
+        "all_play_win_pct": 0.548,
+        "points_per_week": 133.34,
+        "average_opponent_points": 128.97,
         "all_play_rank": 4,
-        "luck_rank": 4,
-        "unluckiest_rank": 7,
-        "schedule_strength_rank": 8
+        "luck_rank": 6,
+        "unluckiest_rank": 5,
+        "schedule_strength_rank": 7
       },
       {
         "owner_key": "user:1129875387229560832",
@@ -6217,26 +6317,26 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
+        "weeks": 42,
         "actual_wins": 17,
-        "actual_losses": 24,
+        "actual_losses": 25,
         "actual_ties": 0,
         "actual_win_equivalents": 17,
-        "all_play_wins": 164,
-        "all_play_losses": 205,
+        "all_play_wins": 166,
+        "all_play_losses": 212,
         "all_play_ties": 0,
-        "expected_wins": 18.223,
-        "points_for": 5065.96,
-        "points_against": 5248.6,
-        "opponent_points_sum": 5248.6,
-        "luck_wins": -1.223,
-        "all_play_win_pct": 0.444,
-        "points_per_week": 123.56,
-        "average_opponent_points": 128.01,
+        "expected_wins": 18.445,
+        "points_for": 5168.56,
+        "points_against": 5375.84,
+        "opponent_points_sum": 5375.84,
+        "luck_wins": -1.445,
+        "all_play_win_pct": 0.439,
+        "points_per_week": 123.06,
+        "average_opponent_points": 128,
         "all_play_rank": 5,
         "luck_rank": 7,
         "unluckiest_rank": 4,
-        "schedule_strength_rank": 7
+        "schedule_strength_rank": 8
       },
       {
         "owner_key": "user:1129877684336578560",
@@ -6249,22 +6349,22 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
-        "actual_wins": 12,
+        "weeks": 42,
+        "actual_wins": 13,
         "actual_losses": 29,
         "actual_ties": 0,
-        "actual_win_equivalents": 12,
-        "all_play_wins": 150,
-        "all_play_losses": 219,
+        "actual_win_equivalents": 13,
+        "all_play_wins": 154,
+        "all_play_losses": 224,
         "all_play_ties": 0,
-        "expected_wins": 16.667,
-        "points_for": 5061.62,
-        "points_against": 5632.62,
-        "opponent_points_sum": 5632.62,
-        "luck_wins": -4.667,
+        "expected_wins": 17.111,
+        "points_for": 5188.86,
+        "points_against": 5735.22,
+        "opponent_points_sum": 5735.22,
+        "luck_wins": -4.111,
         "all_play_win_pct": 0.407,
-        "points_per_week": 123.45,
-        "average_opponent_points": 137.38,
+        "points_per_week": 123.54,
+        "average_opponent_points": 136.55,
         "all_play_rank": 6,
         "luck_rank": 10,
         "unluckiest_rank": 1,
@@ -6281,58 +6381,26 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
-        "actual_wins": 17,
+        "weeks": 42,
+        "actual_wins": 18,
         "actual_losses": 24,
         "actual_ties": 0,
-        "actual_win_equivalents": 17,
-        "all_play_wins": 146,
-        "all_play_losses": 223,
-        "all_play_ties": 0,
-        "expected_wins": 16.223,
-        "points_for": 4903.78,
-        "points_against": 5316.98,
-        "opponent_points_sum": 5316.98,
-        "luck_wins": 0.777,
-        "all_play_win_pct": 0.396,
-        "points_per_week": 119.6,
-        "average_opponent_points": 129.68,
-        "all_play_rank": 7,
-        "luck_rank": 6,
-        "unluckiest_rank": 5,
-        "schedule_strength_rank": 6
-      },
-      {
-        "owner_key": "user:1129909167751426048",
-        "owner_id": "1129909167751426048",
-        "display_name": "DuggyP",
-        "current_roster_id": 5,
-        "current_team_name": "BING BONG",
-        "seasons": [
-          "2024",
-          "2025",
-          "2026"
-        ],
-        "weeks": 41,
-        "actual_wins": 18,
-        "actual_losses": 23,
-        "actual_ties": 0,
         "actual_win_equivalents": 18,
-        "all_play_wins": 143,
+        "all_play_wins": 152,
         "all_play_losses": 226,
         "all_play_ties": 0,
-        "expected_wins": 15.889,
-        "points_for": 4982.34,
-        "points_against": 5319.04,
-        "opponent_points_sum": 5319.04,
-        "luck_wins": 2.111,
-        "all_play_win_pct": 0.388,
-        "points_per_week": 121.52,
-        "average_opponent_points": 129.73,
-        "all_play_rank": 8,
-        "luck_rank": 3,
-        "unluckiest_rank": 8,
-        "schedule_strength_rank": 5
+        "expected_wins": 16.89,
+        "points_for": 5062.16,
+        "points_against": 5418.82,
+        "opponent_points_sum": 5418.82,
+        "luck_wins": 1.11,
+        "all_play_win_pct": 0.402,
+        "points_per_week": 120.53,
+        "average_opponent_points": 129.02,
+        "all_play_rank": 7,
+        "luck_rank": 5,
+        "unluckiest_rank": 6,
+        "schedule_strength_rank": 6
       },
       {
         "owner_key": "user:1008209629677158400",
@@ -6345,25 +6413,57 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
-        "actual_wins": 18,
+        "weeks": 42,
+        "actual_wins": 19,
         "actual_losses": 23,
         "actual_ties": 0,
-        "actual_win_equivalents": 18,
-        "all_play_wins": 140,
-        "all_play_losses": 229,
+        "actual_win_equivalents": 19,
+        "all_play_wins": 145,
+        "all_play_losses": 233,
         "all_play_ties": 0,
-        "expected_wins": 15.556,
-        "points_for": 4782.92,
-        "points_against": 5337.16,
-        "opponent_points_sum": 5337.16,
-        "luck_wins": 2.444,
-        "all_play_win_pct": 0.379,
-        "points_per_week": 116.66,
-        "average_opponent_points": 130.17,
-        "all_play_rank": 9,
+        "expected_wins": 16.111,
+        "points_for": 4937.34,
+        "points_against": 5437.62,
+        "opponent_points_sum": 5437.62,
+        "luck_wins": 2.889,
+        "all_play_win_pct": 0.384,
+        "points_per_week": 117.56,
+        "average_opponent_points": 129.47,
+        "all_play_rank": 8,
         "luck_rank": 2,
         "unluckiest_rank": 9,
+        "schedule_strength_rank": 5
+      },
+      {
+        "owner_key": "user:1129909167751426048",
+        "owner_id": "1129909167751426048",
+        "display_name": "DuggyP",
+        "current_roster_id": 5,
+        "current_team_name": "BING BONG",
+        "seasons": [
+          "2024",
+          "2025",
+          "2026"
+        ],
+        "weeks": 42,
+        "actual_wins": 18,
+        "actual_losses": 24,
+        "actual_ties": 0,
+        "actual_win_equivalents": 18,
+        "all_play_wins": 143,
+        "all_play_losses": 235,
+        "all_play_ties": 0,
+        "expected_wins": 15.889,
+        "points_for": 5082.8,
+        "points_against": 5473.46,
+        "opponent_points_sum": 5473.46,
+        "luck_wins": 2.111,
+        "all_play_win_pct": 0.378,
+        "points_per_week": 121.02,
+        "average_opponent_points": 130.32,
+        "all_play_rank": 9,
+        "luck_rank": 3,
+        "unluckiest_rank": 8,
         "schedule_strength_rank": 4
       },
       {
@@ -6377,22 +6477,22 @@
           "2025",
           "2026"
         ],
-        "weeks": 41,
+        "weeks": 42,
         "actual_wins": 9,
-        "actual_losses": 32,
+        "actual_losses": 33,
         "actual_ties": 0,
         "actual_win_equivalents": 9,
-        "all_play_wins": 114,
-        "all_play_losses": 255,
+        "all_play_wins": 115,
+        "all_play_losses": 263,
         "all_play_ties": 0,
-        "expected_wins": 12.666,
-        "points_for": 4605.34,
-        "points_against": 5696.98,
-        "opponent_points_sum": 5696.98,
-        "luck_wins": -3.666,
-        "all_play_win_pct": 0.309,
-        "points_per_week": 112.33,
-        "average_opponent_points": 138.95,
+        "expected_wins": 12.778,
+        "points_for": 4707.18,
+        "points_against": 5855.36,
+        "opponent_points_sum": 5855.36,
+        "luck_wins": -3.778,
+        "all_play_win_pct": 0.304,
+        "points_per_week": 112.08,
+        "average_opponent_points": 139.41,
         "all_play_rank": 10,
         "luck_rank": 9,
         "unluckiest_rank": 2,
@@ -6556,13 +6656,13 @@
           "current_roster_id": 8,
           "current_team_name": "PurpleRhane"
         },
-        "games": 7,
+        "games": 8,
         "wins_1": 3,
-        "wins_2": 4,
+        "wins_2": 5,
         "ties": 0,
-        "points_1": 868.68,
-        "points_2": 920.94,
-        "average_margin": 28.59,
+        "points_1": 970.52,
+        "points_2": 1079.32,
+        "average_margin": 32.09,
         "postseason_meetings": 2,
         "one_score_games": 1,
         "series_leader": {
@@ -6573,7 +6673,7 @@
           "current_team_name": "PurpleRhane"
         },
         "rivalry_type": "Playoff Blood Feud",
-        "rivalry_score": 73.56,
+        "rivalry_score": 73.7,
         "closest_meeting": {
           "season": "2025",
           "week": 2,
@@ -6673,6 +6773,17 @@
             "points_2": 164.18,
             "winner_owner_key": "user:1131304330881077248",
             "margin": 59.18
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "Third Down Syndrome",
+            "team_2_name_at_time": "PurpleRhane",
+            "points_1": 101.84,
+            "points_2": 158.38,
+            "winner_owner_key": "user:1131304330881077248",
+            "margin": 56.54
           }
         ],
         "rivalry_rank": 2
@@ -6815,121 +6926,6 @@
         "rivalry_rank": 3
       },
       {
-        "rivalry_id": "user:1131294900231815168__user:859906411432366080",
-        "owner_1": {
-          "owner_key": "user:1131294900231815168",
-          "owner_id": "1131294900231815168",
-          "display_name": "CalJansen",
-          "current_roster_id": 7,
-          "current_team_name": "I Chase Brown People"
-        },
-        "owner_2": {
-          "owner_key": "user:859906411432366080",
-          "owner_id": "859906411432366080",
-          "display_name": "kuntlicker5",
-          "current_roster_id": 9,
-          "current_team_name": "The Crusty CreamPies"
-        },
-        "games": 5,
-        "wins_1": 3,
-        "wins_2": 2,
-        "ties": 0,
-        "points_1": 711.72,
-        "points_2": 688.62,
-        "average_margin": 19.2,
-        "postseason_meetings": 1,
-        "one_score_games": 1,
-        "series_leader": {
-          "owner_key": "user:1131294900231815168",
-          "owner_id": "1131294900231815168",
-          "display_name": "CalJansen",
-          "current_roster_id": 7,
-          "current_team_name": "I Chase Brown People"
-        },
-        "rivalry_type": "Dead-Even Rivalry",
-        "rivalry_score": 63,
-        "closest_meeting": {
-          "season": "2025",
-          "week": 16,
-          "phase": "postseason",
-          "team_1_name_at_time": "I Chase Brown People",
-          "team_2_name_at_time": "The Crusty CreamPies",
-          "points_1": 161.92,
-          "points_2": 156.06,
-          "winner_owner_key": "user:1131294900231815168",
-          "margin": 5.86
-        },
-        "biggest_blowout": {
-          "season": "2025",
-          "week": 11,
-          "phase": "regular",
-          "team_1_name_at_time": "I Chase Brown People",
-          "team_2_name_at_time": "The Crusty CreamPies",
-          "points_1": 149.12,
-          "points_2": 122.02,
-          "winner_owner_key": "user:1131294900231815168",
-          "margin": 27.1
-        },
-        "meetings": [
-          {
-            "season": "2024",
-            "week": 6,
-            "phase": "regular",
-            "team_1_name_at_time": "Calmydia",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 104.32,
-            "points_2": 119.36,
-            "winner_owner_key": "user:859906411432366080",
-            "margin": 15.04
-          },
-          {
-            "season": "2025",
-            "week": 2,
-            "phase": "regular",
-            "team_1_name_at_time": "I Chase Brown People",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 148.24,
-            "points_2": 121.64,
-            "winner_owner_key": "user:1131294900231815168",
-            "margin": 26.6
-          },
-          {
-            "season": "2025",
-            "week": 11,
-            "phase": "regular",
-            "team_1_name_at_time": "I Chase Brown People",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 149.12,
-            "points_2": 122.02,
-            "winner_owner_key": "user:1131294900231815168",
-            "margin": 27.1
-          },
-          {
-            "season": "2025",
-            "week": 16,
-            "phase": "postseason",
-            "team_1_name_at_time": "I Chase Brown People",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 161.92,
-            "points_2": 156.06,
-            "winner_owner_key": "user:1131294900231815168",
-            "margin": 5.86
-          },
-          {
-            "season": "2026",
-            "week": 5,
-            "phase": "regular",
-            "team_1_name_at_time": "I Chase Brown People",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 148.12,
-            "points_2": 169.54,
-            "winner_owner_key": "user:859906411432366080",
-            "margin": 21.42
-          }
-        ],
-        "rivalry_rank": 4
-      },
-      {
         "rivalry_id": "user:1008209629677158400__user:1129877684336578560",
         "owner_1": {
           "owner_key": "user:1008209629677158400",
@@ -7064,7 +7060,7 @@
             "margin": 3.48
           }
         ],
-        "rivalry_rank": 5
+        "rivalry_rank": 4
       },
       {
         "rivalry_id": "user:1129875387229560832__user:1129909167751426048",
@@ -7184,7 +7180,7 @@
             "margin": 10.64
           }
         ],
-        "rivalry_rank": 6
+        "rivalry_rank": 5
       },
       {
         "rivalry_id": "user:1008209629677158400__user:1131304330881077248",
@@ -7282,6 +7278,132 @@
             "margin": 8.22
           }
         ],
+        "rivalry_rank": 6
+      },
+      {
+        "rivalry_id": "user:1131294900231815168__user:859906411432366080",
+        "owner_1": {
+          "owner_key": "user:1131294900231815168",
+          "owner_id": "1131294900231815168",
+          "display_name": "CalJansen",
+          "current_roster_id": 7,
+          "current_team_name": "I Chase Brown People"
+        },
+        "owner_2": {
+          "owner_key": "user:859906411432366080",
+          "owner_id": "859906411432366080",
+          "display_name": "kuntlicker5",
+          "current_roster_id": 9,
+          "current_team_name": "The Crusty CreamPies"
+        },
+        "games": 6,
+        "wins_1": 4,
+        "wins_2": 2,
+        "ties": 0,
+        "points_1": 893.86,
+        "points_2": 794.86,
+        "average_margin": 28.65,
+        "postseason_meetings": 1,
+        "one_score_games": 1,
+        "series_leader": {
+          "owner_key": "user:1131294900231815168",
+          "owner_id": "1131294900231815168",
+          "display_name": "CalJansen",
+          "current_roster_id": 7,
+          "current_team_name": "I Chase Brown People"
+        },
+        "rivalry_type": "Classic Rivalry",
+        "rivalry_score": 58.76,
+        "closest_meeting": {
+          "season": "2025",
+          "week": 16,
+          "phase": "postseason",
+          "team_1_name_at_time": "I Chase Brown People",
+          "team_2_name_at_time": "The Crusty CreamPies",
+          "points_1": 161.92,
+          "points_2": 156.06,
+          "winner_owner_key": "user:1131294900231815168",
+          "margin": 5.86
+        },
+        "biggest_blowout": {
+          "season": "2026",
+          "week": 14,
+          "phase": "regular",
+          "team_1_name_at_time": "I Chase Brown People",
+          "team_2_name_at_time": "The Crusty CreamPies",
+          "points_1": 182.14,
+          "points_2": 106.24,
+          "winner_owner_key": "user:1131294900231815168",
+          "margin": 75.9
+        },
+        "meetings": [
+          {
+            "season": "2024",
+            "week": 6,
+            "phase": "regular",
+            "team_1_name_at_time": "Calmydia",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 104.32,
+            "points_2": 119.36,
+            "winner_owner_key": "user:859906411432366080",
+            "margin": 15.04
+          },
+          {
+            "season": "2025",
+            "week": 2,
+            "phase": "regular",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 148.24,
+            "points_2": 121.64,
+            "winner_owner_key": "user:1131294900231815168",
+            "margin": 26.6
+          },
+          {
+            "season": "2025",
+            "week": 11,
+            "phase": "regular",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 149.12,
+            "points_2": 122.02,
+            "winner_owner_key": "user:1131294900231815168",
+            "margin": 27.1
+          },
+          {
+            "season": "2025",
+            "week": 16,
+            "phase": "postseason",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 161.92,
+            "points_2": 156.06,
+            "winner_owner_key": "user:1131294900231815168",
+            "margin": 5.86
+          },
+          {
+            "season": "2026",
+            "week": 5,
+            "phase": "regular",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 148.12,
+            "points_2": 169.54,
+            "winner_owner_key": "user:859906411432366080",
+            "margin": 21.42
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 182.14,
+            "points_2": 106.24,
+            "winner_owner_key": "user:1131294900231815168",
+            "margin": 75.9
+          }
+        ],
         "rivalry_rank": 7
       },
       {
@@ -7300,18 +7422,24 @@
           "current_roster_id": 2,
           "current_team_name": "Cam dog"
         },
-        "games": 4,
+        "games": 5,
         "wins_1": 2,
-        "wins_2": 2,
+        "wins_2": 3,
         "ties": 0,
-        "points_1": 509.86,
-        "points_2": 493.84,
-        "average_margin": 21.97,
+        "points_1": 612.46,
+        "points_2": 621.08,
+        "average_margin": 22.51,
         "postseason_meetings": 0,
         "one_score_games": 1,
-        "series_leader": null,
+        "series_leader": {
+          "owner_key": "user:1129877684336578560",
+          "owner_id": "1129877684336578560",
+          "display_name": "cjosiecki",
+          "current_roster_id": 2,
+          "current_team_name": "Cam dog"
+        },
         "rivalry_type": "Dead-Even Rivalry",
-        "rivalry_score": 56.27,
+        "rivalry_score": 55.93,
         "closest_meeting": {
           "season": "2025",
           "week": 12,
@@ -7378,9 +7506,135 @@
             "points_2": 147.78,
             "winner_owner_key": "user:1129877684336578560",
             "margin": 28.3
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "Imperialist Junta",
+            "team_2_name_at_time": "Cam dog",
+            "points_1": 102.6,
+            "points_2": 127.24,
+            "winner_owner_key": "user:1129877684336578560",
+            "margin": 24.64
           }
         ],
         "rivalry_rank": 8
+      },
+      {
+        "rivalry_id": "user:1129897778072649728__user:937819151345799168",
+        "owner_1": {
+          "owner_key": "user:1129897778072649728",
+          "owner_id": "1129897778072649728",
+          "display_name": "jfrelich",
+          "current_roster_id": 4,
+          "current_team_name": "Raw Dawgs"
+        },
+        "owner_2": {
+          "owner_key": "user:937819151345799168",
+          "owner_id": "937819151345799168",
+          "display_name": "gsugerman",
+          "current_roster_id": 10,
+          "current_team_name": "Sugerdaddy"
+        },
+        "games": 5,
+        "wins_1": 4,
+        "wins_2": 1,
+        "ties": 0,
+        "points_1": 838.84,
+        "points_2": 762.46,
+        "average_margin": 15.56,
+        "postseason_meetings": 1,
+        "one_score_games": 2,
+        "series_leader": {
+          "owner_key": "user:1129897778072649728",
+          "owner_id": "1129897778072649728",
+          "display_name": "jfrelich",
+          "current_roster_id": 4,
+          "current_team_name": "Raw Dawgs"
+        },
+        "rivalry_type": "One-Sided Feud",
+        "rivalry_score": 55.27,
+        "closest_meeting": {
+          "season": "2026",
+          "week": 5,
+          "phase": "regular",
+          "team_1_name_at_time": "Raw Dawgs",
+          "team_2_name_at_time": "Sugerdaddy",
+          "points_1": 167.6,
+          "points_2": 168.32,
+          "winner_owner_key": "user:937819151345799168",
+          "margin": 0.72
+        },
+        "biggest_blowout": {
+          "season": "2025",
+          "week": 9,
+          "phase": "regular",
+          "team_1_name_at_time": "Purdy Boys",
+          "team_2_name_at_time": "Sugerdaddy",
+          "points_1": 161.68,
+          "points_2": 131.72,
+          "winner_owner_key": "user:1129897778072649728",
+          "margin": 29.96
+        },
+        "meetings": [
+          {
+            "season": "2024",
+            "week": 6,
+            "phase": "regular",
+            "team_1_name_at_time": "Purdy Boys",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 163.7,
+            "points_2": 137.36,
+            "winner_owner_key": "user:1129897778072649728",
+            "margin": 26.34
+          },
+          {
+            "season": "2025",
+            "week": 9,
+            "phase": "regular",
+            "team_1_name_at_time": "Purdy Boys",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 161.68,
+            "points_2": 131.72,
+            "winner_owner_key": "user:1129897778072649728",
+            "margin": 29.96
+          },
+          {
+            "season": "2025",
+            "week": 16,
+            "phase": "postseason",
+            "team_1_name_at_time": "Purdy Boys",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 168.3,
+            "points_2": 153.6,
+            "winner_owner_key": "user:1129897778072649728",
+            "margin": 14.7
+          },
+          {
+            "season": "2026",
+            "week": 5,
+            "phase": "regular",
+            "team_1_name_at_time": "Raw Dawgs",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 167.6,
+            "points_2": 168.32,
+            "winner_owner_key": "user:937819151345799168",
+            "margin": 0.72
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "Raw Dawgs",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 177.56,
+            "points_2": 171.46,
+            "winner_owner_key": "user:1129897778072649728",
+            "margin": 6.1
+          }
+        ],
+        "rivalry_rank": 9
       },
       {
         "rivalry_id": "user:1129877684336578560__user:1129881968960901120",
@@ -7476,121 +7730,6 @@
             "points_2": 123.56,
             "winner_owner_key": "user:1129881968960901120",
             "margin": 10.84
-          }
-        ],
-        "rivalry_rank": 9
-      },
-      {
-        "rivalry_id": "user:1129897778072649728__user:1131294900231815168",
-        "owner_1": {
-          "owner_key": "user:1129897778072649728",
-          "owner_id": "1129897778072649728",
-          "display_name": "jfrelich",
-          "current_roster_id": 4,
-          "current_team_name": "Raw Dawgs"
-        },
-        "owner_2": {
-          "owner_key": "user:1131294900231815168",
-          "owner_id": "1131294900231815168",
-          "display_name": "CalJansen",
-          "current_roster_id": 7,
-          "current_team_name": "I Chase Brown People"
-        },
-        "games": 5,
-        "wins_1": 3,
-        "wins_2": 2,
-        "ties": 0,
-        "points_1": 628.04,
-        "points_2": 695.34,
-        "average_margin": 32.42,
-        "postseason_meetings": 1,
-        "one_score_games": 0,
-        "series_leader": {
-          "owner_key": "user:1129897778072649728",
-          "owner_id": "1129897778072649728",
-          "display_name": "jfrelich",
-          "current_roster_id": 4,
-          "current_team_name": "Raw Dawgs"
-        },
-        "rivalry_type": "Dead-Even Rivalry",
-        "rivalry_score": 54.74,
-        "closest_meeting": {
-          "season": "2026",
-          "week": 6,
-          "phase": "regular",
-          "team_1_name_at_time": "Raw Dawgs",
-          "team_2_name_at_time": "I Chase Brown People",
-          "points_1": 134.16,
-          "points_2": 123.26,
-          "winner_owner_key": "user:1129897778072649728",
-          "margin": 10.9
-        },
-        "biggest_blowout": {
-          "season": "2025",
-          "week": 14,
-          "phase": "regular",
-          "team_1_name_at_time": "Purdy Boys",
-          "team_2_name_at_time": "I Chase Brown People",
-          "points_1": 81.16,
-          "points_2": 175.84,
-          "winner_owner_key": "user:1131294900231815168",
-          "margin": 94.68
-        },
-        "meetings": [
-          {
-            "season": "2024",
-            "week": 7,
-            "phase": "regular",
-            "team_1_name_at_time": "Purdy Boys",
-            "team_2_name_at_time": "Calmydia",
-            "points_1": 105.54,
-            "points_2": 85.04,
-            "winner_owner_key": "user:1129897778072649728",
-            "margin": 20.5
-          },
-          {
-            "season": "2025",
-            "week": 5,
-            "phase": "regular",
-            "team_1_name_at_time": "Purdy Boys",
-            "team_2_name_at_time": "I Chase Brown People",
-            "points_1": 168.62,
-            "points_2": 152.62,
-            "winner_owner_key": "user:1129897778072649728",
-            "margin": 16
-          },
-          {
-            "season": "2025",
-            "week": 14,
-            "phase": "regular",
-            "team_1_name_at_time": "Purdy Boys",
-            "team_2_name_at_time": "I Chase Brown People",
-            "points_1": 81.16,
-            "points_2": 175.84,
-            "winner_owner_key": "user:1131294900231815168",
-            "margin": 94.68
-          },
-          {
-            "season": "2025",
-            "week": 17,
-            "phase": "postseason",
-            "team_1_name_at_time": "Purdy Boys",
-            "team_2_name_at_time": "I Chase Brown People",
-            "points_1": 138.56,
-            "points_2": 158.58,
-            "winner_owner_key": "user:1131294900231815168",
-            "margin": 20.02
-          },
-          {
-            "season": "2026",
-            "week": 6,
-            "phase": "regular",
-            "team_1_name_at_time": "Raw Dawgs",
-            "team_2_name_at_time": "I Chase Brown People",
-            "points_1": 134.16,
-            "points_2": 123.26,
-            "winner_owner_key": "user:1129897778072649728",
-            "margin": 10.9
           }
         ],
         "rivalry_rank": 10
@@ -7750,13 +7889,13 @@
           "current_roster_id": 8,
           "current_team_name": "PurpleRhane"
         },
-        "games": 7,
+        "games": 8,
         "wins_1": 3,
-        "wins_2": 4,
+        "wins_2": 5,
         "ties": 0,
-        "points_1": 868.68,
-        "points_2": 920.94,
-        "average_margin": 28.59,
+        "points_1": 970.52,
+        "points_2": 1079.32,
+        "average_margin": 32.09,
         "postseason_meetings": 2,
         "one_score_games": 1,
         "series_leader": {
@@ -7767,7 +7906,7 @@
           "current_team_name": "PurpleRhane"
         },
         "rivalry_type": "Playoff Blood Feud",
-        "rivalry_score": 73.56,
+        "rivalry_score": 73.7,
         "closest_meeting": {
           "season": "2025",
           "week": 2,
@@ -7867,6 +8006,17 @@
             "points_2": 164.18,
             "winner_owner_key": "user:1131304330881077248",
             "margin": 59.18
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "Third Down Syndrome",
+            "team_2_name_at_time": "PurpleRhane",
+            "points_1": 101.84,
+            "points_2": 158.38,
+            "winner_owner_key": "user:1131304330881077248",
+            "margin": 56.54
           }
         ],
         "rivalry_rank": 2
@@ -8009,121 +8159,6 @@
         "rivalry_rank": 3
       },
       {
-        "rivalry_id": "user:1131294900231815168__user:859906411432366080",
-        "owner_1": {
-          "owner_key": "user:1131294900231815168",
-          "owner_id": "1131294900231815168",
-          "display_name": "CalJansen",
-          "current_roster_id": 7,
-          "current_team_name": "I Chase Brown People"
-        },
-        "owner_2": {
-          "owner_key": "user:859906411432366080",
-          "owner_id": "859906411432366080",
-          "display_name": "kuntlicker5",
-          "current_roster_id": 9,
-          "current_team_name": "The Crusty CreamPies"
-        },
-        "games": 5,
-        "wins_1": 3,
-        "wins_2": 2,
-        "ties": 0,
-        "points_1": 711.72,
-        "points_2": 688.62,
-        "average_margin": 19.2,
-        "postseason_meetings": 1,
-        "one_score_games": 1,
-        "series_leader": {
-          "owner_key": "user:1131294900231815168",
-          "owner_id": "1131294900231815168",
-          "display_name": "CalJansen",
-          "current_roster_id": 7,
-          "current_team_name": "I Chase Brown People"
-        },
-        "rivalry_type": "Dead-Even Rivalry",
-        "rivalry_score": 63,
-        "closest_meeting": {
-          "season": "2025",
-          "week": 16,
-          "phase": "postseason",
-          "team_1_name_at_time": "I Chase Brown People",
-          "team_2_name_at_time": "The Crusty CreamPies",
-          "points_1": 161.92,
-          "points_2": 156.06,
-          "winner_owner_key": "user:1131294900231815168",
-          "margin": 5.86
-        },
-        "biggest_blowout": {
-          "season": "2025",
-          "week": 11,
-          "phase": "regular",
-          "team_1_name_at_time": "I Chase Brown People",
-          "team_2_name_at_time": "The Crusty CreamPies",
-          "points_1": 149.12,
-          "points_2": 122.02,
-          "winner_owner_key": "user:1131294900231815168",
-          "margin": 27.1
-        },
-        "meetings": [
-          {
-            "season": "2024",
-            "week": 6,
-            "phase": "regular",
-            "team_1_name_at_time": "Calmydia",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 104.32,
-            "points_2": 119.36,
-            "winner_owner_key": "user:859906411432366080",
-            "margin": 15.04
-          },
-          {
-            "season": "2025",
-            "week": 2,
-            "phase": "regular",
-            "team_1_name_at_time": "I Chase Brown People",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 148.24,
-            "points_2": 121.64,
-            "winner_owner_key": "user:1131294900231815168",
-            "margin": 26.6
-          },
-          {
-            "season": "2025",
-            "week": 11,
-            "phase": "regular",
-            "team_1_name_at_time": "I Chase Brown People",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 149.12,
-            "points_2": 122.02,
-            "winner_owner_key": "user:1131294900231815168",
-            "margin": 27.1
-          },
-          {
-            "season": "2025",
-            "week": 16,
-            "phase": "postseason",
-            "team_1_name_at_time": "I Chase Brown People",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 161.92,
-            "points_2": 156.06,
-            "winner_owner_key": "user:1131294900231815168",
-            "margin": 5.86
-          },
-          {
-            "season": "2026",
-            "week": 5,
-            "phase": "regular",
-            "team_1_name_at_time": "I Chase Brown People",
-            "team_2_name_at_time": "The Crusty CreamPies",
-            "points_1": 148.12,
-            "points_2": 169.54,
-            "winner_owner_key": "user:859906411432366080",
-            "margin": 21.42
-          }
-        ],
-        "rivalry_rank": 4
-      },
-      {
         "rivalry_id": "user:1008209629677158400__user:1129877684336578560",
         "owner_1": {
           "owner_key": "user:1008209629677158400",
@@ -8258,7 +8293,7 @@
             "margin": 3.48
           }
         ],
-        "rivalry_rank": 5
+        "rivalry_rank": 4
       },
       {
         "rivalry_id": "user:1129875387229560832__user:1129909167751426048",
@@ -8378,7 +8413,7 @@
             "margin": 10.64
           }
         ],
-        "rivalry_rank": 6
+        "rivalry_rank": 5
       },
       {
         "rivalry_id": "user:1008209629677158400__user:1131304330881077248",
@@ -8476,6 +8511,132 @@
             "margin": 8.22
           }
         ],
+        "rivalry_rank": 6
+      },
+      {
+        "rivalry_id": "user:1131294900231815168__user:859906411432366080",
+        "owner_1": {
+          "owner_key": "user:1131294900231815168",
+          "owner_id": "1131294900231815168",
+          "display_name": "CalJansen",
+          "current_roster_id": 7,
+          "current_team_name": "I Chase Brown People"
+        },
+        "owner_2": {
+          "owner_key": "user:859906411432366080",
+          "owner_id": "859906411432366080",
+          "display_name": "kuntlicker5",
+          "current_roster_id": 9,
+          "current_team_name": "The Crusty CreamPies"
+        },
+        "games": 6,
+        "wins_1": 4,
+        "wins_2": 2,
+        "ties": 0,
+        "points_1": 893.86,
+        "points_2": 794.86,
+        "average_margin": 28.65,
+        "postseason_meetings": 1,
+        "one_score_games": 1,
+        "series_leader": {
+          "owner_key": "user:1131294900231815168",
+          "owner_id": "1131294900231815168",
+          "display_name": "CalJansen",
+          "current_roster_id": 7,
+          "current_team_name": "I Chase Brown People"
+        },
+        "rivalry_type": "Classic Rivalry",
+        "rivalry_score": 58.76,
+        "closest_meeting": {
+          "season": "2025",
+          "week": 16,
+          "phase": "postseason",
+          "team_1_name_at_time": "I Chase Brown People",
+          "team_2_name_at_time": "The Crusty CreamPies",
+          "points_1": 161.92,
+          "points_2": 156.06,
+          "winner_owner_key": "user:1131294900231815168",
+          "margin": 5.86
+        },
+        "biggest_blowout": {
+          "season": "2026",
+          "week": 14,
+          "phase": "regular",
+          "team_1_name_at_time": "I Chase Brown People",
+          "team_2_name_at_time": "The Crusty CreamPies",
+          "points_1": 182.14,
+          "points_2": 106.24,
+          "winner_owner_key": "user:1131294900231815168",
+          "margin": 75.9
+        },
+        "meetings": [
+          {
+            "season": "2024",
+            "week": 6,
+            "phase": "regular",
+            "team_1_name_at_time": "Calmydia",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 104.32,
+            "points_2": 119.36,
+            "winner_owner_key": "user:859906411432366080",
+            "margin": 15.04
+          },
+          {
+            "season": "2025",
+            "week": 2,
+            "phase": "regular",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 148.24,
+            "points_2": 121.64,
+            "winner_owner_key": "user:1131294900231815168",
+            "margin": 26.6
+          },
+          {
+            "season": "2025",
+            "week": 11,
+            "phase": "regular",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 149.12,
+            "points_2": 122.02,
+            "winner_owner_key": "user:1131294900231815168",
+            "margin": 27.1
+          },
+          {
+            "season": "2025",
+            "week": 16,
+            "phase": "postseason",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 161.92,
+            "points_2": 156.06,
+            "winner_owner_key": "user:1131294900231815168",
+            "margin": 5.86
+          },
+          {
+            "season": "2026",
+            "week": 5,
+            "phase": "regular",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 148.12,
+            "points_2": 169.54,
+            "winner_owner_key": "user:859906411432366080",
+            "margin": 21.42
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "I Chase Brown People",
+            "team_2_name_at_time": "The Crusty CreamPies",
+            "points_1": 182.14,
+            "points_2": 106.24,
+            "winner_owner_key": "user:1131294900231815168",
+            "margin": 75.9
+          }
+        ],
         "rivalry_rank": 7
       },
       {
@@ -8494,18 +8655,24 @@
           "current_roster_id": 2,
           "current_team_name": "Cam dog"
         },
-        "games": 4,
+        "games": 5,
         "wins_1": 2,
-        "wins_2": 2,
+        "wins_2": 3,
         "ties": 0,
-        "points_1": 509.86,
-        "points_2": 493.84,
-        "average_margin": 21.97,
+        "points_1": 612.46,
+        "points_2": 621.08,
+        "average_margin": 22.51,
         "postseason_meetings": 0,
         "one_score_games": 1,
-        "series_leader": null,
+        "series_leader": {
+          "owner_key": "user:1129877684336578560",
+          "owner_id": "1129877684336578560",
+          "display_name": "cjosiecki",
+          "current_roster_id": 2,
+          "current_team_name": "Cam dog"
+        },
         "rivalry_type": "Dead-Even Rivalry",
-        "rivalry_score": 56.27,
+        "rivalry_score": 55.93,
         "closest_meeting": {
           "season": "2025",
           "week": 12,
@@ -8572,9 +8739,135 @@
             "points_2": 147.78,
             "winner_owner_key": "user:1129877684336578560",
             "margin": 28.3
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "Imperialist Junta",
+            "team_2_name_at_time": "Cam dog",
+            "points_1": 102.6,
+            "points_2": 127.24,
+            "winner_owner_key": "user:1129877684336578560",
+            "margin": 24.64
           }
         ],
         "rivalry_rank": 8
+      },
+      {
+        "rivalry_id": "user:1129897778072649728__user:937819151345799168",
+        "owner_1": {
+          "owner_key": "user:1129897778072649728",
+          "owner_id": "1129897778072649728",
+          "display_name": "jfrelich",
+          "current_roster_id": 4,
+          "current_team_name": "Raw Dawgs"
+        },
+        "owner_2": {
+          "owner_key": "user:937819151345799168",
+          "owner_id": "937819151345799168",
+          "display_name": "gsugerman",
+          "current_roster_id": 10,
+          "current_team_name": "Sugerdaddy"
+        },
+        "games": 5,
+        "wins_1": 4,
+        "wins_2": 1,
+        "ties": 0,
+        "points_1": 838.84,
+        "points_2": 762.46,
+        "average_margin": 15.56,
+        "postseason_meetings": 1,
+        "one_score_games": 2,
+        "series_leader": {
+          "owner_key": "user:1129897778072649728",
+          "owner_id": "1129897778072649728",
+          "display_name": "jfrelich",
+          "current_roster_id": 4,
+          "current_team_name": "Raw Dawgs"
+        },
+        "rivalry_type": "One-Sided Feud",
+        "rivalry_score": 55.27,
+        "closest_meeting": {
+          "season": "2026",
+          "week": 5,
+          "phase": "regular",
+          "team_1_name_at_time": "Raw Dawgs",
+          "team_2_name_at_time": "Sugerdaddy",
+          "points_1": 167.6,
+          "points_2": 168.32,
+          "winner_owner_key": "user:937819151345799168",
+          "margin": 0.72
+        },
+        "biggest_blowout": {
+          "season": "2025",
+          "week": 9,
+          "phase": "regular",
+          "team_1_name_at_time": "Purdy Boys",
+          "team_2_name_at_time": "Sugerdaddy",
+          "points_1": 161.68,
+          "points_2": 131.72,
+          "winner_owner_key": "user:1129897778072649728",
+          "margin": 29.96
+        },
+        "meetings": [
+          {
+            "season": "2024",
+            "week": 6,
+            "phase": "regular",
+            "team_1_name_at_time": "Purdy Boys",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 163.7,
+            "points_2": 137.36,
+            "winner_owner_key": "user:1129897778072649728",
+            "margin": 26.34
+          },
+          {
+            "season": "2025",
+            "week": 9,
+            "phase": "regular",
+            "team_1_name_at_time": "Purdy Boys",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 161.68,
+            "points_2": 131.72,
+            "winner_owner_key": "user:1129897778072649728",
+            "margin": 29.96
+          },
+          {
+            "season": "2025",
+            "week": 16,
+            "phase": "postseason",
+            "team_1_name_at_time": "Purdy Boys",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 168.3,
+            "points_2": 153.6,
+            "winner_owner_key": "user:1129897778072649728",
+            "margin": 14.7
+          },
+          {
+            "season": "2026",
+            "week": 5,
+            "phase": "regular",
+            "team_1_name_at_time": "Raw Dawgs",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 167.6,
+            "points_2": 168.32,
+            "winner_owner_key": "user:937819151345799168",
+            "margin": 0.72
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "Raw Dawgs",
+            "team_2_name_at_time": "Sugerdaddy",
+            "points_1": 177.56,
+            "points_2": 171.46,
+            "winner_owner_key": "user:1129897778072649728",
+            "margin": 6.1
+          }
+        ],
+        "rivalry_rank": 9
       },
       {
         "rivalry_id": "user:1129877684336578560__user:1129881968960901120",
@@ -8672,7 +8965,7 @@
             "margin": 10.84
           }
         ],
-        "rivalry_rank": 9
+        "rivalry_rank": 10
       },
       {
         "rivalry_id": "user:1129897778072649728__user:1131294900231815168",
@@ -8787,7 +9080,7 @@
             "margin": 10.9
           }
         ],
-        "rivalry_rank": 10
+        "rivalry_rank": 11
       },
       {
         "rivalry_id": "user:1131294900231815168__user:1131304330881077248",
@@ -8913,7 +9206,7 @@
             "margin": 2.48
           }
         ],
-        "rivalry_rank": 11
+        "rivalry_rank": 12
       },
       {
         "rivalry_id": "user:1129881968960901120__user:1129909167751426048",
@@ -9050,7 +9343,7 @@
             "margin": 42.72
           }
         ],
-        "rivalry_rank": 12
+        "rivalry_rank": 13
       },
       {
         "rivalry_id": "user:1008209629677158400__user:859906411432366080",
@@ -9187,7 +9480,7 @@
             "margin": 52.68
           }
         ],
-        "rivalry_rank": 13
+        "rivalry_rank": 14
       },
       {
         "rivalry_id": "user:1129909167751426048__user:1131304330881077248",
@@ -9285,7 +9578,7 @@
             "margin": 8.62
           }
         ],
-        "rivalry_rank": 14
+        "rivalry_rank": 15
       },
       {
         "rivalry_id": "user:1129909167751426048__user:937819151345799168",
@@ -9411,7 +9704,7 @@
             "margin": 0.54
           }
         ],
-        "rivalry_rank": 15
+        "rivalry_rank": 16
       },
       {
         "rivalry_id": "user:1129877684336578560__user:937819151345799168",
@@ -9535,110 +9828,6 @@
             "points_2": 156.1,
             "winner_owner_key": "user:937819151345799168",
             "margin": 49.46
-          }
-        ],
-        "rivalry_rank": 16
-      },
-      {
-        "rivalry_id": "user:1129897778072649728__user:937819151345799168",
-        "owner_1": {
-          "owner_key": "user:1129897778072649728",
-          "owner_id": "1129897778072649728",
-          "display_name": "jfrelich",
-          "current_roster_id": 4,
-          "current_team_name": "Raw Dawgs"
-        },
-        "owner_2": {
-          "owner_key": "user:937819151345799168",
-          "owner_id": "937819151345799168",
-          "display_name": "gsugerman",
-          "current_roster_id": 10,
-          "current_team_name": "Sugerdaddy"
-        },
-        "games": 4,
-        "wins_1": 3,
-        "wins_2": 1,
-        "ties": 0,
-        "points_1": 661.28,
-        "points_2": 591,
-        "average_margin": 17.93,
-        "postseason_meetings": 1,
-        "one_score_games": 1,
-        "series_leader": {
-          "owner_key": "user:1129897778072649728",
-          "owner_id": "1129897778072649728",
-          "display_name": "jfrelich",
-          "current_roster_id": 4,
-          "current_team_name": "Raw Dawgs"
-        },
-        "rivalry_type": "One-Sided Feud",
-        "rivalry_score": 51.29,
-        "closest_meeting": {
-          "season": "2026",
-          "week": 5,
-          "phase": "regular",
-          "team_1_name_at_time": "Raw Dawgs",
-          "team_2_name_at_time": "Sugerdaddy",
-          "points_1": 167.6,
-          "points_2": 168.32,
-          "winner_owner_key": "user:937819151345799168",
-          "margin": 0.72
-        },
-        "biggest_blowout": {
-          "season": "2025",
-          "week": 9,
-          "phase": "regular",
-          "team_1_name_at_time": "Purdy Boys",
-          "team_2_name_at_time": "Sugerdaddy",
-          "points_1": 161.68,
-          "points_2": 131.72,
-          "winner_owner_key": "user:1129897778072649728",
-          "margin": 29.96
-        },
-        "meetings": [
-          {
-            "season": "2024",
-            "week": 6,
-            "phase": "regular",
-            "team_1_name_at_time": "Purdy Boys",
-            "team_2_name_at_time": "Sugerdaddy",
-            "points_1": 163.7,
-            "points_2": 137.36,
-            "winner_owner_key": "user:1129897778072649728",
-            "margin": 26.34
-          },
-          {
-            "season": "2025",
-            "week": 9,
-            "phase": "regular",
-            "team_1_name_at_time": "Purdy Boys",
-            "team_2_name_at_time": "Sugerdaddy",
-            "points_1": 161.68,
-            "points_2": 131.72,
-            "winner_owner_key": "user:1129897778072649728",
-            "margin": 29.96
-          },
-          {
-            "season": "2025",
-            "week": 16,
-            "phase": "postseason",
-            "team_1_name_at_time": "Purdy Boys",
-            "team_2_name_at_time": "Sugerdaddy",
-            "points_1": 168.3,
-            "points_2": 153.6,
-            "winner_owner_key": "user:1129897778072649728",
-            "margin": 14.7
-          },
-          {
-            "season": "2026",
-            "week": 5,
-            "phase": "regular",
-            "team_1_name_at_time": "Raw Dawgs",
-            "team_2_name_at_time": "Sugerdaddy",
-            "points_1": 167.6,
-            "points_2": 168.32,
-            "winner_owner_key": "user:937819151345799168",
-            "margin": 0.72
           }
         ],
         "rivalry_rank": 17
@@ -10102,13 +10291,13 @@
           "current_roster_id": 5,
           "current_team_name": "BING BONG"
         },
-        "games": 5,
-        "wins_1": 4,
+        "games": 6,
+        "wins_1": 5,
         "wins_2": 1,
         "ties": 0,
-        "points_1": 572.12,
-        "points_2": 626.38,
-        "average_margin": 25.84,
+        "points_1": 726.54,
+        "points_2": 726.84,
+        "average_margin": 30.53,
         "postseason_meetings": 1,
         "one_score_games": 2,
         "series_leader": {
@@ -10119,7 +10308,7 @@
           "current_team_name": "McCaffrican Americans"
         },
         "rivalry_type": "One-Sided Feud",
-        "rivalry_score": 48.85,
+        "rivalry_score": 49.25,
         "closest_meeting": {
           "season": "2024",
           "week": 16,
@@ -10197,6 +10386,17 @@
             "points_2": 151.34,
             "winner_owner_key": "user:1129909167751426048",
             "margin": 91.74
+          },
+          {
+            "season": "2026",
+            "week": 14,
+            "phase": "regular",
+            "team_1_name_at_time": "McCaffrican Americans",
+            "team_2_name_at_time": "BING BONG",
+            "points_1": 154.42,
+            "points_2": 100.46,
+            "winner_owner_key": "user:1008209629677158400",
+            "margin": 53.96
           }
         ],
         "rivalry_rank": 22
@@ -14354,8 +14554,8 @@
     {
       "season": "2026",
       "status": "completed_games_available",
-      "completed_games": 65,
-      "completed_regular_season_games": 65,
+      "completed_games": 70,
+      "completed_regular_season_games": 70,
       "completed_postseason_games": 0,
       "champion": null,
       "regular_season_best_record": {
@@ -14365,9 +14565,9 @@
         "current_roster_id": 10,
         "current_team_name": "Sugerdaddy",
         "wins": 12,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "points": 2227.32
+        "points": 2398.78
       },
       "regular_season_scoring_champion": {
         "owner_key": "user:937819151345799168",
@@ -14376,9 +14576,9 @@
         "current_roster_id": 10,
         "current_team_name": "Sugerdaddy",
         "wins": 12,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "points": 2227.32
+        "points": 2398.78
       },
       "all_play_champion": {
         "season": "2026",
@@ -14387,18 +14587,18 @@
         "display_name": "gsugerman",
         "current_roster_id": 10,
         "current_team_name": "Sugerdaddy",
-        "weeks": 13,
+        "weeks": 14,
         "actual_wins": 12,
-        "actual_losses": 1,
+        "actual_losses": 2,
         "actual_ties": 0,
         "actual_win_equivalents": 12,
-        "all_play_wins": 108,
-        "all_play_losses": 9,
+        "all_play_wins": 115,
+        "all_play_losses": 11,
         "all_play_ties": 0,
-        "expected_wins": 12,
-        "points_for": 2227.32,
-        "points_against": 1668.7,
-        "opponent_points_sum": 1668.7,
+        "expected_wins": 12.778,
+        "points_for": 2398.78,
+        "points_against": 1846.26,
+        "opponent_points_sum": 1846.26,
         "weekly": [
           {
             "week": 1,
@@ -14529,111 +14729,51 @@
             "all_play_losses": 0,
             "all_play_ties": 0,
             "expected_wins": 1
+          },
+          {
+            "week": 14,
+            "points": 171.46,
+            "opponent_points": 177.56,
+            "actual_result": "loss",
+            "all_play_wins": 7,
+            "all_play_losses": 2,
+            "all_play_ties": 0,
+            "expected_wins": 0.778
           }
         ],
-        "luck_wins": 0,
-        "all_play_win_pct": 0.923,
-        "points_per_week": 171.33,
-        "average_opponent_points": 128.36,
+        "luck_wins": -0.778,
+        "all_play_win_pct": 0.913,
+        "points_per_week": 171.34,
+        "average_opponent_points": 131.88,
         "all_play_rank": 1,
-        "luck_rank": 6,
+        "luck_rank": 7,
         "unluckiest_rank": 3,
-        "schedule_strength_rank": 4
+        "schedule_strength_rank": 3
       },
       "luckiest_team": {
         "season": "2026",
-        "owner_key": "user:1129897778072649728",
-        "owner_id": "1129897778072649728",
-        "display_name": "jfrelich",
-        "current_roster_id": 4,
-        "current_team_name": "Raw Dawgs",
-        "weeks": 13,
-        "actual_wins": 11,
-        "actual_losses": 2,
+        "owner_key": "user:1008209629677158400",
+        "owner_id": "1008209629677158400",
+        "display_name": "Jordansm12",
+        "current_roster_id": 6,
+        "current_team_name": "McCaffrican Americans",
+        "weeks": 14,
+        "actual_wins": 5,
+        "actual_losses": 9,
         "actual_ties": 0,
-        "actual_win_equivalents": 11,
-        "all_play_wins": 88,
-        "all_play_losses": 29,
+        "actual_win_equivalents": 5,
+        "all_play_wins": 30,
+        "all_play_losses": 96,
         "all_play_ties": 0,
-        "expected_wins": 9.778,
-        "points_for": 1948.56,
-        "points_against": 1601,
-        "opponent_points_sum": 1601,
+        "expected_wins": 3.333,
+        "points_for": 1435.74,
+        "points_against": 1767.42,
+        "opponent_points_sum": 1767.42,
         "weekly": [
           {
             "week": 1,
-            "points": 134.46,
-            "opponent_points": 126.5,
-            "actual_result": "win",
-            "all_play_wins": 5,
-            "all_play_losses": 4,
-            "all_play_ties": 0,
-            "expected_wins": 0.556
-          },
-          {
-            "week": 2,
-            "points": 153.86,
-            "opponent_points": 152.92,
-            "actual_result": "win",
-            "all_play_wins": 7,
-            "all_play_losses": 2,
-            "all_play_ties": 0,
-            "expected_wins": 0.778
-          },
-          {
-            "week": 3,
-            "points": 137.52,
-            "opponent_points": 156.66,
-            "actual_result": "loss",
-            "all_play_wins": 5,
-            "all_play_losses": 4,
-            "all_play_ties": 0,
-            "expected_wins": 0.556
-          },
-          {
-            "week": 4,
-            "points": 126.78,
-            "opponent_points": 96.18,
-            "actual_result": "win",
-            "all_play_wins": 4,
-            "all_play_losses": 5,
-            "all_play_ties": 0,
-            "expected_wins": 0.444
-          },
-          {
-            "week": 5,
-            "points": 167.6,
-            "opponent_points": 168.32,
-            "actual_result": "loss",
-            "all_play_wins": 7,
-            "all_play_losses": 2,
-            "all_play_ties": 0,
-            "expected_wins": 0.778
-          },
-          {
-            "week": 6,
-            "points": 134.16,
-            "opponent_points": 123.26,
-            "actual_result": "win",
-            "all_play_wins": 7,
-            "all_play_losses": 2,
-            "all_play_ties": 0,
-            "expected_wins": 0.778
-          },
-          {
-            "week": 7,
-            "points": 138.74,
-            "opponent_points": 114.64,
-            "actual_result": "win",
-            "all_play_wins": 7,
-            "all_play_losses": 2,
-            "all_play_ties": 0,
-            "expected_wins": 0.778
-          },
-          {
-            "week": 8,
-            "points": 155.52,
-            "opponent_points": 90.76,
+            "points": 144.48,
+            "opponent_points": 97.92,
             "actual_result": "win",
             "all_play_wins": 6,
             "all_play_losses": 3,
@@ -14641,64 +14781,144 @@
             "expected_wins": 0.667
           },
           {
-            "week": 9,
-            "points": 151.24,
-            "opponent_points": 88.08,
+            "week": 2,
+            "points": 84.98,
+            "opponent_points": 70.06,
             "actual_result": "win",
-            "all_play_wins": 7,
-            "all_play_losses": 2,
+            "all_play_wins": 1,
+            "all_play_losses": 8,
             "all_play_ties": 0,
-            "expected_wins": 0.778
+            "expected_wins": 0.111
+          },
+          {
+            "week": 3,
+            "points": 108.84,
+            "opponent_points": 146.06,
+            "actual_result": "loss",
+            "all_play_wins": 3,
+            "all_play_losses": 6,
+            "all_play_ties": 0,
+            "expected_wins": 0.333
+          },
+          {
+            "week": 4,
+            "points": 96.18,
+            "opponent_points": 126.78,
+            "actual_result": "loss",
+            "all_play_wins": 1,
+            "all_play_losses": 8,
+            "all_play_ties": 0,
+            "expected_wins": 0.111
+          },
+          {
+            "week": 5,
+            "points": 59.6,
+            "opponent_points": 151.34,
+            "actual_result": "loss",
+            "all_play_wins": 0,
+            "all_play_losses": 9,
+            "all_play_ties": 0,
+            "expected_wins": 0
+          },
+          {
+            "week": 6,
+            "points": 114.46,
+            "opponent_points": 147.28,
+            "actual_result": "loss",
+            "all_play_wins": 2,
+            "all_play_losses": 7,
+            "all_play_ties": 0,
+            "expected_wins": 0.222
+          },
+          {
+            "week": 7,
+            "points": 93.5,
+            "opponent_points": 210.56,
+            "actual_result": "loss",
+            "all_play_wins": 0,
+            "all_play_losses": 9,
+            "all_play_ties": 0,
+            "expected_wins": 0
+          },
+          {
+            "week": 8,
+            "points": 73.48,
+            "opponent_points": 111.7,
+            "actual_result": "loss",
+            "all_play_wins": 1,
+            "all_play_losses": 8,
+            "all_play_ties": 0,
+            "expected_wins": 0.111
+          },
+          {
+            "week": 9,
+            "points": 90.74,
+            "opponent_points": 104.78,
+            "actual_result": "loss",
+            "all_play_wins": 2,
+            "all_play_losses": 7,
+            "all_play_ties": 0,
+            "expected_wins": 0.222
           },
           {
             "week": 10,
-            "points": 184.66,
-            "opponent_points": 124.3,
+            "points": 95,
+            "opponent_points": 86.78,
             "actual_result": "win",
-            "all_play_wins": 8,
-            "all_play_losses": 1,
+            "all_play_wins": 2,
+            "all_play_losses": 7,
             "all_play_ties": 0,
-            "expected_wins": 0.889
+            "expected_wins": 0.222
           },
           {
             "week": 11,
-            "points": 147.34,
-            "opponent_points": 146.86,
+            "points": 121.04,
+            "opponent_points": 117.56,
             "actual_result": "win",
-            "all_play_wins": 8,
-            "all_play_losses": 1,
+            "all_play_wins": 4,
+            "all_play_losses": 5,
             "all_play_ties": 0,
-            "expected_wins": 0.889
+            "expected_wins": 0.444
           },
           {
             "week": 12,
-            "points": 173.7,
-            "opponent_points": 113.98,
-            "actual_result": "win",
-            "all_play_wins": 9,
-            "all_play_losses": 0,
+            "points": 100.48,
+            "opponent_points": 153.16,
+            "actual_result": "loss",
+            "all_play_wins": 1,
+            "all_play_losses": 8,
             "all_play_ties": 0,
-            "expected_wins": 1
+            "expected_wins": 0.111
           },
           {
             "week": 13,
-            "points": 142.98,
-            "opponent_points": 98.54,
-            "actual_result": "win",
-            "all_play_wins": 8,
-            "all_play_losses": 1,
+            "points": 98.54,
+            "opponent_points": 142.98,
+            "actual_result": "loss",
+            "all_play_wins": 2,
+            "all_play_losses": 7,
             "all_play_ties": 0,
-            "expected_wins": 0.889
+            "expected_wins": 0.222
+          },
+          {
+            "week": 14,
+            "points": 154.42,
+            "opponent_points": 100.46,
+            "actual_result": "win",
+            "all_play_wins": 5,
+            "all_play_losses": 4,
+            "all_play_ties": 0,
+            "expected_wins": 0.556
           }
         ],
-        "luck_wins": 1.222,
-        "all_play_win_pct": 0.752,
-        "points_per_week": 149.89,
-        "average_opponent_points": 123.15,
-        "all_play_rank": 3,
+        "luck_wins": 1.667,
+        "all_play_win_pct": 0.238,
+        "points_per_week": 102.55,
+        "average_opponent_points": 126.24,
+        "all_play_rank": 9,
         "luck_rank": 1,
-        "unluckiest_rank": 8,
-        "schedule_strength_rank": 9
+        "unluckiest_rank": 9,
+        "schedule_strength_rank": 8
       },
       "unluckiest_team": {
         "season": "2026",
@@ -14707,18 +14927,18 @@
         "display_name": "cjosiecki",
         "current_roster_id": 2,
         "current_team_name": "Cam dog",
-        "weeks": 13,
-        "actual_wins": 1,
+        "weeks": 14,
+        "actual_wins": 2,
         "actual_losses": 12,
         "actual_ties": 0,
-        "actual_win_equivalents": 1,
-        "all_play_wins": 34,
-        "all_play_losses": 83,
+        "actual_win_equivalents": 2,
+        "all_play_wins": 38,
+        "all_play_losses": 88,
         "all_play_ties": 0,
-        "expected_wins": 3.778,
-        "points_for": 1464.28,
-        "points_against": 1868.16,
-        "opponent_points_sum": 1868.16,
+        "expected_wins": 4.222,
+        "points_for": 1591.52,
+        "points_against": 1970.76,
+        "opponent_points_sum": 1970.76,
         "weekly": [
           {
             "week": 1,
@@ -14849,16 +15069,26 @@
             "all_play_losses": 6,
             "all_play_ties": 0,
             "expected_wins": 0.333
+          },
+          {
+            "week": 14,
+            "points": 127.24,
+            "opponent_points": 102.6,
+            "actual_result": "win",
+            "all_play_wins": 4,
+            "all_play_losses": 5,
+            "all_play_ties": 0,
+            "expected_wins": 0.444
           }
         ],
-        "luck_wins": -2.778,
-        "all_play_win_pct": 0.291,
-        "points_per_week": 112.64,
-        "average_opponent_points": 143.7,
+        "luck_wins": -2.222,
+        "all_play_win_pct": 0.302,
+        "points_per_week": 113.68,
+        "average_opponent_points": 140.77,
         "all_play_rank": 8,
-        "luck_rank": 8,
+        "luck_rank": 9,
         "unluckiest_rank": 1,
-        "schedule_strength_rank": 1
+        "schedule_strength_rank": 2
       },
       "highest_weekly_score": {
         "season": "2026",
@@ -14897,93 +15127,93 @@
   "awards": {
     "latest_completed_week": {
       "season": "2026",
-      "week": 13,
+      "week": 14,
       "phase": "regular",
       "top_score": {
         "season": "2026",
-        "week": 13,
+        "week": 14,
         "phase": "regular",
-        "matchup_id": 4,
+        "matchup_id": 5,
+        "owner_key": "user:1131294900231815168",
+        "owner_id": "1131294900231815168",
+        "display_name": "CalJansen",
+        "current_roster_id": 7,
+        "current_team_name": "I Chase Brown People",
+        "historical_team_name": "I Chase Brown People",
+        "opponent_team_name": "The Crusty CreamPies",
+        "points": 182.14,
+        "opponent_points": 106.24,
+        "result": "win"
+      },
+      "low_score": {
+        "season": "2026",
+        "week": 14,
+        "phase": "regular",
+        "matchup_id": 1,
+        "owner_key": "user:1129909167751426048",
+        "owner_id": "1129909167751426048",
+        "display_name": "DuggyP",
+        "current_roster_id": 5,
+        "current_team_name": "BING BONG",
+        "historical_team_name": "BING BONG",
+        "opponent_team_name": "McCaffrican Americans",
+        "points": 100.46,
+        "opponent_points": 154.42,
+        "result": "loss"
+      },
+      "player_of_the_week": {
+        "owner_key": "user:1131294900231815168",
+        "current_team_name": "I Chase Brown People",
+        "historical_team_name": null,
+        "opponent_team_name": "The Crusty CreamPies",
+        "player_id": "9488",
+        "player_name": "Jaxon Smith-Njigba",
+        "position": "WR",
+        "fantasy_points": 42.1
+      },
+      "bench_explosion": {
+        "owner_key": "user:1129897778072649728",
+        "current_team_name": "Raw Dawgs",
+        "historical_team_name": null,
+        "opponent_team_name": "Sugerdaddy",
+        "player_id": "11562",
+        "player_name": "Spencer Rattler",
+        "position": "QB",
+        "fantasy_points": 32.88
+      },
+      "heartbreak": {
+        "season": "2026",
+        "week": 14,
+        "phase": "regular",
+        "matchup_id": 3,
         "owner_key": "user:937819151345799168",
         "owner_id": "937819151345799168",
         "display_name": "gsugerman",
         "current_roster_id": 10,
         "current_team_name": "Sugerdaddy",
         "historical_team_name": "Sugerdaddy",
-        "opponent_team_name": "The Crusty CreamPies",
-        "points": 187.54,
-        "opponent_points": 121.84,
-        "result": "win"
-      },
-      "low_score": {
-        "season": "2026",
-        "week": 13,
-        "phase": "regular",
-        "matchup_id": 1,
-        "owner_key": "user:1129881968960901120",
-        "owner_id": "1129881968960901120",
-        "display_name": "colemueller1010",
-        "current_roster_id": 3,
-        "current_team_name": "Third Down Syndrome",
-        "historical_team_name": "Third Down Syndrome",
-        "opponent_team_name": "BING BONG",
-        "points": 83.86,
-        "opponent_points": 126.58,
-        "result": "loss"
-      },
-      "player_of_the_week": {
-        "owner_key": "user:859906411432366080",
-        "current_team_name": "The Crusty CreamPies",
-        "historical_team_name": null,
-        "opponent_team_name": "Sugerdaddy",
-        "player_id": "6794",
-        "player_name": "Justin Jefferson",
-        "position": "WR",
-        "fantasy_points": 40.9
-      },
-      "bench_explosion": {
-        "owner_key": "user:937819151345799168",
-        "current_team_name": "Sugerdaddy",
-        "historical_team_name": null,
-        "opponent_team_name": "The Crusty CreamPies",
-        "player_id": "9753",
-        "player_name": "Zach Charbonnet",
-        "position": "RB",
-        "fantasy_points": 26.5
-      },
-      "heartbreak": {
-        "season": "2026",
-        "week": 13,
-        "phase": "regular",
-        "matchup_id": 4,
-        "owner_key": "user:859906411432366080",
-        "owner_id": "859906411432366080",
-        "display_name": "kuntlicker5",
-        "current_roster_id": 9,
-        "current_team_name": "The Crusty CreamPies",
-        "historical_team_name": "The Crusty CreamPies",
-        "opponent_team_name": "Sugerdaddy",
-        "points": 121.84,
-        "opponent_points": 187.54,
+        "opponent_team_name": "Raw Dawgs",
+        "points": 171.46,
+        "opponent_points": 177.56,
         "result": "loss",
-        "all_play_wins_that_week": 5,
-        "all_play_losses_that_week": 4,
+        "all_play_wins_that_week": 7,
+        "all_play_losses_that_week": 2,
         "field_size": 10
       },
       "escape_artist": {
         "season": "2026",
-        "week": 13,
+        "week": 14,
         "phase": "regular",
-        "matchup_id": 3,
-        "owner_key": "user:1131304330881077248",
-        "owner_id": "1131304330881077248",
-        "display_name": "RhaneJones",
-        "current_roster_id": 8,
-        "current_team_name": "PurpleRhane",
-        "historical_team_name": "PurpleRhane",
+        "matchup_id": 4,
+        "owner_key": "user:1129877684336578560",
+        "owner_id": "1129877684336578560",
+        "display_name": "cjosiecki",
+        "current_roster_id": 2,
+        "current_team_name": "Cam dog",
+        "historical_team_name": "Cam dog",
         "opponent_team_name": "Imperialist Junta",
-        "points": 110.24,
-        "opponent_points": 95.82,
+        "points": 127.24,
+        "opponent_points": 102.6,
         "result": "win",
         "all_play_wins_that_week": 4,
         "all_play_losses_that_week": 5,
@@ -14991,41 +15221,41 @@
       },
       "biggest_blowout": {
         "season": "2026",
-        "week": 13,
+        "week": 14,
         "phase": "regular",
         "team_1": {
           "season": "2026",
-          "week": 13,
+          "week": 14,
           "phase": "regular",
-          "matchup_id": 4,
+          "matchup_id": 5,
+          "owner_key": "user:1131294900231815168",
+          "owner_id": "1131294900231815168",
+          "display_name": "CalJansen",
+          "current_roster_id": 7,
+          "current_team_name": "I Chase Brown People",
+          "historical_team_name": "I Chase Brown People",
+          "opponent_team_name": "The Crusty CreamPies",
+          "points": 182.14,
+          "opponent_points": 106.24,
+          "result": "win"
+        },
+        "team_2": {
+          "season": "2026",
+          "week": 14,
+          "phase": "regular",
+          "matchup_id": 5,
           "owner_key": "user:859906411432366080",
           "owner_id": "859906411432366080",
           "display_name": "kuntlicker5",
           "current_roster_id": 9,
           "current_team_name": "The Crusty CreamPies",
           "historical_team_name": "The Crusty CreamPies",
-          "opponent_team_name": "Sugerdaddy",
-          "points": 121.84,
-          "opponent_points": 187.54,
+          "opponent_team_name": "I Chase Brown People",
+          "points": 106.24,
+          "opponent_points": 182.14,
           "result": "loss"
         },
-        "team_2": {
-          "season": "2026",
-          "week": 13,
-          "phase": "regular",
-          "matchup_id": 4,
-          "owner_key": "user:937819151345799168",
-          "owner_id": "937819151345799168",
-          "display_name": "gsugerman",
-          "current_roster_id": 10,
-          "current_team_name": "Sugerdaddy",
-          "historical_team_name": "Sugerdaddy",
-          "opponent_team_name": "The Crusty CreamPies",
-          "points": 187.54,
-          "opponent_points": 121.84,
-          "result": "win"
-        },
-        "margin": 65.7
+        "margin": 75.9
       }
     },
     "all_time": {
@@ -16416,9 +16646,9 @@
           "current_roster_id": 10,
           "current_team_name": "Sugerdaddy",
           "wins": 12,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "points": 2227.32
+          "points": 2398.78
         },
         "all_play_champion": {
           "season": "2026",
@@ -16427,18 +16657,18 @@
           "display_name": "gsugerman",
           "current_roster_id": 10,
           "current_team_name": "Sugerdaddy",
-          "weeks": 13,
+          "weeks": 14,
           "actual_wins": 12,
-          "actual_losses": 1,
+          "actual_losses": 2,
           "actual_ties": 0,
           "actual_win_equivalents": 12,
-          "all_play_wins": 108,
-          "all_play_losses": 9,
+          "all_play_wins": 115,
+          "all_play_losses": 11,
           "all_play_ties": 0,
-          "expected_wins": 12,
-          "points_for": 2227.32,
-          "points_against": 1668.7,
-          "opponent_points_sum": 1668.7,
+          "expected_wins": 12.778,
+          "points_for": 2398.78,
+          "points_against": 1846.26,
+          "opponent_points_sum": 1846.26,
           "weekly": [
             {
               "week": 1,
@@ -16569,111 +16799,51 @@
               "all_play_losses": 0,
               "all_play_ties": 0,
               "expected_wins": 1
+            },
+            {
+              "week": 14,
+              "points": 171.46,
+              "opponent_points": 177.56,
+              "actual_result": "loss",
+              "all_play_wins": 7,
+              "all_play_losses": 2,
+              "all_play_ties": 0,
+              "expected_wins": 0.778
             }
           ],
-          "luck_wins": 0,
-          "all_play_win_pct": 0.923,
-          "points_per_week": 171.33,
-          "average_opponent_points": 128.36,
+          "luck_wins": -0.778,
+          "all_play_win_pct": 0.913,
+          "points_per_week": 171.34,
+          "average_opponent_points": 131.88,
           "all_play_rank": 1,
-          "luck_rank": 6,
+          "luck_rank": 7,
           "unluckiest_rank": 3,
-          "schedule_strength_rank": 4
+          "schedule_strength_rank": 3
         },
         "luckiest_team": {
           "season": "2026",
-          "owner_key": "user:1129897778072649728",
-          "owner_id": "1129897778072649728",
-          "display_name": "jfrelich",
-          "current_roster_id": 4,
-          "current_team_name": "Raw Dawgs",
-          "weeks": 13,
-          "actual_wins": 11,
-          "actual_losses": 2,
+          "owner_key": "user:1008209629677158400",
+          "owner_id": "1008209629677158400",
+          "display_name": "Jordansm12",
+          "current_roster_id": 6,
+          "current_team_name": "McCaffrican Americans",
+          "weeks": 14,
+          "actual_wins": 5,
+          "actual_losses": 9,
           "actual_ties": 0,
-          "actual_win_equivalents": 11,
-          "all_play_wins": 88,
-          "all_play_losses": 29,
+          "actual_win_equivalents": 5,
+          "all_play_wins": 30,
+          "all_play_losses": 96,
           "all_play_ties": 0,
-          "expected_wins": 9.778,
-          "points_for": 1948.56,
-          "points_against": 1601,
-          "opponent_points_sum": 1601,
+          "expected_wins": 3.333,
+          "points_for": 1435.74,
+          "points_against": 1767.42,
+          "opponent_points_sum": 1767.42,
           "weekly": [
             {
               "week": 1,
-              "points": 134.46,
-              "opponent_points": 126.5,
-              "actual_result": "win",
-              "all_play_wins": 5,
-              "all_play_losses": 4,
-              "all_play_ties": 0,
-              "expected_wins": 0.556
-            },
-            {
-              "week": 2,
-              "points": 153.86,
-              "opponent_points": 152.92,
-              "actual_result": "win",
-              "all_play_wins": 7,
-              "all_play_losses": 2,
-              "all_play_ties": 0,
-              "expected_wins": 0.778
-            },
-            {
-              "week": 3,
-              "points": 137.52,
-              "opponent_points": 156.66,
-              "actual_result": "loss",
-              "all_play_wins": 5,
-              "all_play_losses": 4,
-              "all_play_ties": 0,
-              "expected_wins": 0.556
-            },
-            {
-              "week": 4,
-              "points": 126.78,
-              "opponent_points": 96.18,
-              "actual_result": "win",
-              "all_play_wins": 4,
-              "all_play_losses": 5,
-              "all_play_ties": 0,
-              "expected_wins": 0.444
-            },
-            {
-              "week": 5,
-              "points": 167.6,
-              "opponent_points": 168.32,
-              "actual_result": "loss",
-              "all_play_wins": 7,
-              "all_play_losses": 2,
-              "all_play_ties": 0,
-              "expected_wins": 0.778
-            },
-            {
-              "week": 6,
-              "points": 134.16,
-              "opponent_points": 123.26,
-              "actual_result": "win",
-              "all_play_wins": 7,
-              "all_play_losses": 2,
-              "all_play_ties": 0,
-              "expected_wins": 0.778
-            },
-            {
-              "week": 7,
-              "points": 138.74,
-              "opponent_points": 114.64,
-              "actual_result": "win",
-              "all_play_wins": 7,
-              "all_play_losses": 2,
-              "all_play_ties": 0,
-              "expected_wins": 0.778
-            },
-            {
-              "week": 8,
-              "points": 155.52,
-              "opponent_points": 90.76,
+              "points": 144.48,
+              "opponent_points": 97.92,
               "actual_result": "win",
               "all_play_wins": 6,
               "all_play_losses": 3,
@@ -16681,64 +16851,144 @@
               "expected_wins": 0.667
             },
             {
-              "week": 9,
-              "points": 151.24,
-              "opponent_points": 88.08,
+              "week": 2,
+              "points": 84.98,
+              "opponent_points": 70.06,
               "actual_result": "win",
-              "all_play_wins": 7,
-              "all_play_losses": 2,
+              "all_play_wins": 1,
+              "all_play_losses": 8,
               "all_play_ties": 0,
-              "expected_wins": 0.778
+              "expected_wins": 0.111
+            },
+            {
+              "week": 3,
+              "points": 108.84,
+              "opponent_points": 146.06,
+              "actual_result": "loss",
+              "all_play_wins": 3,
+              "all_play_losses": 6,
+              "all_play_ties": 0,
+              "expected_wins": 0.333
+            },
+            {
+              "week": 4,
+              "points": 96.18,
+              "opponent_points": 126.78,
+              "actual_result": "loss",
+              "all_play_wins": 1,
+              "all_play_losses": 8,
+              "all_play_ties": 0,
+              "expected_wins": 0.111
+            },
+            {
+              "week": 5,
+              "points": 59.6,
+              "opponent_points": 151.34,
+              "actual_result": "loss",
+              "all_play_wins": 0,
+              "all_play_losses": 9,
+              "all_play_ties": 0,
+              "expected_wins": 0
+            },
+            {
+              "week": 6,
+              "points": 114.46,
+              "opponent_points": 147.28,
+              "actual_result": "loss",
+              "all_play_wins": 2,
+              "all_play_losses": 7,
+              "all_play_ties": 0,
+              "expected_wins": 0.222
+            },
+            {
+              "week": 7,
+              "points": 93.5,
+              "opponent_points": 210.56,
+              "actual_result": "loss",
+              "all_play_wins": 0,
+              "all_play_losses": 9,
+              "all_play_ties": 0,
+              "expected_wins": 0
+            },
+            {
+              "week": 8,
+              "points": 73.48,
+              "opponent_points": 111.7,
+              "actual_result": "loss",
+              "all_play_wins": 1,
+              "all_play_losses": 8,
+              "all_play_ties": 0,
+              "expected_wins": 0.111
+            },
+            {
+              "week": 9,
+              "points": 90.74,
+              "opponent_points": 104.78,
+              "actual_result": "loss",
+              "all_play_wins": 2,
+              "all_play_losses": 7,
+              "all_play_ties": 0,
+              "expected_wins": 0.222
             },
             {
               "week": 10,
-              "points": 184.66,
-              "opponent_points": 124.3,
+              "points": 95,
+              "opponent_points": 86.78,
               "actual_result": "win",
-              "all_play_wins": 8,
-              "all_play_losses": 1,
+              "all_play_wins": 2,
+              "all_play_losses": 7,
               "all_play_ties": 0,
-              "expected_wins": 0.889
+              "expected_wins": 0.222
             },
             {
               "week": 11,
-              "points": 147.34,
-              "opponent_points": 146.86,
+              "points": 121.04,
+              "opponent_points": 117.56,
               "actual_result": "win",
-              "all_play_wins": 8,
-              "all_play_losses": 1,
+              "all_play_wins": 4,
+              "all_play_losses": 5,
               "all_play_ties": 0,
-              "expected_wins": 0.889
+              "expected_wins": 0.444
             },
             {
               "week": 12,
-              "points": 173.7,
-              "opponent_points": 113.98,
-              "actual_result": "win",
-              "all_play_wins": 9,
-              "all_play_losses": 0,
+              "points": 100.48,
+              "opponent_points": 153.16,
+              "actual_result": "loss",
+              "all_play_wins": 1,
+              "all_play_losses": 8,
               "all_play_ties": 0,
-              "expected_wins": 1
+              "expected_wins": 0.111
             },
             {
               "week": 13,
-              "points": 142.98,
-              "opponent_points": 98.54,
-              "actual_result": "win",
-              "all_play_wins": 8,
-              "all_play_losses": 1,
+              "points": 98.54,
+              "opponent_points": 142.98,
+              "actual_result": "loss",
+              "all_play_wins": 2,
+              "all_play_losses": 7,
               "all_play_ties": 0,
-              "expected_wins": 0.889
+              "expected_wins": 0.222
+            },
+            {
+              "week": 14,
+              "points": 154.42,
+              "opponent_points": 100.46,
+              "actual_result": "win",
+              "all_play_wins": 5,
+              "all_play_losses": 4,
+              "all_play_ties": 0,
+              "expected_wins": 0.556
             }
           ],
-          "luck_wins": 1.222,
-          "all_play_win_pct": 0.752,
-          "points_per_week": 149.89,
-          "average_opponent_points": 123.15,
-          "all_play_rank": 3,
+          "luck_wins": 1.667,
+          "all_play_win_pct": 0.238,
+          "points_per_week": 102.55,
+          "average_opponent_points": 126.24,
+          "all_play_rank": 9,
           "luck_rank": 1,
-          "unluckiest_rank": 8,
-          "schedule_strength_rank": 9
+          "unluckiest_rank": 9,
+          "schedule_strength_rank": 8
         },
         "unluckiest_team": {
           "season": "2026",
@@ -16747,18 +16997,18 @@
           "display_name": "cjosiecki",
           "current_roster_id": 2,
           "current_team_name": "Cam dog",
-          "weeks": 13,
-          "actual_wins": 1,
+          "weeks": 14,
+          "actual_wins": 2,
           "actual_losses": 12,
           "actual_ties": 0,
-          "actual_win_equivalents": 1,
-          "all_play_wins": 34,
-          "all_play_losses": 83,
+          "actual_win_equivalents": 2,
+          "all_play_wins": 38,
+          "all_play_losses": 88,
           "all_play_ties": 0,
-          "expected_wins": 3.778,
-          "points_for": 1464.28,
-          "points_against": 1868.16,
-          "opponent_points_sum": 1868.16,
+          "expected_wins": 4.222,
+          "points_for": 1591.52,
+          "points_against": 1970.76,
+          "opponent_points_sum": 1970.76,
           "weekly": [
             {
               "week": 1,
@@ -16889,16 +17139,26 @@
               "all_play_losses": 6,
               "all_play_ties": 0,
               "expected_wins": 0.333
+            },
+            {
+              "week": 14,
+              "points": 127.24,
+              "opponent_points": 102.6,
+              "actual_result": "win",
+              "all_play_wins": 4,
+              "all_play_losses": 5,
+              "all_play_ties": 0,
+              "expected_wins": 0.444
             }
           ],
-          "luck_wins": -2.778,
-          "all_play_win_pct": 0.291,
-          "points_per_week": 112.64,
-          "average_opponent_points": 143.7,
+          "luck_wins": -2.222,
+          "all_play_win_pct": 0.302,
+          "points_per_week": 113.68,
+          "average_opponent_points": 140.77,
           "all_play_rank": 8,
-          "luck_rank": 8,
+          "luck_rank": 9,
           "unluckiest_rank": 1,
-          "schedule_strength_rank": 1
+          "schedule_strength_rank": 2
         },
         "highest_weekly_score": {
           "season": "2026",
