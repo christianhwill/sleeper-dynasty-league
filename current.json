@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T00:00:04.305Z",
+  "generated_at": "2026-12-16T12:00:04.068Z",
   "season": "2026",
   "league": {
     "league_id": "1327788752298336256",
     "previous_league_id": "1182785628559376384",
     "name": "Oiled Without Consent",
     "season": "2026",
-    "status": "in_season",
+    "status": "post_season",
     "total_rosters": 10,
     "settings": {
       "best_ball": 0,
@@ -55,7 +55,7 @@
       "trade_review_days": 1,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 14,
+      "leg": 15,
       "reserve_slots": 1,
       "reserve_allow_cov": 1,
       "daily_waivers_last_ran": 11
@@ -146,7 +146,7 @@
         "ppts_decimal": 58,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 90,
+        "waiver_budget_used": 100,
         "waiver_position": 10,
         "wins": 3
       },
@@ -189,21 +189,6 @@
           "years_exp": 2
         },
         {
-          "player_id": "11648",
-          "name": "Kedon Slovis",
-          "first_name": "Kedon",
-          "last_name": "Slovis",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "ARI",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 2
-        },
-        {
           "player_id": "12469",
           "name": "Dylan Sampson",
           "first_name": "Dylan",
@@ -216,6 +201,21 @@
           "status": "Active",
           "injury_status": null,
           "age": 22,
+          "years_exp": 1
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "first_name": "Raheim",
+          "last_name": "Sanders",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
           "years_exp": 1
         },
         {
@@ -709,7 +709,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 2
       },
       "record": {
@@ -1271,7 +1271,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 80,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 3
       },
       "record": {
@@ -1720,19 +1720,19 @@
           "years_exp": null
         },
         {
-          "player_id": "11603",
-          "name": "AJ Barner",
-          "first_name": "AJ",
-          "last_name": "Barner",
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "first_name": "Brenton",
+          "last_name": "Strange",
           "position": "TE",
           "fantasy_positions": [
             "TE"
           ],
-          "team": "SEA",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null,
-          "age": 24,
-          "years_exp": 2
+          "age": 25,
+          "years_exp": 3
         },
         {
           "player_id": "13294",
@@ -1862,8 +1862,8 @@
         "ppts_decimal": 16,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 73,
-        "waiver_position": 8,
+        "waiver_budget_used": 85,
+        "waiver_position": 9,
         "wins": 12
       },
       "record": {
@@ -1917,21 +1917,6 @@
           "status": "Active",
           "injury_status": null,
           "age": 24,
-          "years_exp": 2
-        },
-        {
-          "player_id": "11610",
-          "name": "Malik Washington",
-          "first_name": "Malik",
-          "last_name": "Washington",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "MIA",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "age": 25,
           "years_exp": 2
         },
         {
@@ -2112,6 +2097,21 @@
           "status": "Active",
           "injury_status": null,
           "age": 28,
+          "years_exp": 5
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "first_name": "Tommy",
+          "last_name": "Tremble",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": null,
+          "age": 26,
           "years_exp": 5
         },
         {
@@ -2395,7 +2395,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 2,
+        "waiver_position": 1,
         "wins": 7
       },
       "record": {
@@ -2928,7 +2928,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 10,
-        "waiver_position": 3,
+        "waiver_position": 2,
         "wins": 5
       },
       "record": {
@@ -3490,7 +3490,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 92,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 11
       },
       "record": {
@@ -3939,34 +3939,34 @@
           "years_exp": 3
         },
         {
-          "player_id": "8111",
-          "name": "Cade Otton",
-          "first_name": "Cade",
-          "last_name": "Otton",
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "first_name": "Trey",
+          "last_name": "McBride",
           "position": "TE",
           "fantasy_positions": [
             "TE"
           ],
-          "team": "TB",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null,
           "age": 27,
           "years_exp": 4
         },
         {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
-          "first_name": "Ladd",
-          "last_name": "McConkey",
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
+          "first_name": "CeeDee",
+          "last_name": "Lamb",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "LAC",
+          "team": "DAL",
           "status": "Active",
-          "injury_status": null,
-          "age": 25,
-          "years_exp": 2
+          "injury_status": "Questionable",
+          "age": 27,
+          "years_exp": 6
         },
         {
           "player_id": "8112",
@@ -4081,8 +4081,8 @@
         "ppts_decimal": 72,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 71,
-        "waiver_position": 1,
+        "waiver_budget_used": 89,
+        "waiver_position": 8,
         "wins": 6
       },
       "record": {
@@ -4394,19 +4394,19 @@
           "years_exp": 4
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
-          "first_name": "Brian",
-          "last_name": "Robinson Jr.",
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "first_name": "Sean",
+          "last_name": "Tucker",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "ATL",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "age": 27,
-          "years_exp": 4
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": 3
         },
         {
           "player_id": "9997",
@@ -4614,7 +4614,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 9
       },
       "record": {
@@ -5175,7 +5175,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 45,
-        "waiver_position": 9,
+        "waiver_position": 7,
         "wins": 12
       },
       "record": {
@@ -5564,18 +5564,18 @@
           "years_exp": 8
         },
         {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
-          "first_name": "Zach",
-          "last_name": "Charbonnet",
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
+          "first_name": "Jahmyr",
+          "last_name": "Gibbs",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "SEA",
+          "team": "DET",
           "status": "Active",
-          "injury_status": null,
-          "age": 25,
+          "injury_status": "Out",
+          "age": 24,
           "years_exp": 3
         },
         {
@@ -5669,19 +5669,19 @@
           "years_exp": 9
         },
         {
-          "player_id": "4046",
-          "name": "Patrick Mahomes",
-          "first_name": "Patrick",
-          "last_name": "Mahomes",
+          "player_id": "6804",
+          "name": "Jordan Love",
+          "first_name": "Jordan",
+          "last_name": "Love",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "KC",
+          "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 31,
-          "years_exp": 9
+          "injury_status": null,
+          "age": 28,
+          "years_exp": 6
         }
       ],
       "taxi": [
@@ -7385,6 +7385,254 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1438635594539343872",
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797359963596,
+      "created_iso": "2026-12-15T18:39:23.596Z",
+      "week": 14,
+      "leg": 14,
+      "creator": "1131304330881077248",
+      "roster_ids": [
+        8
+      ],
+      "teams": [
+        {
+          "roster_id": 8,
+          "team_name": "PurpleRhane"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "9506",
+            "name": "Sean Tucker",
+            "first_name": "Sean",
+            "last_name": "Tucker",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 3
+          },
+          "roster_id": 8,
+          "team_name": "PurpleRhane"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "8154",
+            "name": "Brian Robinson Jr.",
+            "first_name": "Brian",
+            "last_name": "Robinson Jr.",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "ATL",
+            "status": "Inactive",
+            "injury_status": "IR",
+            "age": 27,
+            "years_exp": 4
+          },
+          "roster_id": 8,
+          "team_name": "PurpleRhane"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 18,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      }
+    },
+    {
+      "transaction_id": "1438582754248790016",
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797347365490,
+      "created_iso": "2026-12-15T15:09:25.490Z",
+      "week": 14,
+      "leg": 14,
+      "creator": "1129875387229560832",
+      "roster_ids": [
+        1
+      ],
+      "teams": [
+        {
+          "roster_id": 1,
+          "team_name": "Imperialist Junta"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12472",
+            "name": "Raheim Sanders",
+            "first_name": "Raheim",
+            "last_name": "Sanders",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "CLE",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1
+          },
+          "roster_id": 1,
+          "team_name": "Imperialist Junta"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11648",
+            "name": "Kedon Slovis",
+            "first_name": "Kedon",
+            "last_name": "Slovis",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": "ARI",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 2
+          },
+          "roster_id": 1,
+          "team_name": "Imperialist Junta"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 10,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      }
+    },
+    {
+      "transaction_id": "1438359284562804736",
+      "type": "waiver",
+      "status": "failed",
+      "created": 1797294086165,
+      "created_iso": "2026-12-15T00:21:26.165Z",
+      "week": 14,
+      "leg": 14,
+      "creator": "937819151345799168",
+      "roster_ids": [
+        10
+      ],
+      "teams": [
+        {
+          "roster_id": 10,
+          "team_name": "Sugerdaddy"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12472",
+            "name": "Raheim Sanders",
+            "first_name": "Raheim",
+            "last_name": "Sanders",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "CLE",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1
+          },
+          "roster_id": 10,
+          "team_name": "Sugerdaddy"
+        }
+      ],
+      "drops": [],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 4,
+      "metadata": {
+        "notes": "This player was claimed by another owner."
+      }
+    },
+    {
+      "transaction_id": "1438266878769266688",
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797272054907,
+      "created_iso": "2026-12-14T18:14:14.907Z",
+      "week": 14,
+      "leg": 14,
+      "creator": "1129897778072649728",
+      "roster_ids": [
+        4
+      ],
+      "teams": [
+        {
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "7694",
+            "name": "Tommy Tremble",
+            "first_name": "Tommy",
+            "last_name": "Tremble",
+            "position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "team": "CAR",
+            "status": "Active",
+            "injury_status": null,
+            "age": 26,
+            "years_exp": 5
+          },
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "11610",
+            "name": "Malik Washington",
+            "first_name": "Malik",
+            "last_name": "Washington",
+            "position": "WR",
+            "fantasy_positions": [
+              "WR"
+            ],
+            "team": "MIA",
+            "status": "Inactive",
+            "injury_status": "IR",
+            "age": 25,
+            "years_exp": 2
+          },
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 12,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      }
+    },
     {
       "transaction_id": "1436923014947016704",
       "type": "free_agent",
@@ -13472,248 +13720,6 @@
           "receiver": 2
         }
       ],
-      "waiver_bid": null,
-      "metadata": null
-    },
-    {
-      "transaction_id": "1418269166753857536",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1792504228822,
-      "created_iso": "2026-10-20T13:50:28.822Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1129877684336578560",
-      "roster_ids": [
-        2
-      ],
-      "teams": [
-        {
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "adds": [],
-      "drops": [
-        {
-          "player": {
-            "player_id": "7528",
-            "name": "Najee Harris",
-            "first_name": "Najee",
-            "last_name": "Harris",
-            "position": "RB",
-            "fantasy_positions": [
-              "RB"
-            ],
-            "team": null,
-            "status": "Active",
-            "injury_status": null,
-            "age": 28,
-            "years_exp": 5
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": null,
-      "metadata": null
-    },
-    {
-      "transaction_id": "1417982998078369792",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1792436000893,
-      "created_iso": "2026-10-19T18:53:20.893Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "859906411432366080",
-      "roster_ids": [
-        9
-      ],
-      "teams": [
-        {
-          "roster_id": 9,
-          "team_name": "The Crusty CreamPies"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "9229",
-            "name": "Anthony Richardson Sr.",
-            "first_name": "Anthony",
-            "last_name": "Richardson Sr.",
-            "position": "QB",
-            "fantasy_positions": [
-              "QB"
-            ],
-            "team": "IND",
-            "status": "Active",
-            "injury_status": null,
-            "age": 24,
-            "years_exp": 3
-          },
-          "roster_id": 9,
-          "team_name": "The Crusty CreamPies"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "6768",
-            "name": "Tua Tagovailoa",
-            "first_name": "Tua",
-            "last_name": "Tagovailoa",
-            "position": "QB",
-            "fantasy_positions": [
-              "QB"
-            ],
-            "team": null,
-            "status": "Active",
-            "injury_status": null,
-            "age": 28,
-            "years_exp": 6
-          },
-          "roster_id": 9,
-          "team_name": "The Crusty CreamPies"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": 0,
-      "metadata": {
-        "notes": "Your waiver claim was processed successfully!"
-      }
-    },
-    {
-      "transaction_id": "1417557217430851584",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1792334486876,
-      "created_iso": "2026-10-18T14:41:26.876Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1129877684336578560",
-      "roster_ids": [
-        2
-      ],
-      "teams": [
-        {
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "7528",
-            "name": "Najee Harris",
-            "first_name": "Najee",
-            "last_name": "Harris",
-            "position": "RB",
-            "fantasy_positions": [
-              "RB"
-            ],
-            "team": null,
-            "status": "Active",
-            "injury_status": null,
-            "age": 28,
-            "years_exp": 5
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "3321",
-            "name": "Tyreek Hill",
-            "first_name": "Tyreek",
-            "last_name": "Hill",
-            "position": "WR",
-            "fantasy_positions": [
-              "WR"
-            ],
-            "team": null,
-            "status": "Active",
-            "injury_status": "Sus",
-            "age": 31,
-            "years_exp": 10
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": null,
-      "metadata": null
-    },
-    {
-      "transaction_id": "1417528620515184640",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1792327668840,
-      "created_iso": "2026-10-18T12:47:48.840Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1129881968960901120",
-      "roster_ids": [
-        3
-      ],
-      "teams": [
-        {
-          "roster_id": 3,
-          "team_name": "Third Down Syndrome"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "13424",
-            "name": "Seth McGowan",
-            "first_name": "Seth",
-            "last_name": "McGowan",
-            "position": "RB",
-            "fantasy_positions": [
-              "RB"
-            ],
-            "team": "IND",
-            "status": "Active",
-            "injury_status": "Out",
-            "age": 25,
-            "years_exp": null
-          },
-          "roster_id": 3,
-          "team_name": "Third Down Syndrome"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "11577",
-            "name": "Will Shipley",
-            "first_name": "Will",
-            "last_name": "Shipley",
-            "position": "RB",
-            "fantasy_positions": [
-              "RB"
-            ],
-            "team": "PHI",
-            "status": "Active",
-            "injury_status": null,
-            "age": 24,
-            "years_exp": 2
-          },
-          "roster_id": 3,
-          "team_name": "Third Down Syndrome"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
       "waiver_bid": null,
       "metadata": null
     }
