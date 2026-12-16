@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:00:08.648Z",
+  "generated_at": "2026-12-16T21:00:04.944Z",
   "season": "2026",
   "week": 10,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-13T21:00:07.904Z",
+      "fetched_at": "2026-12-16T21:00:04.366Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-13T21:00:07.904Z",
+      "fetched_at": "2026-12-16T21:00:04.366Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-13T21:00:06.219Z",
+      "fetched_at": "2026-12-16T21:00:03.488Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -2650,7 +2650,7 @@
         "roster_id": 1,
         "owner_id": "1129875387229560832",
         "team_name": "Imperialist Junta",
-        "roster_status": "active_roster"
+        "roster_status": "reserve"
       },
       "league_status": "rostered",
       "projection_rank": 49,
@@ -5226,13 +5226,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.606Z",
-      "ownership": {
-        "roster_id": 4,
-        "owner_id": "1129897778072649728",
-        "team_name": "Raw Dawgs",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 100,
       "projection_sources": [
         "sleeper"
@@ -8688,8 +8683,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-17T05:00:43.560Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 4,
+        "owner_id": "1129897778072649728",
+        "team_name": "Raw Dawgs",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 173,
       "projection_sources": [
         "sleeper"
@@ -14290,7 +14290,7 @@
     },
     {
       "player_id": "13603",
-      "name": "Gregory Desrosiers Jr.",
+      "name": "Gregory Desrosiers",
       "position": "RB",
       "fantasy_positions": [
         "RB"
@@ -16601,14 +16601,6 @@
           "projected_points": 10.24
         },
         {
-          "player_id": "11610",
-          "name": "Malik Washington",
-          "position": "WR",
-          "team": "MIA",
-          "opponent": "IND",
-          "projected_points": 9.42
-        },
-        {
           "player_id": "7600",
           "name": "Pat Freiermuth",
           "position": "TE",
@@ -16623,6 +16615,14 @@
           "team": "TEN",
           "opponent": "JAX",
           "projected_points": 8.55
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "opponent": "NO",
+          "projected_points": 5.93
         },
         {
           "player_id": "11584",
@@ -16987,14 +16987,6 @@
       ],
       "projected_bench": [
         {
-          "player_id": "11559",
-          "name": "Michael Penix Jr.",
-          "position": "QB",
-          "team": "ATL",
-          "opponent": "KC",
-          "projected_points": 14.92
-        },
-        {
           "player_id": "13269",
           "name": "Fernando Mendoza",
           "position": "QB",
@@ -17051,18 +17043,26 @@
           "projected_points": 0.86
         },
         {
-          "player_id": "11648",
-          "name": "Kedon Slovis",
-          "position": "QB",
-          "team": "ARI",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
           "player_id": "12519",
           "name": "Luther Burden III",
           "position": "WR",
           "team": "CHI",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
           "opponent": null,
           "projected_points": 0
         },
@@ -17244,14 +17244,6 @@
           "projected_points": 2.82
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
-          "position": "RB",
-          "team": "ATL",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
           "player_id": "13279",
           "name": "Carnell Tate",
           "position": "WR",
@@ -17272,6 +17264,14 @@
           "name": "Jake Ferguson",
           "position": "TE",
           "team": "DAL",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
           "opponent": null,
           "projected_points": 0
         }
