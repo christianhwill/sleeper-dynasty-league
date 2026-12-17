@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:00:04.068Z",
+  "generated_at": "2026-12-17T00:00:03.707Z",
   "season": "2026",
   "transactions": [
     {
@@ -17907,6 +17907,136 @@
       "metadata": {
         "notes": "Your waiver claim was processed successfully!"
       }
+    },
+    {
+      "transaction_id": "1438998253147258880",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797446428146,
+      "created_iso": "2026-12-16T18:40:28.146Z",
+      "week": 15,
+      "leg": 15,
+      "creator": "1129877684336578560",
+      "roster_ids": [
+        2
+      ],
+      "teams": [
+        {
+          "roster_id": 2,
+          "team_name": "Cam dog"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12787",
+            "name": "Josh Williams",
+            "first_name": "Josh",
+            "last_name": "Williams",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 1
+          },
+          "roster_id": 2,
+          "team_name": "Cam dog"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "12496",
+            "name": "Tai Felton",
+            "first_name": "Tai",
+            "last_name": "Felton",
+            "position": "WR",
+            "fantasy_positions": [
+              "WR"
+            ],
+            "team": "MIN",
+            "status": "Active",
+            "injury_status": null,
+            "age": 23,
+            "years_exp": 1
+          },
+          "roster_id": 2,
+          "team_name": "Cam dog"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
+    },
+    {
+      "transaction_id": "1439036147937312768",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797455462968,
+      "created_iso": "2026-12-16T21:11:02.968Z",
+      "week": 15,
+      "leg": 15,
+      "creator": "1129897778072649728",
+      "roster_ids": [
+        4
+      ],
+      "teams": [
+        {
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "4144",
+            "name": "Jonnu Smith",
+            "first_name": "Jonnu",
+            "last_name": "Smith",
+            "position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "team": "GB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 31,
+            "years_exp": 9
+          },
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "5870",
+            "name": "Daniel Jones",
+            "first_name": "Daniel",
+            "last_name": "Jones",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": "ATL",
+            "status": "Active",
+            "injury_status": null,
+            "age": 29,
+            "years_exp": 7
+          },
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
     }
   ]
 }
