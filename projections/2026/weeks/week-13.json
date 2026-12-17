@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:00:05.197Z",
+  "generated_at": "2026-12-17T18:00:04.273Z",
   "season": "2026",
   "week": 13,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-14T18:00:04.793Z",
+      "fetched_at": "2026-12-17T18:00:03.798Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-14T18:00:04.793Z",
+      "fetched_at": "2026-12-17T18:00:03.798Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-14T18:00:04.025Z",
+      "fetched_at": "2026-12-17T18:00:03.397Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 349,
-    "rostered_player_count_with_projection": 156,
+    "rostered_player_count_with_projection": 159,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -1627,7 +1627,7 @@
         "roster_id": 1,
         "owner_id": "1129875387229560832",
         "team_name": "Imperialist Junta",
-        "roster_status": "active_roster"
+        "roster_status": "reserve"
       },
       "league_status": "rostered",
       "projection_rank": 29,
@@ -3265,13 +3265,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.505Z",
-      "ownership": {
-        "roster_id": 1,
-        "owner_id": "1129875387229560832",
-        "team_name": "Imperialist Junta",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 61,
       "projection_sources": [
         "sleeper"
@@ -8462,8 +8457,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.441Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 8,
+        "owner_id": "1131304330881077248",
+        "team_name": "PurpleRhane",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 168,
       "projection_sources": [
         "sleeper"
@@ -9317,8 +9317,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.535Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 4,
+        "owner_id": "1129897778072649728",
+        "team_name": "Raw Dawgs",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 187,
       "projection_sources": [
         "sleeper"
@@ -9515,7 +9520,7 @@
     },
     {
       "player_id": "13603",
-      "name": "Gregory Desrosiers Jr.",
+      "name": "Gregory Desrosiers",
       "position": "RB",
       "fantasy_positions": [
         "RB"
@@ -10268,13 +10273,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.605Z",
-      "ownership": {
-        "roster_id": 2,
-        "owner_id": "1129877684336578560",
-        "team_name": "Cam dog",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 208,
       "projection_sources": [
         "sleeper"
@@ -11307,8 +11307,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.390Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 4,
+        "owner_id": "1129897778072649728",
+        "team_name": "Raw Dawgs",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 232,
       "projection_sources": [
         "sleeper"
@@ -14118,8 +14123,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.443Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 2,
+        "owner_id": "1129877684336578560",
+        "team_name": "Cam dog",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 299,
       "projection_sources": [
         "sleeper"
@@ -14491,8 +14501,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.281Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 1,
+        "owner_id": "1129875387229560832",
+        "team_name": "Imperialist Junta",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 308,
       "projection_sources": [
         "sleeper"
@@ -16699,18 +16714,26 @@
           "projected_points": 7.07
         },
         {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "opponent": "MIN",
+          "projected_points": 4.49
+        },
+        {
+          "player_id": "4144",
+          "name": "Jonnu Smith",
+          "position": "TE",
+          "team": "GB",
+          "opponent": "NO",
+          "projected_points": 2.27
+        },
+        {
           "player_id": "12540",
           "name": "Chimere Dike",
           "position": "WR",
           "team": "TEN",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "5870",
-          "name": "Daniel Jones",
-          "position": "QB",
-          "team": "ATL",
           "opponent": null,
           "projected_points": 0
         },
@@ -16727,14 +16750,6 @@
           "name": "Jonathan Taylor",
           "position": "RB",
           "team": "IND",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "11610",
-          "name": "Malik Washington",
-          "position": "WR",
-          "team": "MIA",
           "opponent": null,
           "projected_points": 0
         },
@@ -16959,207 +16974,6 @@
       "weekly_projection_rank": 4
     },
     {
-      "roster_id": 1,
-      "owner_id": "1129875387229560832",
-      "team_name": "Imperialist Junta",
-      "projected_points": 117.26,
-      "lineup_projection_coverage": 1,
-      "projected_starter_count": 9,
-      "projected_starters_with_points": 9,
-      "optimal_lineup": [
-        {
-          "slot": "QB",
-          "player": {
-            "player_id": "11559",
-            "name": "Michael Penix Jr.",
-            "position": "QB",
-            "team": "ATL",
-            "opponent": "DET"
-          },
-          "projected_points": 16.98
-        },
-        {
-          "slot": "RB",
-          "player": {
-            "player_id": "11586",
-            "name": "Blake Corum",
-            "position": "RB",
-            "team": "LAR",
-            "opponent": "KC"
-          },
-          "projected_points": 14.27
-        },
-        {
-          "slot": "RB",
-          "player": {
-            "player_id": "7611",
-            "name": "Rhamondre Stevenson",
-            "position": "RB",
-            "team": "NE",
-            "opponent": "BUF"
-          },
-          "projected_points": 14.16
-        },
-        {
-          "slot": "WR",
-          "player": {
-            "player_id": "12519",
-            "name": "Luther Burden III",
-            "position": "WR",
-            "team": "CHI",
-            "opponent": "JAX"
-          },
-          "projected_points": 14.77
-        },
-        {
-          "slot": "WR",
-          "player": {
-            "player_id": "12526",
-            "name": "Tetairoa McMillan",
-            "position": "WR",
-            "team": "CAR",
-            "opponent": "MIN"
-          },
-          "projected_points": 13.4
-        },
-        {
-          "slot": "TE",
-          "player": {
-            "player_id": "7553",
-            "name": "Kyle Pitts Sr.",
-            "position": "TE",
-            "team": "ATL",
-            "opponent": "DET"
-          },
-          "projected_points": 9.96
-        },
-        {
-          "slot": "FLEX",
-          "player": {
-            "player_id": "13296",
-            "name": "Caleb Douglas",
-            "position": "WR",
-            "team": "MIA",
-            "opponent": "DEN"
-          },
-          "projected_points": 8.22
-        },
-        {
-          "slot": "FLEX",
-          "player": {
-            "player_id": "13394",
-            "name": "Josh Cameron",
-            "position": "WR",
-            "team": "JAX",
-            "opponent": "CHI"
-          },
-          "projected_points": 8.42
-        },
-        {
-          "slot": "SUPER_FLEX",
-          "player": {
-            "player_id": "9758",
-            "name": "C.J. Stroud",
-            "position": "QB",
-            "team": "HOU",
-            "opponent": "PIT"
-          },
-          "projected_points": 17.08
-        }
-      ],
-      "projected_bench": [
-        {
-          "player_id": "11648",
-          "name": "Kedon Slovis",
-          "position": "QB",
-          "team": "ARI",
-          "opponent": "PHI",
-          "projected_points": 13.08
-        },
-        {
-          "player_id": "9500",
-          "name": "Josh Downs",
-          "position": "WR",
-          "team": "KC",
-          "opponent": "LAR",
-          "projected_points": 8
-        },
-        {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "position": "RB",
-          "team": "CLE",
-          "opponent": "CIN",
-          "projected_points": 7.75
-        },
-        {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
-          "position": "RB",
-          "team": "KC",
-          "opponent": "LAR",
-          "projected_points": 7.5
-        },
-        {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "team": "TEN",
-          "opponent": "WAS",
-          "projected_points": 7.37
-        },
-        {
-          "player_id": "13320",
-          "name": "Zachariah Branch",
-          "position": "WR",
-          "team": "ATL",
-          "opponent": "DET",
-          "projected_points": 5.62
-        },
-        {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI",
-          "opponent": "PHI",
-          "projected_points": 5.26
-        },
-        {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "12545",
-          "name": "Tyler Shough",
-          "position": "QB",
-          "team": "NO",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "position": "TE",
-          "team": "IND",
-          "opponent": null,
-          "projected_points": 0
-        }
-      ],
-      "weekly_projection_rank": 5
-    },
-    {
       "roster_id": 5,
       "owner_id": "1129909167751426048",
       "team_name": "BING BONG",
@@ -17358,7 +17172,7 @@
           "projected_points": 0
         }
       ],
-      "weekly_projection_rank": 6
+      "weekly_projection_rank": 5
     },
     {
       "roster_id": 8,
@@ -17495,12 +17309,12 @@
           "projected_points": 8.62
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
+          "player_id": "9506",
+          "name": "Sean Tucker",
           "position": "RB",
-          "team": "ATL",
-          "opponent": null,
-          "projected_points": 0
+          "team": "TB",
+          "opponent": "LAC",
+          "projected_points": 5.45
         },
         {
           "player_id": "11564",
@@ -17555,6 +17369,207 @@
           "name": "Zay Flowers",
           "position": "WR",
           "team": "BAL",
+          "opponent": null,
+          "projected_points": 0
+        }
+      ],
+      "weekly_projection_rank": 6
+    },
+    {
+      "roster_id": 1,
+      "owner_id": "1129875387229560832",
+      "team_name": "Imperialist Junta",
+      "projected_points": 108.28,
+      "lineup_projection_coverage": 1,
+      "projected_starter_count": 9,
+      "projected_starters_with_points": 9,
+      "optimal_lineup": [
+        {
+          "slot": "QB",
+          "player": {
+            "player_id": "9758",
+            "name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "opponent": "PIT"
+          },
+          "projected_points": 17.08
+        },
+        {
+          "slot": "RB",
+          "player": {
+            "player_id": "11586",
+            "name": "Blake Corum",
+            "position": "RB",
+            "team": "LAR",
+            "opponent": "KC"
+          },
+          "projected_points": 14.27
+        },
+        {
+          "slot": "RB",
+          "player": {
+            "player_id": "7611",
+            "name": "Rhamondre Stevenson",
+            "position": "RB",
+            "team": "NE",
+            "opponent": "BUF"
+          },
+          "projected_points": 14.16
+        },
+        {
+          "slot": "WR",
+          "player": {
+            "player_id": "12519",
+            "name": "Luther Burden III",
+            "position": "WR",
+            "team": "CHI",
+            "opponent": "JAX"
+          },
+          "projected_points": 14.77
+        },
+        {
+          "slot": "WR",
+          "player": {
+            "player_id": "12526",
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "team": "CAR",
+            "opponent": "MIN"
+          },
+          "projected_points": 13.4
+        },
+        {
+          "slot": "TE",
+          "player": {
+            "player_id": "7553",
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "team": "ATL",
+            "opponent": "DET"
+          },
+          "projected_points": 9.96
+        },
+        {
+          "slot": "FLEX",
+          "player": {
+            "player_id": "13296",
+            "name": "Caleb Douglas",
+            "position": "WR",
+            "team": "MIA",
+            "opponent": "DEN"
+          },
+          "projected_points": 8.22
+        },
+        {
+          "slot": "FLEX",
+          "player": {
+            "player_id": "13394",
+            "name": "Josh Cameron",
+            "position": "WR",
+            "team": "JAX",
+            "opponent": "CHI"
+          },
+          "projected_points": 8.42
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player": {
+            "player_id": "9500",
+            "name": "Josh Downs",
+            "position": "WR",
+            "team": "KC",
+            "opponent": "LAR"
+          },
+          "projected_points": 8
+        }
+      ],
+      "projected_bench": [
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "opponent": "CIN",
+          "projected_points": 7.75
+        },
+        {
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC",
+          "opponent": "LAR",
+          "projected_points": 7.5
+        },
+        {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN",
+          "opponent": "WAS",
+          "projected_points": 7.37
+        },
+        {
+          "player_id": "13320",
+          "name": "Zachariah Branch",
+          "position": "WR",
+          "team": "ATL",
+          "opponent": "DET",
+          "projected_points": 5.62
+        },
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "opponent": "PHI",
+          "projected_points": 5.26
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "opponent": "CIN",
+          "projected_points": 0.32
+        },
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "12545",
+          "name": "Tyler Shough",
+          "position": "QB",
+          "team": "NO",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND",
           "opponent": null,
           "projected_points": 0
         }
@@ -17696,12 +17711,12 @@
           "projected_points": 6.08
         },
         {
-          "player_id": "12496",
-          "name": "Tai Felton",
-          "position": "WR",
-          "team": "MIN",
-          "opponent": "CAR",
-          "projected_points": 3.56
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB",
+          "opponent": "LAC",
+          "projected_points": 0.43
         },
         {
           "player_id": "5859",
@@ -18220,7 +18235,7 @@
         "roster_id": 1,
         "owner_id": "1129875387229560832",
         "team_name": "Imperialist Junta",
-        "projected_points": 117.26,
+        "projected_points": 108.28,
         "lineup_projection_coverage": 1
       },
       "team_2": {
@@ -18230,9 +18245,9 @@
         "projected_points": 115.3,
         "lineup_projection_coverage": 1
       },
-      "projected_winner_roster_id": 1,
-      "projected_winner_team": "Imperialist Junta",
-      "projected_margin": 1.96,
+      "projected_winner_roster_id": 8,
+      "projected_winner_team": "PurpleRhane",
+      "projected_margin": 7.02,
       "projected_tie": false
     },
     {
