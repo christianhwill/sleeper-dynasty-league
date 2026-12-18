@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:00:07.867Z",
+  "generated_at": "2026-12-18T18:00:08.074Z",
   "season": "2026",
   "week": 2,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-15T18:00:07.531Z",
+      "fetched_at": "2026-12-18T18:00:07.838Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-15T18:00:04.788Z",
+      "fetched_at": "2026-12-18T18:00:04.174Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-15T18:00:03.685Z",
+      "fetched_at": "2026-12-18T18:00:03.582Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -2722,13 +2722,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:58.141Z",
-      "ownership": {
-        "roster_id": 4,
-        "owner_id": "1129897778072649728",
-        "team_name": "Raw Dawgs",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 50,
       "projection_sources": [
         "sleeper"
@@ -6170,8 +6165,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:58.032Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 5,
+        "owner_id": "1129909167751426048",
+        "team_name": "BING BONG",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 119,
       "projection_sources": [
         "sleeper"
@@ -6558,13 +6558,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:58.149Z",
-      "ownership": {
-        "roster_id": 4,
-        "owner_id": "1129897778072649728",
-        "team_name": "Raw Dawgs",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 127,
       "projection_sources": [
         "sleeper"
@@ -7060,13 +7055,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:58.088Z",
-      "ownership": {
-        "roster_id": 5,
-        "owner_id": "1129909167751426048",
-        "team_name": "BING BONG",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 137,
       "projection_sources": [
         "sleeper"
@@ -9376,13 +9366,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:57.895Z",
-      "ownership": {
-        "roster_id": 8,
-        "owner_id": "1131304330881077248",
-        "team_name": "PurpleRhane",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 185,
       "projection_sources": [
         "sleeper"
@@ -9953,8 +9938,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:57.729Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 1,
+        "owner_id": "1129875387229560832",
+        "team_name": "Imperialist Junta",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 197,
       "projection_sources": [
         "sleeper"
@@ -10137,13 +10127,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:58.098Z",
-      "ownership": {
-        "roster_id": 2,
-        "owner_id": "1129877684336578560",
-        "team_name": "Cam dog",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 201,
       "projection_sources": [
         "sleeper"
@@ -10539,8 +10524,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:57.902Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 4,
+        "owner_id": "1129897778072649728",
+        "team_name": "Raw Dawgs",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 210,
       "projection_sources": [
         "sleeper"
@@ -11470,8 +11460,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:57.968Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 4,
+        "owner_id": "1129897778072649728",
+        "team_name": "Raw Dawgs",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 231,
       "projection_sources": [
         "sleeper"
@@ -11801,7 +11796,7 @@
         "roster_id": 1,
         "owner_id": "1129875387229560832",
         "team_name": "Imperialist Junta",
-        "roster_status": "reserve"
+        "roster_status": "active_roster"
       },
       "league_status": "rostered",
       "projection_rank": 238,
@@ -13650,8 +13645,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-22T04:00:57.810Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 8,
+        "owner_id": "1131304330881077248",
+        "team_name": "PurpleRhane",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 280,
       "projection_sources": [
         "sleeper"
@@ -18688,14 +18688,6 @@
           "projected_points": 18.2
         },
         {
-          "player_id": "5870",
-          "name": "Daniel Jones",
-          "position": "QB",
-          "team": "ATL",
-          "opponent": "KC",
-          "projected_points": 14.77
-        },
-        {
           "player_id": "11646",
           "name": "Jalen Coker",
           "position": "WR",
@@ -18728,14 +18720,6 @@
           "projected_points": 10.39
         },
         {
-          "player_id": "11610",
-          "name": "Malik Washington",
-          "position": "WR",
-          "team": "MIA",
-          "opponent": "SF",
-          "projected_points": 9.26
-        },
-        {
           "player_id": "7600",
           "name": "Pat Freiermuth",
           "position": "TE",
@@ -18750,6 +18734,22 @@
           "team": "TEN",
           "opponent": "PHI",
           "projected_points": 7.7
+        },
+        {
+          "player_id": "4144",
+          "name": "Jonnu Smith",
+          "position": "TE",
+          "team": "GB",
+          "opponent": "NYJ",
+          "projected_points": 4.37
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "opponent": "ATL",
+          "projected_points": 3.78
         },
         {
           "player_id": "12540",
@@ -19106,6 +19106,14 @@
           "projected_points": 9.81
         },
         {
+          "player_id": "9754",
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC",
+          "opponent": "LV",
+          "projected_points": 9.79
+        },
+        {
           "player_id": "5844",
           "name": "T.J. Hockenson",
           "position": "TE",
@@ -19128,14 +19136,6 @@
           "team": "TEN",
           "opponent": "PHI",
           "projected_points": 8.88
-        },
-        {
-          "player_id": "8136",
-          "name": "Rachaad White",
-          "position": "RB",
-          "team": "WAS",
-          "opponent": "DAL",
-          "projected_points": 8.83
         },
         {
           "player_id": "11576",
@@ -19331,20 +19331,20 @@
           "projected_points": 6.12
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
-          "position": "RB",
-          "team": "ATL",
-          "opponent": "CAR",
-          "projected_points": 5.96
-        },
-        {
           "player_id": "13324",
           "name": "Matt Hibner",
           "position": "TE",
           "team": "BAL",
           "opponent": "NO",
           "projected_points": 2.24
+        },
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "opponent": "CLE",
+          "projected_points": 1.83
         },
         {
           "player_id": "13293",
@@ -19701,6 +19701,22 @@
           "projected_points": 8.79
         },
         {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "opponent": "TB",
+          "projected_points": 5.21
+        },
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "opponent": "TEN",
+          "projected_points": 3.44
+        },
+        {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
@@ -19753,22 +19769,6 @@
           "name": "Harrison Wallace III",
           "position": "WR",
           "team": "ARI",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "11648",
-          "name": "Kedon Slovis",
-          "position": "QB",
-          "team": "ARI",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "11559",
-          "name": "Michael Penix Jr.",
-          "position": "QB",
-          "team": "ATL",
           "opponent": null,
           "projected_points": 0
         }
@@ -20111,14 +20111,6 @@
           "projected_points": 5.89
         },
         {
-          "player_id": "12496",
-          "name": "Tai Felton",
-          "position": "WR",
-          "team": "MIN",
-          "opponent": "CHI",
-          "projected_points": 5.01
-        },
-        {
           "player_id": "12495",
           "name": "Ollie Gordon II",
           "position": "RB",
@@ -20163,6 +20155,14 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB",
           "opponent": null,
           "projected_points": 0
         },
