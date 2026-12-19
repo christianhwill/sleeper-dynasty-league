@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:00:07.566Z",
+  "generated_at": "2026-12-19T21:00:06.571Z",
   "season": "2026",
   "week": 11,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-16T21:00:07.149Z",
+      "fetched_at": "2026-12-19T21:00:06.303Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-16T21:00:04.366Z",
+      "fetched_at": "2026-12-19T21:00:03.896Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-16T21:00:03.488Z",
+      "fetched_at": "2026-12-19T21:00:03.462Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 331,
-    "rostered_player_count_with_projection": 148,
+    "rostered_player_count_with_projection": 147,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -5599,13 +5599,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-24T05:00:24.509Z",
-      "ownership": {
-        "roster_id": 5,
-        "owner_id": "1129909167751426048",
-        "team_name": "BING BONG",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 108,
       "projection_sources": [
         "sleeper"
@@ -6229,8 +6224,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-24T05:00:24.273Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 5,
+        "owner_id": "1129909167751426048",
+        "team_name": "BING BONG",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 121,
       "projection_sources": [
         "sleeper"
@@ -8343,13 +8343,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-24T05:00:24.314Z",
-      "ownership": {
-        "roster_id": 2,
-        "owner_id": "1129877684336578560",
-        "team_name": "Cam dog",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 166,
       "projection_sources": [
         "sleeper"
@@ -15693,18 +15688,18 @@
           "projected_points": 5.65
         },
         {
-          "player_id": "5870",
-          "name": "Daniel Jones",
-          "position": "QB",
-          "team": "ATL",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
           "player_id": "2133",
           "name": "Davante Adams",
           "position": "WR",
           "team": "LAR",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "4144",
+          "name": "Jonnu Smith",
+          "position": "TE",
+          "team": "GB",
           "opponent": null,
           "projected_points": 0
         },
@@ -16288,12 +16283,12 @@
           "projected_points": 9.29
         },
         {
-          "player_id": "8136",
-          "name": "Rachaad White",
-          "position": "RB",
-          "team": "WAS",
-          "opponent": "CIN",
-          "projected_points": 8.61
+          "player_id": "9754",
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC",
+          "opponent": "NYJ",
+          "projected_points": 7.85
         },
         {
           "player_id": "11624",
@@ -16690,14 +16685,6 @@
           "projected_points": 6.12
         },
         {
-          "player_id": "12496",
-          "name": "Tai Felton",
-          "position": "WR",
-          "team": "MIN",
-          "opponent": "SF",
-          "projected_points": 4.92
-        },
-        {
           "player_id": "5859",
           "name": "A.J. Brown",
           "position": "WR",
@@ -16734,6 +16721,14 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB",
           "opponent": null,
           "projected_points": 0
         },
