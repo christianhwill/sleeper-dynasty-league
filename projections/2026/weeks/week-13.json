@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:00:04.273Z",
+  "generated_at": "2026-12-20T18:00:24.857Z",
   "season": "2026",
   "week": 13,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-17T18:00:03.798Z",
+      "fetched_at": "2026-12-20T18:00:24.314Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-17T18:00:03.798Z",
+      "fetched_at": "2026-12-20T18:00:24.314Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-17T18:00:03.397Z",
+      "fetched_at": "2026-12-20T18:00:23.750Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -7611,8 +7611,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.376Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 5,
+        "owner_id": "1129909167751426048",
+        "team_name": "BING BONG",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 150,
       "projection_sources": [
         "sleeper"
@@ -8406,13 +8411,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-08T05:00:21.448Z",
-      "ownership": {
-        "roster_id": 5,
-        "owner_id": "1129909167751426048",
-        "team_name": "BING BONG",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 167,
       "projection_sources": [
         "sleeper"
@@ -17092,20 +17092,20 @@
           "projected_points": 7.48
         },
         {
+          "player_id": "9754",
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC",
+          "opponent": "TB",
+          "projected_points": 6.18
+        },
+        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
           "team": "KC",
           "opponent": "LAR",
           "projected_points": 5.6
-        },
-        {
-          "player_id": "8136",
-          "name": "Rachaad White",
-          "position": "RB",
-          "team": "WAS",
-          "opponent": "TEN",
-          "projected_points": 5.47
         },
         {
           "player_id": "12530",
