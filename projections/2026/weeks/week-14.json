@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:00:28.038Z",
+  "generated_at": "2026-12-23T18:01:05.529Z",
   "season": "2026",
   "week": 14,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-20T18:00:27.633Z",
+      "fetched_at": "2026-12-23T18:01:05.148Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-20T18:00:24.314Z",
+      "fetched_at": "2026-12-23T18:00:59.398Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-20T18:00:23.750Z",
+      "fetched_at": "2026-12-23T18:00:58.627Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 374,
-    "rostered_player_count_with_projection": 175,
+    "rostered_player_count_with_projection": 176,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -8750,8 +8750,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-15T05:00:54.541Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 10,
+        "owner_id": "937819151345799168",
+        "team_name": "Sugerdaddy",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 173,
       "projection_sources": [
         "sleeper"
@@ -17561,12 +17566,12 @@
           "projected_points": 7.58
         },
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
-          "team": "JAX",
-          "opponent": null,
-          "projected_points": 0
+          "team": "SEA",
+          "opponent": "NYG",
+          "projected_points": 5.78
         },
         {
           "player_id": "9221",
