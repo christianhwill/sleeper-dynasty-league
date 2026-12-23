@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:01:01.665Z",
+  "generated_at": "2026-12-23T12:00:57.250Z",
   "season": "2026",
   "transactions": [
     {
@@ -18102,6 +18102,73 @@
       "waiver_budget": [],
       "waiver_bid": null,
       "metadata": null
+    },
+    {
+      "transaction_id": "1441252714783727616",
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797983933687,
+      "created_iso": "2026-12-22T23:58:53.687Z",
+      "week": 15,
+      "leg": 15,
+      "creator": "937819151345799168",
+      "roster_ids": [
+        10
+      ],
+      "teams": [
+        {
+          "roster_id": 10,
+          "team_name": "Sugerdaddy"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11435",
+            "name": "Emanuel Wilson",
+            "first_name": "Emanuel",
+            "last_name": "Wilson",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "SEA",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 3
+          },
+          "roster_id": 10,
+          "team_name": "Sugerdaddy"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "10219",
+            "name": "Chris Rodriguez Jr.",
+            "first_name": "Chris",
+            "last_name": "Rodriguez Jr.",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "JAX",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 3
+          },
+          "roster_id": 10,
+          "team_name": "Sugerdaddy"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 16,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      }
     }
   ]
 }
