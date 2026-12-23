@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:01:01.665Z",
+  "generated_at": "2026-12-23T12:00:57.250Z",
   "season": "2026",
   "league": {
     "league_id": "1327788752298336256",
@@ -55,7 +55,7 @@
       "trade_review_days": 1,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 15,
+      "leg": 16,
       "reserve_slots": 1,
       "reserve_allow_cov": 1,
       "daily_waivers_last_ran": 11
@@ -147,7 +147,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 3
       },
       "record": {
@@ -1863,7 +1863,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 85,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 12
       },
       "record": {
@@ -4082,7 +4082,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 89,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 6
       },
       "record": {
@@ -5174,8 +5174,8 @@
         "ppts_decimal": 26,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 45,
-        "waiver_position": 7,
+        "waiver_budget_used": 61,
+        "waiver_position": 10,
         "wins": 12
       },
       "record": {
@@ -5187,15 +5187,15 @@
       },
       "players": [
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "first_name": "Chris",
-          "last_name": "Rodriguez Jr.",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "first_name": "Emanuel",
+          "last_name": "Wilson",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "JAX",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null,
           "age": 27,
@@ -5594,19 +5594,19 @@
           "years_exp": 4
         },
         {
-          "player_id": "7547",
-          "name": "Amon-Ra St. Brown",
-          "first_name": "Amon-Ra",
-          "last_name": "St. Brown",
+          "player_id": "12501",
+          "name": "Matthew Golden",
+          "first_name": "Matthew",
+          "last_name": "Golden",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "DET",
+          "team": "GB",
           "status": "Active",
-          "injury_status": "Out",
-          "age": 27,
-          "years_exp": 5
+          "injury_status": null,
+          "age": 23,
+          "years_exp": 1
         },
         {
           "player_id": "8167",
@@ -5639,19 +5639,19 @@
           "years_exp": 9
         },
         {
-          "player_id": "12501",
-          "name": "Matthew Golden",
-          "first_name": "Matthew",
-          "last_name": "Golden",
+          "player_id": "8144",
+          "name": "Chris Olave",
+          "first_name": "Chris",
+          "last_name": "Olave",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "GB",
+          "team": "NO",
           "status": "Active",
           "injury_status": null,
-          "age": 23,
-          "years_exp": 1
+          "age": 26,
+          "years_exp": 4
         },
         {
           "player_id": "4034",
@@ -7385,6 +7385,73 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1441252714783727616",
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797983933687,
+      "created_iso": "2026-12-22T23:58:53.687Z",
+      "week": 15,
+      "leg": 15,
+      "creator": "937819151345799168",
+      "roster_ids": [
+        10
+      ],
+      "teams": [
+        {
+          "roster_id": 10,
+          "team_name": "Sugerdaddy"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11435",
+            "name": "Emanuel Wilson",
+            "first_name": "Emanuel",
+            "last_name": "Wilson",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "SEA",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 3
+          },
+          "roster_id": 10,
+          "team_name": "Sugerdaddy"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "10219",
+            "name": "Chris Rodriguez Jr.",
+            "first_name": "Chris",
+            "last_name": "Rodriguez Jr.",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "JAX",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 3
+          },
+          "roster_id": 10,
+          "team_name": "Sugerdaddy"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": 16,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      }
+    },
     {
       "transaction_id": "1439297776004395008",
       "type": "free_agent",
@@ -13669,53 +13736,6 @@
       "waiver_budget": [],
       "waiver_bid": null,
       "metadata": null
-    },
-    {
-      "transaction_id": "1418276269681803264",
-      "type": "waiver",
-      "status": "failed",
-      "created": 1792505922293,
-      "created_iso": "2026-10-20T14:18:42.293Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1129881968960901120",
-      "roster_ids": [
-        3
-      ],
-      "teams": [
-        {
-          "roster_id": 3,
-          "team_name": "Third Down Syndrome"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "9230",
-            "name": "Tanner McKee",
-            "first_name": "Tanner",
-            "last_name": "McKee",
-            "position": "QB",
-            "fantasy_positions": [
-              "QB"
-            ],
-            "team": "PHI",
-            "status": "Active",
-            "injury_status": null,
-            "age": 26,
-            "years_exp": 3
-          },
-          "roster_id": 3,
-          "team_name": "Third Down Syndrome"
-        }
-      ],
-      "drops": [],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": 0,
-      "metadata": {
-        "notes": "This player was claimed by another owner."
-      }
     }
   ]
 }
