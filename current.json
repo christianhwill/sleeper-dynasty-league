@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:00:57.250Z",
+  "generated_at": "2026-12-24T00:01:00.453Z",
   "season": "2026",
   "league": {
     "league_id": "1327788752298336256",
@@ -2282,18 +2282,18 @@
           "years_exp": 4
         },
         {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "first_name": "Pat",
-          "last_name": "Freiermuth",
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "first_name": "Tommy",
+          "last_name": "Tremble",
           "position": "TE",
           "fantasy_positions": [
             "TE"
           ],
-          "team": "PIT",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null,
-          "age": 28,
+          "age": 26,
           "years_exp": 5
         },
         {
@@ -3547,6 +3547,21 @@
           "years_exp": 2
         },
         {
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "first_name": "Tyrone",
+          "last_name": "Tracy Jr.",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": null,
+          "age": 27,
+          "years_exp": 2
+        },
+        {
           "player_id": "12474",
           "name": "Woody Marks",
           "first_name": "Woody",
@@ -3740,21 +3755,6 @@
           "injury_status": null,
           "age": 27,
           "years_exp": 6
-        },
-        {
-          "player_id": "8111",
-          "name": "Cade Otton",
-          "first_name": "Cade",
-          "last_name": "Otton",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null,
-          "age": 27,
-          "years_exp": 4
         },
         {
           "player_id": "8112",
@@ -7385,6 +7385,71 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1441481276996489216",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798038427164,
+      "created_iso": "2026-12-23T15:07:07.164Z",
+      "week": 16,
+      "leg": 16,
+      "creator": "1131294900231815168",
+      "roster_ids": [
+        7
+      ],
+      "teams": [
+        {
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11655",
+            "name": "Tyrone Tracy Jr.",
+            "first_name": "Tyrone",
+            "last_name": "Tracy Jr.",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "NYG",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 2
+          },
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "8111",
+            "name": "Cade Otton",
+            "first_name": "Cade",
+            "last_name": "Otton",
+            "position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 4
+          },
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
+    },
     {
       "transaction_id": "1441252714783727616",
       "type": "waiver",
@@ -13691,51 +13756,6 @@
       "metadata": {
         "notes": "Your waiver claim was processed successfully!"
       }
-    },
-    {
-      "transaction_id": "1418277307952513024",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1792506169835,
-      "created_iso": "2026-10-20T14:22:49.835Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1131304330881077248",
-      "roster_ids": [
-        8
-      ],
-      "teams": [
-        {
-          "roster_id": 8,
-          "team_name": "PurpleRhane"
-        }
-      ],
-      "adds": [],
-      "drops": [
-        {
-          "player": {
-            "player_id": "12493",
-            "name": "Oronde Gadsden",
-            "first_name": "Oronde",
-            "last_name": "Gadsden",
-            "position": "TE",
-            "fantasy_positions": [
-              "TE"
-            ],
-            "team": "LAC",
-            "status": "Active",
-            "injury_status": null,
-            "age": 23,
-            "years_exp": 1
-          },
-          "roster_id": 8,
-          "team_name": "PurpleRhane"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": null,
-      "metadata": null
     }
   ]
 }
