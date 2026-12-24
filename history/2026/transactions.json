@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:00:57.250Z",
+  "generated_at": "2026-12-24T00:01:00.453Z",
   "season": "2026",
   "transactions": [
     {
@@ -18169,6 +18169,71 @@
       "metadata": {
         "notes": "Your waiver claim was processed successfully!"
       }
+    },
+    {
+      "transaction_id": "1441481276996489216",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798038427164,
+      "created_iso": "2026-12-23T15:07:07.164Z",
+      "week": 16,
+      "leg": 16,
+      "creator": "1131294900231815168",
+      "roster_ids": [
+        7
+      ],
+      "teams": [
+        {
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11655",
+            "name": "Tyrone Tracy Jr.",
+            "first_name": "Tyrone",
+            "last_name": "Tracy Jr.",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "NYG",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 2
+          },
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "8111",
+            "name": "Cade Otton",
+            "first_name": "Cade",
+            "last_name": "Otton",
+            "position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 27,
+            "years_exp": 4
+          },
+          "roster_id": 7,
+          "team_name": "I Chase Brown People"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
     }
   ]
 }
