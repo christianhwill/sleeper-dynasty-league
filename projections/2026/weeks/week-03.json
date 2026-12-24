@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:00:32.880Z",
+  "generated_at": "2026-12-24T18:00:21.867Z",
   "season": "2026",
   "week": 3,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-21T18:00:32.576Z",
+      "fetched_at": "2026-12-24T18:00:21.548Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-21T18:00:24.481Z",
+      "fetched_at": "2026-12-24T18:00:15.726Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-21T18:00:23.830Z",
+      "fetched_at": "2026-12-24T18:00:15.431Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -8350,13 +8350,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.772Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 164,
       "projection_sources": [
         "sleeper"
@@ -8918,8 +8913,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.673Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 10,
+        "owner_id": "937819151345799168",
+        "team_name": "Sugerdaddy",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 176,
       "projection_sources": [
         "sleeper"
@@ -10049,13 +10049,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.317Z",
-      "ownership": {
-        "roster_id": 10,
-        "owner_id": "937819151345799168",
-        "team_name": "Sugerdaddy",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 200,
       "projection_sources": [
         "sleeper"
@@ -11533,8 +11528,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.670Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 233,
       "projection_sources": [
         "sleeper"
@@ -17941,20 +17941,20 @@
           "projected_points": 9.46
         },
         {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "opponent": "WAS",
+          "projected_points": 6.6
+        },
+        {
           "player_id": "13317",
           "name": "Ted Hurst III",
           "position": "WR",
           "team": "TB",
           "opponent": "MIN",
           "projected_points": 5.47
-        },
-        {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
-          "opponent": "NE",
-          "projected_points": 4.76
         },
         {
           "player_id": "11729",
@@ -18166,20 +18166,20 @@
           "projected_points": 7.85
         },
         {
-          "player_id": "8111",
-          "name": "Cade Otton",
-          "position": "TE",
-          "team": "TB",
-          "opponent": "MIN",
-          "projected_points": 7.25
-        },
-        {
           "player_id": "4147",
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
           "opponent": "PIT",
           "projected_points": 5.16
+        },
+        {
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG",
+          "opponent": "TEN",
+          "projected_points": 3.26
         },
         {
           "player_id": "11557",
