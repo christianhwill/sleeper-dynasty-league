@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:00:15.872Z",
+  "generated_at": "2026-12-25T00:00:15.601Z",
   "season": "2026",
   "league": {
     "league_id": "1327788752298336256",
@@ -2482,6 +2482,21 @@
           "years_exp": 14
         },
         {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "first_name": "Xavier",
+          "last_name": "Restrepo",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null,
+          "age": 24,
+          "years_exp": 1
+        },
+        {
           "player_id": "12530",
           "name": "Travis Hunter",
           "first_name": "Travis",
@@ -2708,21 +2723,6 @@
           "years_exp": 4
         },
         {
-          "player_id": "96",
-          "name": "Aaron Rodgers",
-          "first_name": "Aaron",
-          "last_name": "Rodgers",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": null,
-          "status": "Active",
-          "injury_status": null,
-          "age": 42,
-          "years_exp": 21
-        },
-        {
           "player_id": "9754",
           "name": "Quentin Johnston",
           "first_name": "Quentin",
@@ -2785,19 +2785,19 @@
           "years_exp": 7
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
-          "first_name": "Jaylen",
-          "last_name": "Waddle",
+          "player_id": "8134",
+          "name": "Khalil Shakir",
+          "first_name": "Khalil",
+          "last_name": "Shakir",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "DEN",
+          "team": "BUF",
           "status": "Active",
           "injury_status": null,
-          "age": 28,
-          "years_exp": 5
+          "age": 26,
+          "years_exp": 4
         },
         {
           "player_id": "2216",
@@ -7385,6 +7385,71 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1441836715378511872",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798123170278,
+      "created_iso": "2026-12-24T14:39:30.278Z",
+      "week": 16,
+      "leg": 16,
+      "creator": "1129909167751426048",
+      "roster_ids": [
+        5
+      ],
+      "teams": [
+        {
+          "roster_id": 5,
+          "team_name": "BING BONG"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "12520",
+            "name": "Xavier Restrepo",
+            "first_name": "Xavier",
+            "last_name": "Restrepo",
+            "position": "WR",
+            "fantasy_positions": [
+              "WR"
+            ],
+            "team": "TEN",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1
+          },
+          "roster_id": 5,
+          "team_name": "BING BONG"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "96",
+            "name": "Aaron Rodgers",
+            "first_name": "Aaron",
+            "last_name": "Rodgers",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": null,
+            "status": "Active",
+            "injury_status": null,
+            "age": 42,
+            "years_exp": 21
+          },
+          "roster_id": 5,
+          "team_name": "BING BONG"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
+    },
     {
       "transaction_id": "1441481276996489216",
       "type": "free_agent",
@@ -13686,73 +13751,6 @@
       "draft_picks": [],
       "waiver_budget": [],
       "waiver_bid": 36,
-      "metadata": {
-        "notes": "Your waiver claim was processed successfully!"
-      }
-    },
-    {
-      "transaction_id": "1418305958932758528",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1792513000762,
-      "created_iso": "2026-10-20T16:16:40.762Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1129897778072649728",
-      "roster_ids": [
-        4
-      ],
-      "teams": [
-        {
-          "roster_id": 4,
-          "team_name": "Raw Dawgs"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "4950",
-            "name": "Christian Kirk",
-            "first_name": "Christian",
-            "last_name": "Kirk",
-            "position": "WR",
-            "fantasy_positions": [
-              "WR"
-            ],
-            "team": "SF",
-            "status": "Inactive",
-            "injury_status": "IR",
-            "age": 30,
-            "years_exp": 8
-          },
-          "roster_id": 4,
-          "team_name": "Raw Dawgs"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "13150",
-            "name": "Darius Cooper",
-            "first_name": "Darius",
-            "last_name": "Cooper",
-            "position": "WR",
-            "fantasy_positions": [
-              "WR"
-            ],
-            "team": "PHI",
-            "status": "Active",
-            "injury_status": "Out",
-            "age": 25,
-            "years_exp": 1
-          },
-          "roster_id": 4,
-          "team_name": "Raw Dawgs"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": 0,
       "metadata": {
         "notes": "Your waiver claim was processed successfully!"
       }
