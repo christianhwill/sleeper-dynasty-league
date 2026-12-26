@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:00:15.498Z",
+  "generated_at": "2026-12-26T00:00:16.019Z",
   "season": "2026",
   "teams": [
     {
@@ -237,7 +237,7 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         },
@@ -312,7 +312,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 26,
           "years_exp": 5
         },
@@ -541,7 +541,7 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         }
@@ -634,7 +634,7 @@
           ],
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 24,
           "years_exp": 2
         },
@@ -724,7 +724,7 @@
           ],
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": 1
         },
@@ -754,23 +754,8 @@
           ],
           "team": "CHI",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 24,
-          "years_exp": 1
-        },
-        {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "first_name": "Josh",
-          "last_name": "Williams",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
           "years_exp": 1
         },
         {
@@ -819,6 +804,21 @@
           "years_exp": null
         },
         {
+          "player_id": "13424",
+          "name": "Seth McGowan",
+          "first_name": "Seth",
+          "last_name": "McGowan",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "IND",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": null
+        },
+        {
           "player_id": "1466",
           "name": "Travis Kelce",
           "first_name": "Travis",
@@ -844,7 +844,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 28,
           "years_exp": 7
         },
@@ -904,7 +904,7 @@
           ],
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 27,
           "years_exp": 5
         },
@@ -934,7 +934,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 27,
           "years_exp": 3
         }
@@ -981,7 +981,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 28,
           "years_exp": 7
         },
@@ -1041,7 +1041,7 @@
           ],
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 24,
           "years_exp": 2
         },
@@ -1286,7 +1286,7 @@
           ],
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 1
         },
@@ -1315,8 +1315,8 @@
             "RB"
           ],
           "team": "ARI",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": null,
           "age": 21,
           "years_exp": null
         },
@@ -1346,7 +1346,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         },
@@ -1588,7 +1588,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         },
@@ -1632,8 +1632,8 @@
             "RB"
           ],
           "team": "ARI",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": null,
           "age": 21,
           "years_exp": null
         },
@@ -1788,7 +1788,7 @@
           ],
           "team": "TB",
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 2
         },
@@ -1803,7 +1803,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 25,
           "years_exp": 2
         },
@@ -1863,9 +1863,24 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 33,
           "years_exp": 11
+        },
+        {
+          "player_id": "4018",
+          "name": "Joe Mixon",
+          "first_name": "Joe",
+          "last_name": "Mixon",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "age": 30,
+          "years_exp": 9
         },
         {
           "player_id": "4037",
@@ -1880,21 +1895,6 @@
           "status": "Active",
           "injury_status": null,
           "age": 30,
-          "years_exp": 9
-        },
-        {
-          "player_id": "4144",
-          "name": "Jonnu Smith",
-          "first_name": "Jonnu",
-          "last_name": "Smith",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "GB",
-          "status": "Active",
-          "injury_status": null,
-          "age": 31,
           "years_exp": 9
         },
         {
@@ -2195,7 +2195,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 25,
           "years_exp": 2
         },
@@ -2310,6 +2310,21 @@
           "years_exp": 3
         },
         {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "first_name": "Tommy",
+          "last_name": "DeVito",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "NE",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 28,
+          "years_exp": 3
+        },
+        {
           "player_id": "11576",
           "name": "Braelon Allen",
           "first_name": "Braelon",
@@ -2353,21 +2368,6 @@
           "injury_status": null,
           "age": 38,
           "years_exp": 14
-        },
-        {
-          "player_id": "12520",
-          "name": "Xavier Restrepo",
-          "first_name": "Xavier",
-          "last_name": "Restrepo",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "TEN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 1
         },
         {
           "player_id": "12530",
@@ -2426,7 +2426,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 33,
           "years_exp": 12
         },
@@ -2673,19 +2673,19 @@
           "years_exp": 4
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "first_name": "Mike",
-          "last_name": "Evans",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "first_name": "Garrett",
+          "last_name": "Wilson",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "SF",
+          "team": "NYJ",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 33,
-          "years_exp": 12
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 4
         },
         {
           "player_id": "5844",
@@ -2703,19 +2703,19 @@
           "years_exp": 7
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
-          "first_name": "Garrett",
-          "last_name": "Wilson",
-          "position": "WR",
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "first_name": "Braelon",
+          "last_name": "Allen",
+          "position": "RB",
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
           "team": "NYJ",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
-          "years_exp": 4
+          "age": 22,
+          "years_exp": 2
         },
         {
           "player_id": "6790",
@@ -2733,19 +2733,19 @@
           "years_exp": 6
         },
         {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
-          "first_name": "Jacoby",
-          "last_name": "Brissett",
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "first_name": "Tommy",
+          "last_name": "DeVito",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "BAL",
+          "team": "NE",
           "status": "Active",
-          "injury_status": null,
-          "age": 34,
-          "years_exp": 10
+          "injury_status": "Questionable",
+          "age": 28,
+          "years_exp": 3
         }
       ],
       "taxi": [
@@ -2868,7 +2868,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 23,
           "years_exp": 1
         },
@@ -3063,7 +3063,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 30,
           "years_exp": 7
         },
@@ -3200,7 +3200,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 23,
           "years_exp": 1
         },
@@ -3275,7 +3275,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 30,
           "years_exp": 7
         },
@@ -3445,7 +3445,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 25,
           "years_exp": 1
         },
@@ -3565,7 +3565,7 @@
           ],
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 31,
           "years_exp": 9
         },
@@ -3595,7 +3595,7 @@
           ],
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 30,
           "years_exp": 6
         },
@@ -3640,7 +3640,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 25,
           "years_exp": 4
         },
@@ -3737,19 +3737,19 @@
       ],
       "starters": [
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
-          "first_name": "Geno",
-          "last_name": "Smith",
+          "player_id": "11563",
+          "name": "Bo Nix",
+          "first_name": "Bo",
+          "last_name": "Nix",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "NYJ",
+          "team": "DEN",
           "status": "Active",
           "injury_status": null,
-          "age": 36,
-          "years_exp": 13
+          "age": 26,
+          "years_exp": 2
         },
         {
           "player_id": "12527",
@@ -3842,19 +3842,19 @@
           "years_exp": 6
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
-          "first_name": "Drake",
-          "last_name": "London",
+          "player_id": "11635",
+          "name": "Ladd McConkey",
+          "first_name": "Ladd",
+          "last_name": "McConkey",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "ATL",
+          "team": "LAC",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 25,
-          "years_exp": 4
+          "years_exp": 2
         },
         {
           "player_id": "6770",
@@ -3867,7 +3867,7 @@
           ],
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 30,
           "years_exp": 6
         }
@@ -4022,7 +4022,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 23,
           "years_exp": 1
         },
@@ -4067,7 +4067,7 @@
           ],
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 21,
           "years_exp": null
         },
@@ -4082,7 +4082,7 @@
           ],
           "team": "NO",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         },
@@ -4157,7 +4157,7 @@
           ],
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 32,
           "years_exp": 9
         },
@@ -4354,7 +4354,7 @@
           ],
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 21,
           "years_exp": null
         },
@@ -4399,7 +4399,7 @@
           ],
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 32,
           "years_exp": 9
         },
@@ -4824,7 +4824,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 3
         },
@@ -4871,7 +4871,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 3
         },
@@ -5205,7 +5205,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 24,
           "years_exp": null
         },
@@ -5370,7 +5370,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 27,
           "years_exp": 4
         },
@@ -5415,7 +5415,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 25,
           "years_exp": 3
         }
@@ -5492,7 +5492,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 27,
           "years_exp": 4
         },
@@ -5584,7 +5584,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 24,
           "years_exp": null
         },
