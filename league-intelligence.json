@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:00:15.233Z",
+  "generated_at": "2026-12-26T15:00:15.392Z",
   "intelligence_version": "1.0",
   "league": {
     "league_id": "1327788752298336256",
@@ -20,7 +20,7 @@
     "completed_regular_season_weeks": 42,
     "excluded_future_or_incomplete_matchups": 0,
     "owners_analyzed": 10,
-    "transaction_participations_analyzed": 820,
+    "transaction_participations_analyzed": 823,
     "future_matchups_excluded_from_historical_metrics": true
   },
   "methodology": {
@@ -434,7 +434,7 @@
       "current_roster_value": {
         "rank": 3,
         "score": 77.78,
-        "lineup_adjusted_value": 51361.75
+        "lineup_adjusted_value": 50607.7
       },
       "franchise_rank": 1
     },
@@ -506,7 +506,7 @@
       "current_roster_value": {
         "rank": 2,
         "score": 88.89,
-        "lineup_adjusted_value": 66824.4
+        "lineup_adjusted_value": 66187.75
       },
       "franchise_rank": 2
     },
@@ -575,7 +575,7 @@
       "current_roster_value": {
         "rank": 1,
         "score": 100,
-        "lineup_adjusted_value": 67390.75
+        "lineup_adjusted_value": 67040.05
       },
       "franchise_rank": 3
     },
@@ -644,7 +644,7 @@
       "current_roster_value": {
         "rank": 4,
         "score": 66.67,
-        "lineup_adjusted_value": 46520.3
+        "lineup_adjusted_value": 46504.7
       },
       "franchise_rank": 4
     },
@@ -713,7 +713,7 @@
       "current_roster_value": {
         "rank": 10,
         "score": 0,
-        "lineup_adjusted_value": 19878.2
+        "lineup_adjusted_value": 20489
       },
       "franchise_rank": 5
     },
@@ -782,7 +782,7 @@
       "current_roster_value": {
         "rank": 9,
         "score": 11.11,
-        "lineup_adjusted_value": 24979.3
+        "lineup_adjusted_value": 24540
       },
       "franchise_rank": 6
     },
@@ -851,7 +851,7 @@
       "current_roster_value": {
         "rank": 6,
         "score": 44.44,
-        "lineup_adjusted_value": 40693.25
+        "lineup_adjusted_value": 41013.6
       },
       "franchise_rank": 7
     },
@@ -922,7 +922,7 @@
       "current_roster_value": {
         "rank": 7,
         "score": 33.33,
-        "lineup_adjusted_value": 38969.2
+        "lineup_adjusted_value": 39291.6
       },
       "franchise_rank": 8
     },
@@ -993,7 +993,7 @@
       "current_roster_value": {
         "rank": 8,
         "score": 22.22,
-        "lineup_adjusted_value": 38813.6
+        "lineup_adjusted_value": 38780.9
       },
       "franchise_rank": 9
     },
@@ -1062,7 +1062,7 @@
       "current_roster_value": {
         "rank": 5,
         "score": 55.56,
-        "lineup_adjusted_value": 41684
+        "lineup_adjusted_value": 41031.9
       },
       "franchise_rank": 10
     }
@@ -13062,14 +13062,14 @@
           "score": 65.18
         },
         {
-          "id": "waiver_hawk",
-          "label": "The Waiver Hawk",
-          "score": 45
+          "id": "deal_maker",
+          "label": "The Deal Maker",
+          "score": 40.63
         }
       ],
       "style_scores": {
         "deal_maker": 40.63,
-        "waiver_hawk": 45,
+        "waiver_hawk": 37.5,
         "future_builder": 65.18,
         "win_now": 29.38
       },
@@ -13117,8 +13117,8 @@
       },
       "evidence": {
         "completed_trades": 38,
-        "transactions_involved": 237,
-        "waiver_and_free_agent_activity_score_raw": 266,
+        "transactions_involved": 238,
+        "waiver_and_free_agent_activity_score_raw": 267,
         "first_round_picks_sent": 8,
         "net_draft_picks_acquired": -3,
         "current_future_firsts": 2,
@@ -13153,7 +13153,7 @@
       ],
       "style_scores": {
         "deal_maker": 87.5,
-        "waiver_hawk": 79.17,
+        "waiver_hawk": 70,
         "future_builder": 91.82,
         "win_now": 62.71
       },
@@ -13176,16 +13176,16 @@
       "current_roster_id": 4,
       "current_team_name": "Raw Dawgs",
       "primary_archetype": {
-        "id": "balanced",
-        "label": "The Balanced Operator",
-        "description": "Uses a diversified approach without relying on one dominant management style.",
-        "confidence_score": 60
+        "id": "waiver_hawk",
+        "label": "The Waiver Hawk",
+        "description": "Creates edges through waivers, free agency, and persistent roster churn.",
+        "confidence_score": 63.77
       },
       "secondary_traits": [
         {
           "id": "waiver_hawk",
           "label": "The Waiver Hawk",
-          "score": 69.17
+          "score": 71.25
         },
         {
           "id": "win_now",
@@ -13195,18 +13195,18 @@
       ],
       "style_scores": {
         "deal_maker": 31.25,
-        "waiver_hawk": 69.17,
+        "waiver_hawk": 71.25,
         "future_builder": 20.81,
         "win_now": 66.66
       },
       "evidence": {
         "completed_trades": 12,
-        "transactions_involved": 83,
-        "waiver_and_free_agent_activity_score_raw": 104,
+        "transactions_involved": 84,
+        "waiver_and_free_agent_activity_score_raw": 105,
         "first_round_picks_sent": 4,
         "net_draft_picks_acquired": -5,
         "current_future_firsts": 2,
-        "current_average_roster_age": 27.14,
+        "current_average_roster_age": 27.09,
         "current_power_rank": 3,
         "current_power_score": 72.22
       }
@@ -13232,23 +13232,23 @@
         {
           "id": "waiver_hawk",
           "label": "The Waiver Hawk",
-          "score": 24.17
+          "score": 25
         }
       ],
       "style_scores": {
         "deal_maker": 18.75,
-        "waiver_hawk": 24.17,
+        "waiver_hawk": 25,
         "future_builder": 21.21,
         "win_now": 28.96
       },
       "evidence": {
         "completed_trades": 11,
-        "transactions_involved": 50,
-        "waiver_and_free_agent_activity_score_raw": 49,
+        "transactions_involved": 51,
+        "waiver_and_free_agent_activity_score_raw": 50,
         "first_round_picks_sent": 4,
         "net_draft_picks_acquired": -3,
         "current_future_firsts": 2,
-        "current_average_roster_age": 27.23,
+        "current_average_roster_age": 27.41,
         "current_power_rank": 8,
         "current_power_score": 26.11
       }
@@ -13274,12 +13274,12 @@
         {
           "id": "waiver_hawk",
           "label": "The Waiver Hawk",
-          "score": 39.58
+          "score": 32.5
         }
       ],
       "style_scores": {
         "deal_maker": 75,
-        "waiver_hawk": 39.58,
+        "waiver_hawk": 32.5,
         "future_builder": 30.36,
         "win_now": 30.83
       },
@@ -13314,14 +13314,14 @@
           "score": 82.29
         },
         {
-          "id": "waiver_hawk",
-          "label": "The Waiver Hawk",
-          "score": 67.08
+          "id": "deal_maker",
+          "label": "The Deal Maker",
+          "score": 62.5
         }
       ],
       "style_scores": {
         "deal_maker": 62.5,
-        "waiver_hawk": 67.08,
+        "waiver_hawk": 57.5,
         "future_builder": 55.06,
         "win_now": 82.29
       },
@@ -13405,7 +13405,7 @@
       ],
       "style_scores": {
         "deal_maker": 6.25,
-        "waiver_hawk": 12.08,
+        "waiver_hawk": 12.5,
         "future_builder": 24.13,
         "win_now": 46.26
       },
@@ -13431,13 +13431,13 @@
         "id": "waiver_hawk",
         "label": "The Waiver Hawk",
         "description": "Creates edges through waivers, free agency, and persistent roster churn.",
-        "confidence_score": 88.13
+        "confidence_score": 84.38
       },
       "secondary_traits": [
         {
           "id": "waiver_hawk",
           "label": "The Waiver Hawk",
-          "score": 81.25
+          "score": 80
         },
         {
           "id": "win_now",
@@ -13447,7 +13447,7 @@
       ],
       "style_scores": {
         "deal_maker": 37.5,
-        "waiver_hawk": 81.25,
+        "waiver_hawk": 80,
         "future_builder": 28.2,
         "win_now": 68.54
       },
