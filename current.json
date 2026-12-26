@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:00:15.498Z",
+  "generated_at": "2026-12-26T00:00:16.019Z",
   "season": "2026",
   "league": {
     "league_id": "1327788752298336256",
@@ -364,7 +364,7 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         },
@@ -439,7 +439,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 26,
           "years_exp": 5
         },
@@ -668,7 +668,7 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         }
@@ -761,7 +761,7 @@
           ],
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 24,
           "years_exp": 2
         },
@@ -851,7 +851,7 @@
           ],
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": 1
         },
@@ -881,23 +881,8 @@
           ],
           "team": "CHI",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 24,
-          "years_exp": 1
-        },
-        {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "first_name": "Josh",
-          "last_name": "Williams",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null,
-          "age": 25,
           "years_exp": 1
         },
         {
@@ -946,6 +931,21 @@
           "years_exp": null
         },
         {
+          "player_id": "13424",
+          "name": "Seth McGowan",
+          "first_name": "Seth",
+          "last_name": "McGowan",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "IND",
+          "status": "Active",
+          "injury_status": null,
+          "age": 25,
+          "years_exp": null
+        },
+        {
           "player_id": "1466",
           "name": "Travis Kelce",
           "first_name": "Travis",
@@ -971,7 +971,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 28,
           "years_exp": 7
         },
@@ -1031,7 +1031,7 @@
           ],
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 27,
           "years_exp": 5
         },
@@ -1061,7 +1061,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 27,
           "years_exp": 3
         }
@@ -1108,7 +1108,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 28,
           "years_exp": 7
         },
@@ -1168,7 +1168,7 @@
           ],
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 24,
           "years_exp": 2
         },
@@ -1413,7 +1413,7 @@
           ],
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 1
         },
@@ -1442,8 +1442,8 @@
             "RB"
           ],
           "team": "ARI",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": null,
           "age": 21,
           "years_exp": null
         },
@@ -1473,7 +1473,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         },
@@ -1715,7 +1715,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         },
@@ -1759,8 +1759,8 @@
             "RB"
           ],
           "team": "ARI",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": null,
           "age": 21,
           "years_exp": null
         },
@@ -1915,7 +1915,7 @@
           ],
           "team": "TB",
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 2
         },
@@ -1930,7 +1930,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 25,
           "years_exp": 2
         },
@@ -1990,9 +1990,24 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 33,
           "years_exp": 11
+        },
+        {
+          "player_id": "4018",
+          "name": "Joe Mixon",
+          "first_name": "Joe",
+          "last_name": "Mixon",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "age": 30,
+          "years_exp": 9
         },
         {
           "player_id": "4037",
@@ -2007,21 +2022,6 @@
           "status": "Active",
           "injury_status": null,
           "age": 30,
-          "years_exp": 9
-        },
-        {
-          "player_id": "4144",
-          "name": "Jonnu Smith",
-          "first_name": "Jonnu",
-          "last_name": "Smith",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "GB",
-          "status": "Active",
-          "injury_status": null,
-          "age": 31,
           "years_exp": 9
         },
         {
@@ -2322,7 +2322,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 25,
           "years_exp": 2
         },
@@ -2437,6 +2437,21 @@
           "years_exp": 3
         },
         {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "first_name": "Tommy",
+          "last_name": "DeVito",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "NE",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "age": 28,
+          "years_exp": 3
+        },
+        {
           "player_id": "11576",
           "name": "Braelon Allen",
           "first_name": "Braelon",
@@ -2480,21 +2495,6 @@
           "injury_status": null,
           "age": 38,
           "years_exp": 14
-        },
-        {
-          "player_id": "12520",
-          "name": "Xavier Restrepo",
-          "first_name": "Xavier",
-          "last_name": "Restrepo",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "TEN",
-          "status": "Active",
-          "injury_status": null,
-          "age": 24,
-          "years_exp": 1
         },
         {
           "player_id": "12530",
@@ -2553,7 +2553,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 33,
           "years_exp": 12
         },
@@ -2800,19 +2800,19 @@
           "years_exp": 4
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "first_name": "Mike",
-          "last_name": "Evans",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "first_name": "Garrett",
+          "last_name": "Wilson",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "SF",
+          "team": "NYJ",
           "status": "Active",
-          "injury_status": "Questionable",
-          "age": 33,
-          "years_exp": 12
+          "injury_status": null,
+          "age": 26,
+          "years_exp": 4
         },
         {
           "player_id": "5844",
@@ -2830,19 +2830,19 @@
           "years_exp": 7
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
-          "first_name": "Garrett",
-          "last_name": "Wilson",
-          "position": "WR",
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "first_name": "Braelon",
+          "last_name": "Allen",
+          "position": "RB",
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
           "team": "NYJ",
           "status": "Active",
           "injury_status": null,
-          "age": 26,
-          "years_exp": 4
+          "age": 22,
+          "years_exp": 2
         },
         {
           "player_id": "6790",
@@ -2860,19 +2860,19 @@
           "years_exp": 6
         },
         {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
-          "first_name": "Jacoby",
-          "last_name": "Brissett",
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "first_name": "Tommy",
+          "last_name": "DeVito",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "BAL",
+          "team": "NE",
           "status": "Active",
-          "injury_status": null,
-          "age": 34,
-          "years_exp": 10
+          "injury_status": "Questionable",
+          "age": 28,
+          "years_exp": 3
         }
       ],
       "taxi": [
@@ -2995,7 +2995,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 23,
           "years_exp": 1
         },
@@ -3190,7 +3190,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 30,
           "years_exp": 7
         },
@@ -3327,7 +3327,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 23,
           "years_exp": 1
         },
@@ -3402,7 +3402,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 30,
           "years_exp": 7
         },
@@ -3572,7 +3572,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "age": 25,
           "years_exp": 1
         },
@@ -3692,7 +3692,7 @@
           ],
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 31,
           "years_exp": 9
         },
@@ -3722,7 +3722,7 @@
           ],
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 30,
           "years_exp": 6
         },
@@ -3767,7 +3767,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 25,
           "years_exp": 4
         },
@@ -3864,19 +3864,19 @@
       ],
       "starters": [
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
-          "first_name": "Geno",
-          "last_name": "Smith",
+          "player_id": "11563",
+          "name": "Bo Nix",
+          "first_name": "Bo",
+          "last_name": "Nix",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "NYJ",
+          "team": "DEN",
           "status": "Active",
           "injury_status": null,
-          "age": 36,
-          "years_exp": 13
+          "age": 26,
+          "years_exp": 2
         },
         {
           "player_id": "12527",
@@ -3969,19 +3969,19 @@
           "years_exp": 6
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
-          "first_name": "Drake",
-          "last_name": "London",
+          "player_id": "11635",
+          "name": "Ladd McConkey",
+          "first_name": "Ladd",
+          "last_name": "McConkey",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "ATL",
+          "team": "LAC",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 25,
-          "years_exp": 4
+          "years_exp": 2
         },
         {
           "player_id": "6770",
@@ -3994,7 +3994,7 @@
           ],
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 30,
           "years_exp": 6
         }
@@ -4149,7 +4149,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 23,
           "years_exp": 1
         },
@@ -4194,7 +4194,7 @@
           ],
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 21,
           "years_exp": null
         },
@@ -4209,7 +4209,7 @@
           ],
           "team": "NO",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 22,
           "years_exp": null
         },
@@ -4284,7 +4284,7 @@
           ],
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 32,
           "years_exp": 9
         },
@@ -4481,7 +4481,7 @@
           ],
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 21,
           "years_exp": null
         },
@@ -4526,7 +4526,7 @@
           ],
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 32,
           "years_exp": 9
         },
@@ -4951,7 +4951,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 3
         },
@@ -4998,7 +4998,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 24,
           "years_exp": 3
         },
@@ -5332,7 +5332,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 24,
           "years_exp": null
         },
@@ -5497,7 +5497,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 27,
           "years_exp": 4
         },
@@ -5542,7 +5542,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "age": 25,
           "years_exp": 3
         }
@@ -5619,7 +5619,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "age": 27,
           "years_exp": 4
         },
@@ -5711,7 +5711,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "age": 24,
           "years_exp": null
         },
@@ -7386,6 +7386,201 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1442323822073106432",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798239305564,
+      "created_iso": "2026-12-25T22:55:05.564Z",
+      "week": 16,
+      "leg": 16,
+      "creator": "1129877684336578560",
+      "roster_ids": [
+        2
+      ],
+      "teams": [
+        {
+          "roster_id": 2,
+          "team_name": "Cam dog"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "13424",
+            "name": "Seth McGowan",
+            "first_name": "Seth",
+            "last_name": "McGowan",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "IND",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": null
+          },
+          "roster_id": 2,
+          "team_name": "Cam dog"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "12787",
+            "name": "Josh Williams",
+            "first_name": "Josh",
+            "last_name": "Williams",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "TB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 25,
+            "years_exp": 1
+          },
+          "roster_id": 2,
+          "team_name": "Cam dog"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
+    },
+    {
+      "transaction_id": "1442244109187166208",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798220300532,
+      "created_iso": "2026-12-25T17:38:20.532Z",
+      "week": 16,
+      "leg": 16,
+      "creator": "1129909167751426048",
+      "roster_ids": [
+        5
+      ],
+      "teams": [
+        {
+          "roster_id": 5,
+          "team_name": "BING BONG"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "11292",
+            "name": "Tommy DeVito",
+            "first_name": "Tommy",
+            "last_name": "DeVito",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": "NE",
+            "status": "Active",
+            "injury_status": "Questionable",
+            "age": 28,
+            "years_exp": 3
+          },
+          "roster_id": 5,
+          "team_name": "BING BONG"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "12520",
+            "name": "Xavier Restrepo",
+            "first_name": "Xavier",
+            "last_name": "Restrepo",
+            "position": "WR",
+            "fantasy_positions": [
+              "WR"
+            ],
+            "team": "TEN",
+            "status": "Active",
+            "injury_status": null,
+            "age": 24,
+            "years_exp": 1
+          },
+          "roster_id": 5,
+          "team_name": "BING BONG"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
+    },
+    {
+      "transaction_id": "1442213466038374400",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798212994635,
+      "created_iso": "2026-12-25T15:36:34.635Z",
+      "week": 16,
+      "leg": 16,
+      "creator": "1129897778072649728",
+      "roster_ids": [
+        4
+      ],
+      "teams": [
+        {
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "adds": [
+        {
+          "player": {
+            "player_id": "4018",
+            "name": "Joe Mixon",
+            "first_name": "Joe",
+            "last_name": "Mixon",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "SEA",
+            "status": "Active",
+            "injury_status": null,
+            "age": 30,
+            "years_exp": 9
+          },
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "player_id": "4144",
+            "name": "Jonnu Smith",
+            "first_name": "Jonnu",
+            "last_name": "Smith",
+            "position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "team": "GB",
+            "status": "Active",
+            "injury_status": null,
+            "age": 31,
+            "years_exp": 9
+          },
+          "roster_id": 4,
+          "team_name": "Raw Dawgs"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "waiver_bid": null,
+      "metadata": null
+    },
+    {
       "transaction_id": "1441836715378511872",
       "type": "free_agent",
       "status": "complete",
@@ -7567,7 +7762,7 @@
             ],
             "team": "JAX",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 27,
             "years_exp": 3
           },
@@ -7896,7 +8091,7 @@
             ],
             "team": "ARI",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 2
           },
@@ -8280,7 +8475,7 @@
             ],
             "team": "ARI",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 2
           },
@@ -8925,7 +9120,7 @@
             ],
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 33,
             "years_exp": 11
           },
@@ -9454,7 +9649,7 @@
             ],
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Doubtful",
+            "injury_status": "Out",
             "age": 26,
             "years_exp": 4
           },
@@ -9564,7 +9759,7 @@
             ],
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3
           },
@@ -9698,7 +9893,7 @@
             ],
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 33,
             "years_exp": 11
           },
@@ -9812,7 +10007,7 @@
             ],
             "team": "MIA",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 23,
             "years_exp": 2
           },
@@ -10150,7 +10345,7 @@
             ],
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Doubtful",
             "age": 34,
             "years_exp": 11
           },
@@ -10217,7 +10412,7 @@
             ],
             "team": "NE",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 26,
             "years_exp": 3
           },
@@ -10532,7 +10727,7 @@
             ],
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3
           },
@@ -10644,7 +10839,7 @@
             ],
             "team": "CAR",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Doubtful",
             "age": 34,
             "years_exp": 11
           },
@@ -10960,7 +11155,7 @@
             ],
             "team": "WAS",
             "status": "Active",
-            "injury_status": "Doubtful",
+            "injury_status": "Out",
             "age": 26,
             "years_exp": 4
           },
@@ -11241,7 +11436,7 @@
             ],
             "team": "LV",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": "Out",
             "age": 25,
             "years_exp": 3
           },
@@ -11486,7 +11681,7 @@
             ],
             "team": "CIN",
             "status": "Active",
-            "injury_status": "Questionable",
+            "injury_status": null,
             "age": 31,
             "years_exp": 9
           },
@@ -13553,207 +13748,6 @@
       "waiver_budget": [],
       "waiver_bid": null,
       "metadata": null
-    },
-    {
-      "transaction_id": "1418487774289346560",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1792556348921,
-      "created_iso": "2026-10-21T04:19:08.921Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1129875387229560832",
-      "roster_ids": [
-        1
-      ],
-      "teams": [
-        {
-          "roster_id": 1,
-          "team_name": "Imperialist Junta"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "9501",
-            "name": "DeMario Douglas",
-            "first_name": "DeMario",
-            "last_name": "Douglas",
-            "position": "WR",
-            "fantasy_positions": [
-              "WR"
-            ],
-            "team": "NE",
-            "status": "Active",
-            "injury_status": "Questionable",
-            "age": 26,
-            "years_exp": 3
-          },
-          "roster_id": 1,
-          "team_name": "Imperialist Junta"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "13317",
-            "name": "Ted Hurst III",
-            "first_name": "Ted",
-            "last_name": "Hurst III",
-            "position": "WR",
-            "fantasy_positions": [
-              "WR"
-            ],
-            "team": "TB",
-            "status": "Active",
-            "injury_status": null,
-            "age": 22,
-            "years_exp": null
-          },
-          "roster_id": 1,
-          "team_name": "Imperialist Junta"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": 23,
-      "metadata": {
-        "notes": "Your waiver claim was processed successfully!"
-      }
-    },
-    {
-      "transaction_id": "1418306715010564096",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1792513181025,
-      "created_iso": "2026-10-20T16:19:41.025Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1129877684336578560",
-      "roster_ids": [
-        2
-      ],
-      "teams": [
-        {
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "11557",
-            "name": "Joe Milton",
-            "first_name": "Joe",
-            "last_name": "Milton",
-            "position": "QB",
-            "fantasy_positions": [
-              "QB"
-            ],
-            "team": "PHI",
-            "status": "Inactive",
-            "injury_status": "IR",
-            "age": 26,
-            "years_exp": 2
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "1479",
-            "name": "Keenan Allen",
-            "first_name": "Keenan",
-            "last_name": "Allen",
-            "position": "WR",
-            "fantasy_positions": [
-              "WR"
-            ],
-            "team": "SF",
-            "status": "Active",
-            "injury_status": null,
-            "age": 34,
-            "years_exp": 13
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": 4,
-      "metadata": {
-        "notes": "Your waiver claim was processed successfully!"
-      }
-    },
-    {
-      "transaction_id": "1418306306086883328",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1792513083529,
-      "created_iso": "2026-10-20T16:18:03.529Z",
-      "week": 6,
-      "leg": 6,
-      "creator": "1129877684336578560",
-      "roster_ids": [
-        2
-      ],
-      "teams": [
-        {
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "adds": [
-        {
-          "player": {
-            "player_id": "9230",
-            "name": "Tanner McKee",
-            "first_name": "Tanner",
-            "last_name": "McKee",
-            "position": "QB",
-            "fantasy_positions": [
-              "QB"
-            ],
-            "team": "PHI",
-            "status": "Active",
-            "injury_status": null,
-            "age": 26,
-            "years_exp": 3
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "player_id": "11435",
-            "name": "Emanuel Wilson",
-            "first_name": "Emanuel",
-            "last_name": "Wilson",
-            "position": "RB",
-            "fantasy_positions": [
-              "RB"
-            ],
-            "team": "SEA",
-            "status": "Active",
-            "injury_status": null,
-            "age": 27,
-            "years_exp": 3
-          },
-          "roster_id": 2,
-          "team_name": "Cam dog"
-        }
-      ],
-      "draft_picks": [],
-      "waiver_budget": [],
-      "waiver_bid": 36,
-      "metadata": {
-        "notes": "Your waiver claim was processed successfully!"
-      }
     }
   ]
 }
