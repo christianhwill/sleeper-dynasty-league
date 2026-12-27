@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:00:21.867Z",
+  "generated_at": "2026-12-27T18:00:20.673Z",
   "season": "2026",
   "week": 3,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-24T18:00:21.548Z",
+      "fetched_at": "2026-12-27T18:00:20.551Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-24T18:00:15.726Z",
+      "fetched_at": "2026-12-27T18:00:15.563Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,9 +112,9 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-24T18:00:15.431Z",
+      "fetched_at": "2026-12-27T18:00:15.244Z",
       "generated_at": null,
-      "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
+      "error": "503 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
       "license": "StatHead model outputs are published for reuse; code is MIT licensed.",
       "scoring": "PPR points adjusted by the player's Sleeper league-to-PPR factor when available."
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 381,
-    "rostered_player_count_with_projection": 181,
+    "rostered_player_count_with_projection": 180,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -3081,13 +3081,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.591Z",
-      "ownership": {
-        "roster_id": 5,
-        "owner_id": "1129909167751426048",
-        "team_name": "BING BONG",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 57,
       "projection_sources": [
         "sleeper"
@@ -11576,13 +11571,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.460Z",
-      "ownership": {
-        "roster_id": 4,
-        "owner_id": "1129897778072649728",
-        "team_name": "Raw Dawgs",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 234,
       "projection_sources": [
         "sleeper"
@@ -13904,8 +13894,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-29T04:00:14.602Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 2,
+        "owner_id": "1129877684336578560",
+        "team_name": "Cam dog",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 287,
       "projection_sources": [
         "sleeper"
@@ -18568,14 +18563,6 @@
           "projected_points": 8.82
         },
         {
-          "player_id": "4144",
-          "name": "Jonnu Smith",
-          "position": "TE",
-          "team": "GB",
-          "opponent": "ATL",
-          "projected_points": 3.24
-        },
-        {
           "player_id": "7694",
           "name": "Tommy Tremble",
           "position": "TE",
@@ -18596,6 +18583,14 @@
           "name": "Caleb Williams",
           "position": "QB",
           "team": "CHI",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "4018",
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "SEA",
           "opponent": null,
           "projected_points": 0
         },
@@ -18721,14 +18716,6 @@
       ],
       "projected_bench": [
         {
-          "player_id": "96",
-          "name": "Aaron Rodgers",
-          "position": "QB",
-          "team": "PIT",
-          "opponent": "CIN",
-          "projected_points": 14.27
-        },
-        {
           "player_id": "5967",
           "name": "Tony Pollard",
           "position": "RB",
@@ -18805,6 +18792,14 @@
           "name": "Omar Cooper Jr.",
           "position": "WR",
           "team": "NYJ",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "team": "NE",
           "opponent": null,
           "projected_points": 0
         }
@@ -19139,6 +19134,14 @@
           "projected_points": 3.52
         },
         {
+          "player_id": "13424",
+          "name": "Seth McGowan",
+          "position": "RB",
+          "team": "IND",
+          "opponent": "HOU",
+          "projected_points": 1.86
+        },
+        {
           "player_id": "5859",
           "name": "A.J. Brown",
           "position": "WR",
@@ -19183,14 +19186,6 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB",
           "opponent": null,
           "projected_points": 0
         },
