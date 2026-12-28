@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:00:18.892Z",
+  "generated_at": "2026-12-28T21:00:23.605Z",
   "season": "2026",
   "week": 11,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-25T21:00:18.519Z",
+      "fetched_at": "2026-12-28T21:00:23.135Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-25T21:00:15.595Z",
+      "fetched_at": "2026-12-28T21:00:19.114Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-25T21:00:15.413Z",
+      "fetched_at": "2026-12-28T21:00:17.523Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -7590,8 +7590,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-24T05:00:24.047Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 2,
+        "owner_id": "1129877684336578560",
+        "team_name": "Cam dog",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 150,
       "projection_sources": [
         "sleeper"
@@ -8775,13 +8780,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-24T05:00:24.198Z",
-      "ownership": {
-        "roster_id": 5,
-        "owner_id": "1129909167751426048",
-        "team_name": "BING BONG",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 176,
       "projection_sources": [
         "sleeper"
@@ -15686,10 +15686,10 @@
           "projected_points": 0
         },
         {
-          "player_id": "4144",
-          "name": "Jonnu Smith",
-          "position": "TE",
-          "team": "GB",
+          "player_id": "4018",
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "SEA",
           "opponent": null,
           "projected_points": 0
         },
@@ -16482,14 +16482,6 @@
           "projected_points": 6.81
         },
         {
-          "player_id": "12520",
-          "name": "Xavier Restrepo",
-          "position": "WR",
-          "team": "TEN",
-          "opponent": "DAL",
-          "projected_points": 4.28
-        },
-        {
           "player_id": "12530",
           "name": "Travis Hunter",
           "position": "DB",
@@ -16525,6 +16517,14 @@
           "player_id": "8121",
           "name": "Romeo Doubs",
           "position": "WR",
+          "team": "NE",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
           "team": "NE",
           "opponent": null,
           "projected_points": 0
@@ -16667,6 +16667,14 @@
           "projected_points": 7.47
         },
         {
+          "player_id": "13424",
+          "name": "Seth McGowan",
+          "position": "RB",
+          "team": "IND",
+          "opponent": "HOU",
+          "projected_points": 6.21
+        },
+        {
           "player_id": "13285",
           "name": "Malachi Fields",
           "position": "WR",
@@ -16711,14 +16719,6 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB",
-          "opponent": null,
-          "projected_points": 0
-        },
-        {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB",
           "opponent": null,
           "projected_points": 0
         },
