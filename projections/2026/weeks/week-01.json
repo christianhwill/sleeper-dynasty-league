@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:00:15.885Z",
+  "generated_at": "2026-12-30T18:00:37.958Z",
   "season": "2026",
   "week": 1,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-27T18:00:15.563Z",
+      "fetched_at": "2026-12-30T18:00:37.213Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-27T18:00:15.563Z",
+      "fetched_at": "2026-12-30T18:00:37.213Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,9 +112,9 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-27T18:00:15.244Z",
+      "fetched_at": "2026-12-30T18:00:35.467Z",
       "generated_at": null,
-      "error": "503 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
+      "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
       "license": "StatHead model outputs are published for reuse; code is MIT licensed.",
       "scoring": "PPR points adjusted by the player's Sleeper league-to-PPR factor when available."
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 380,
-    "rostered_player_count_with_projection": 194,
+    "rostered_player_count_with_projection": 193,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -2512,13 +2512,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-15T04:00:13.291Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 46,
       "projection_sources": [
         "sleeper"
@@ -8891,8 +8886,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-15T04:00:13.520Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 175,
       "projection_sources": [
         "sleeper"
@@ -9652,13 +9652,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-09-15T04:00:13.509Z",
-      "ownership": {
-        "roster_id": 3,
-        "owner_id": "1129881968960901120",
-        "team_name": "Third Down Syndrome",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 191,
       "projection_sources": [
         "sleeper"
@@ -17989,14 +17984,6 @@
           "projected_points": 16.97
         },
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
-          "position": "QB",
-          "team": "NYJ",
-          "opponent": "TEN",
-          "projected_points": 15.77
-        },
-        {
           "player_id": "8112",
           "name": "Drake London",
           "position": "WR",
@@ -18035,6 +18022,14 @@
           "team": "MIN",
           "opponent": "GB",
           "projected_points": 8.77
+        },
+        {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL",
+          "opponent": "NYG",
+          "projected_points": 6.82
         },
         {
           "player_id": "11655",
@@ -19645,14 +19640,6 @@
           "projected_points": 5.88
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "team": "LV",
-          "opponent": "MIA",
-          "projected_points": 5.58
-        },
-        {
           "player_id": "13322",
           "name": "Sam Roush",
           "position": "TE",
@@ -19665,6 +19652,14 @@
           "name": "Audric Estime",
           "position": "RB",
           "team": "NO",
+          "opponent": null,
+          "projected_points": 0
+        },
+        {
+          "player_id": "5854",
+          "name": "Drew Lock",
+          "position": "QB",
+          "team": "SEA",
           "opponent": null,
           "projected_points": 0
         },
