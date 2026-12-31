@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:00:28.569Z",
+  "generated_at": "2026-12-31T18:00:40.428Z",
   "season": "2026",
   "week": 9,
   "phase": "regular",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-28T18:00:28.141Z",
+      "fetched_at": "2026-12-31T18:00:40.067Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-28T18:00:19.393Z",
+      "fetched_at": "2026-12-31T18:00:33.226Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-28T18:00:17.885Z",
+      "fetched_at": "2026-12-31T18:00:32.403Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -1679,8 +1679,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-10T05:00:49.314Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 3,
+        "owner_id": "1129881968960901120",
+        "team_name": "Third Down Syndrome",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 30,
       "projection_sources": [
         "sleeper"
@@ -2859,13 +2864,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-10T05:00:49.062Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 53,
       "projection_sources": [
         "sleeper"
@@ -4380,8 +4380,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-10T05:00:48.847Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 83,
       "projection_sources": [
         "sleeper"
@@ -10499,13 +10504,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-11-10T05:00:49.152Z",
-      "ownership": {
-        "roster_id": 3,
-        "owner_id": "1129881968960901120",
-        "team_name": "Third Down Syndrome",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 212,
       "projection_sources": [
         "sleeper"
@@ -16932,14 +16932,6 @@
           "projected_points": 15.5
         },
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
-          "position": "QB",
-          "team": "NYJ",
-          "opponent": "KC",
-          "projected_points": 14.96
-        },
-        {
           "player_id": "11635",
           "name": "Ladd McConkey",
           "position": "WR",
@@ -16962,6 +16954,14 @@
           "team": "PHI",
           "opponent": "NYG",
           "projected_points": 12.26
+        },
+        {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL",
+          "opponent": "IND",
+          "projected_points": 12.02
         },
         {
           "player_id": "8408",
@@ -18224,7 +18224,7 @@
       "roster_id": 3,
       "owner_id": "1129881968960901120",
       "team_name": "Third Down Syndrome",
-      "projected_points": 99.83,
+      "projected_points": 103.45,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -18320,16 +18320,24 @@
         {
           "slot": "SUPER_FLEX",
           "player": {
-            "player_id": "6797",
-            "name": "Justin Herbert",
+            "player_id": "5854",
+            "name": "Drew Lock",
             "position": "QB",
-            "team": "LAC",
-            "opponent": "HOU"
+            "team": "SEA",
+            "opponent": "ARI"
           },
-          "projected_points": 13.7
+          "projected_points": 17.32
         }
       ],
       "projected_bench": [
+        {
+          "player_id": "6797",
+          "name": "Justin Herbert",
+          "position": "QB",
+          "team": "LAC",
+          "opponent": "HOU",
+          "projected_points": 13.7
+        },
         {
           "player_id": "11603",
           "name": "AJ Barner",
@@ -18353,14 +18361,6 @@
           "team": "LAC",
           "opponent": "HOU",
           "projected_points": 5.15
-        },
-        {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "team": "LV",
-          "opponent": "SF",
-          "projected_points": 3.88
         },
         {
           "player_id": "11631",
@@ -18724,7 +18724,7 @@
         "roster_id": 3,
         "owner_id": "1129881968960901120",
         "team_name": "Third Down Syndrome",
-        "projected_points": 99.83,
+        "projected_points": 103.45,
         "lineup_projection_coverage": 1
       },
       "team_2": {
@@ -18736,7 +18736,7 @@
       },
       "projected_winner_roster_id": 3,
       "projected_winner_team": "Third Down Syndrome",
-      "projected_margin": 1.99,
+      "projected_margin": 5.61,
       "projected_tie": false
     }
   ]
