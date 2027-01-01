@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:00:30.201Z",
+  "generated_at": "2027-01-01T18:00:40.493Z",
   "season": "2026",
   "week": 15,
   "phase": "postseason",
@@ -94,7 +94,7 @@
     "sleeper": {
       "name": "Sleeper/RotoWire",
       "status": "available",
-      "fetched_at": "2026-12-29T18:00:29.725Z",
+      "fetched_at": "2027-01-01T18:00:40.113Z",
       "error": null,
       "provider_company_reported_by_feed": "RotoWire",
       "access_status": "Publicly reachable but not documented in Sleeper's official API reference.",
@@ -103,7 +103,7 @@
     "espn": {
       "name": "ESPN",
       "status": "unavailable",
-      "fetched_at": "2026-12-29T18:00:19.524Z",
+      "fetched_at": "2027-01-01T18:00:34.049Z",
       "error": "ESPN 2026 projections exceeds the 15728640-byte safety limit.",
       "access_status": "Publicly reachable ESPN fantasy player pool endpoint; undocumented and isolated behind a fallback adapter.",
       "scoring": "ESPN projected counting stats mapped to the league's Sleeper scoring settings.",
@@ -112,7 +112,7 @@
     "stathead": {
       "name": "StatHead open model",
       "status": "unavailable",
-      "fetched_at": "2026-12-29T18:00:18.053Z",
+      "fetched_at": "2027-01-01T18:00:33.267Z",
       "generated_at": null,
       "error": "404 fetching StatHead 2026 projections from https://raw.githubusercontent.com/dachhack/stathead/claude/nfl-fantasy-workbench-6D1yd/public/data/weekly-projections-2026.json",
       "model": "Open weekly model based on season PPG, opponent defense versus position, venue, and available market environment.",
@@ -131,7 +131,7 @@
     "players_with_three_sources": 0,
     "players_with_two_sources": 0,
     "players_with_one_source": 395,
-    "rostered_player_count_with_projection": 184,
+    "rostered_player_count_with_projection": 183,
     "rostered_players_with_three_sources": 0,
     "rostered_players_with_two_or_more_sources": 0
   },
@@ -1521,13 +1521,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-22T05:00:08.570Z",
-      "ownership": {
-        "roster_id": 7,
-        "owner_id": "1131294900231815168",
-        "team_name": "I Chase Brown People",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 27,
       "projection_sources": [
         "sleeper"
@@ -6397,13 +6392,8 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-22T05:00:08.595Z",
-      "ownership": {
-        "roster_id": 10,
-        "owner_id": "937819151345799168",
-        "team_name": "Sugerdaddy",
-        "roster_status": "active_roster"
-      },
-      "league_status": "rostered",
+      "ownership": null,
+      "league_status": "free_agent",
       "projection_rank": 123,
       "projection_sources": [
         "sleeper"
@@ -8112,8 +8102,13 @@
       },
       "source_company": "multi-source ensemble",
       "source_last_modified": "2026-12-22T05:00:08.626Z",
-      "ownership": null,
-      "league_status": "free_agent",
+      "ownership": {
+        "roster_id": 7,
+        "owner_id": "1131294900231815168",
+        "team_name": "I Chase Brown People",
+        "roster_status": "active_roster"
+      },
+      "league_status": "rostered",
       "projection_rank": 159,
       "projection_sources": [
         "sleeper"
@@ -9906,7 +9901,7 @@
         "roster_id": 10,
         "owner_id": "937819151345799168",
         "team_name": "Sugerdaddy",
-        "roster_status": "taxi"
+        "roster_status": "active_roster"
       },
       "league_status": "rostered",
       "projection_rank": 197,
@@ -18515,14 +18510,6 @@
           "projected_points": 9.5
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS",
-          "opponent": "ATL",
-          "projected_points": 9.13
-        },
-        {
           "player_id": "13317",
           "name": "Ted Hurst III",
           "position": "WR",
@@ -18539,6 +18526,14 @@
           "projected_points": 5.97
         },
         {
+          "player_id": "13414",
+          "name": "Kaelon Black",
+          "position": "RB",
+          "team": "SF",
+          "opponent": "LAC",
+          "projected_points": 5.21
+        },
+        {
           "player_id": "11729",
           "name": "Sione Vaki",
           "position": "RB",
@@ -18553,7 +18548,7 @@
       "roster_id": 7,
       "owner_id": "1131294900231815168",
       "team_name": "I Chase Brown People",
-      "projected_points": 167.26,
+      "projected_points": 165.93,
       "lineup_projection_coverage": 1,
       "projected_starter_count": 9,
       "projected_starters_with_points": 9,
@@ -18561,13 +18556,13 @@
         {
           "slot": "QB",
           "player": {
-            "player_id": "1373",
-            "name": "Geno Smith",
+            "player_id": "11563",
+            "name": "Bo Nix",
             "position": "QB",
-            "team": "NYJ",
-            "opponent": "ARI"
+            "team": "DEN",
+            "opponent": "LV"
           },
-          "projected_points": 18.04
+          "projected_points": 16.71
         },
         {
           "slot": "RB",
@@ -18660,14 +18655,6 @@
       ],
       "projected_bench": [
         {
-          "player_id": "11563",
-          "name": "Bo Nix",
-          "position": "QB",
-          "team": "DEN",
-          "opponent": "LV",
-          "projected_points": 16.71
-        },
-        {
           "player_id": "11635",
           "name": "Ladd McConkey",
           "position": "WR",
@@ -18714,6 +18701,14 @@
           "team": "CIN",
           "opponent": "CAR",
           "projected_points": 8
+        },
+        {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL",
+          "opponent": "LAR",
+          "projected_points": 6.9
         },
         {
           "player_id": "3214",
@@ -20316,10 +20311,10 @@
           "projected_points": 0
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "team": "LV",
+          "player_id": "5854",
+          "name": "Drew Lock",
+          "position": "QB",
+          "team": "SEA",
           "opponent": null,
           "projected_points": 0
         },
@@ -20391,7 +20386,7 @@
         "roster_id": 7,
         "owner_id": "1131294900231815168",
         "team_name": "I Chase Brown People",
-        "projected_points": 167.26,
+        "projected_points": 165.93,
         "lineup_projection_coverage": 1
       },
       "team_2": {
@@ -20403,7 +20398,7 @@
       },
       "projected_winner_roster_id": 7,
       "projected_winner_team": "I Chase Brown People",
-      "projected_margin": 35.87,
+      "projected_margin": 34.54,
       "projected_tie": false
     },
     {
